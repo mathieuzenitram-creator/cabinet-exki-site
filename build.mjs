@@ -140,7 +140,7 @@ function contenuAccueil(p) {
 <nav class="portes" aria-label="Choisissez votre parcours">
   ${porte('installateurs', '/secteurs/installateurs-cuisine', 'Installateurs &amp; bureaux d’études', 'Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.', 'porte-installateurs.webp', 'Vue 3D d’une cuisine professionnelle conçue par le cabinet', 1000, 748)}
   ${porte('chr', '/secteurs/restauration-commerciale', 'Restaurants &amp; hôtels', 'Audit des équipements, ouverture ou reprise d’établissement, HACCP et métiers de l’hôtellerie.', 'porte-chr.webp', 'Passe chaude d’un restaurant', 1000, 750)}
-  ${porte('collectivites', '/secteurs/restauration-collective', 'Collectivités', 'Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements.', 'porte-collectivites.webp', 'Ligne de self-service en restauration collective', 1000, 625)}
+  ${porte('collectivites', '/secteurs/restauration-collective', 'Collectivités', 'Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements.', 'porte-collectivites.webp', 'Modélisation 3D d’une ligne de self-service conçue par le cabinet', 1200, 691)}
 </nav>
 <section class="bloc-accueil metiers">
   <h2>Trois métiers, un même interlocuteur</h2>
@@ -161,6 +161,17 @@ function contenuAccueil(p) {
     <p>Programmation, zonage et CCTP complet des cuisines pédagogiques : vingt-neuf zones, de la réception des marchandises à la laverie.</p>
     <p><a href="/references">Voir nos références</a></p>
   </div>
+</section>
+<section class="bloc-accueil realisations">
+  <h2>Réalisations du bureau d’études</h2>
+  <p>Modélisations 3D produites par le cabinet pour ses projets de cuisine et de restauration.</p>
+  <ul>
+    <li><figure><img src="/img/realisation-self.webp" alt="Modélisation 3D d’une salle de self avec ses lignes de distribution" width="1200" height="899" loading="lazy" decoding="async"><figcaption>Salle de self et lignes de distribution</figcaption></figure></li>
+    <li><figure><img src="/img/realisation-cuisson.webp" alt="Modélisation 3D d’une ligne de cuisson sous hotte" width="843" height="699" loading="lazy" decoding="async"><figcaption>Ligne de cuisson sous hotte</figcaption></figure></li>
+    <li><figure><img src="/img/realisation-comptoir.webp" alt="Modélisation 3D d’un comptoir de service en bois avec vitrines" width="1200" height="844" loading="lazy" decoding="async"><figcaption>Comptoir de service et vitrines</figcaption></figure></li>
+    <li><figure><img src="/img/realisation-terrasse.webp" alt="Modélisation 3D d’une terrasse de restaurant et de son mobilier" width="1200" height="758" loading="lazy" decoding="async"><figcaption>Terrasse et mobilier</figcaption></figure></li>
+  </ul>
+  <p><a href="/services/conception-cuisine-professionnelle">Découvrir la conception de cuisine</a></p>
 </section>
 ${suite}`;
 }

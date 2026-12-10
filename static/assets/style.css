@@ -355,3 +355,12 @@ h3.question { font-size: 1.12rem; font-weight: 500; margin: 1.8rem 0 .5rem; padd
 @media (max-width: 900px) { .etapes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .colonnes { columns: 2 16rem; column-gap: 2.5rem; padding-left: 1.1em; }
 .colonnes li { break-inside: avoid; }
+
+.realisations > p { color: var(--encre-douce); max-width: var(--mesure); }
+.realisations ul { list-style: none; padding: 0; margin: 2rem 0 1.5rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.realisations li { margin: 0; }
+.realisations figure { margin: 0; }
+.realisations img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--inox); }
+.realisations figcaption { margin-top: .6rem; font-size: .9rem; color: var(--encre-douce); }
+.realisations a { font-weight: 500; }
+@media (max-width: 900px) { .realisations ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
