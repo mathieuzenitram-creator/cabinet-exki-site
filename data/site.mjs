@@ -27,12 +27,10 @@ export const agences = [
 
 // Navigation principale
 export const navigation = [
-  { libelle: 'Conseil & audit', chemin: '/services/conseil-audit' },
+  { libelle: 'Installateurs & BET', chemin: '/secteurs/installateurs-cuisine', segment: 'installateurs' },
+  { libelle: 'Restaurants & hôtels', chemin: '/secteurs/restauration-commerciale', segment: 'chr' },
+  { libelle: 'Collectivités', chemin: '/secteurs/restauration-collective', segment: 'collectivites' },
   { libelle: 'Formation', chemin: '/services/formation' },
-  { libelle: 'Digitalisation', chemin: '/services/digitalisation' },
-  { libelle: 'Expertises métiers', chemin: '/secteurs-activites' },
-  { libelle: 'Références', chemin: '/references' },
-  { libelle: 'Actualités', chemin: '/actualites' },
   { libelle: 'Le cabinet', chemin: '/equipe' },
 ];
 
@@ -66,6 +64,7 @@ export const piedDePage = [
       ['Références', '/references'],
       ['Actualités', '/actualites'],
       ['Catalogue des prestations', '/catalogue'],
+      ['Expertises métiers', '/secteurs-activites'],
       ['Nous contacter', '/nous-contacter'],
     ],
   },

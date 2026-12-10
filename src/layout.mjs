@@ -8,17 +8,17 @@ export const absolue = (chemin) => site.url + (chemin === '/' ? '' : chemin);
 
 const VERSION = Date.now().toString(36);
 
-function enTete(cheminCourant, langue) {
+function enTete(cheminCourant, langue, segment) {
   const nav = langue === 'en' ? NAV_EN : navigation;
   const liens = nav.map(({ libelle, chemin }) => {
-    const actif = cheminCourant === chemin || cheminCourant.startsWith(chemin + '/');
+    const actif = cheminCourant === chemin || cheminCourant.startsWith(chemin + '/') || (segment && nav === navigation && navigation.find((n) => n.chemin === chemin)?.segment === segment);
     return `<li><a href="${chemin}"${actif ? ' aria-current="page"' : ''}>${esc(libelle)}</a></li>`;
   }).join('');
   const contact = langue === 'en' ? ['/en/nous-contacter', 'Contact us'] : ['/nous-contacter', 'Nous contacter'];
   return `<header class="entete">
   <div class="entete__barre">
     <a class="marque" href="${langue === 'en' ? '/en' : '/'}" aria-label="Cabinet EXKI — accueil">
-      <img src="/img/logo-exki-96.png" alt="" width="45" height="48"><span>Cabinet EXKI</span>
+      <img src="/img/${segment === 'chr' || segment === 'installateurs' ? 'logo-exki-blanc-96.png' : 'logo-exki-96.png'}" alt="" width="45" height="48"><span>Cabinet EXKI</span>
     </a>
     <nav class="nav-large" aria-label="${langue === 'en' ? 'Main navigation' : 'Navigation principale'}">
       <ul>${liens}</ul>
@@ -141,7 +141,7 @@ export function page(p) {
 </head>
 <body class="famille-${p.famille || 'page'}"${p.segment ? ` data-segment="${p.segment}"` : ''}>
 <a class="evitement" href="#contenu">${langue === 'en' ? 'Skip to content' : 'Aller au contenu'}</a>
-${enTete(p.chemin, langue)}
+${enTete(p.chemin, langue, p.segment)}
 <main id="contenu">
 ${p.contenu}
 </main>

@@ -123,32 +123,46 @@ const premiereImage = (html) => (html.match(/<img src="([^"]+)"/) || [])[1];
 // --- Accueil : seul gabarit dessiné à part ----------------------------------
 function contenuAccueil(p) {
   const sections = p.html.match(/<section>.*?<\/section>/gs) || [];
-  // La liste détaillée des services (onglets) fait doublon avec /services : on s'arrête avant.
-  sections[1] = (sections[1] || '').replace(/<h3>Tous nos services<\/h3>[\s\S]*$/, '</section>')
-    .replace(/<h3>À qui s'adresse le Cabinet EXKI \?<\/h3>[\s\S]*?<\/div><\/a><\/div>/, ''); // remplacé par le bandeau des publics
-  const corps = sections.slice(1).filter((s) => !/Contactez-nous/.test(s)).join('\n');
+  // Repères (sans la mission de Cotonou, mise en avant plus haut), actualités, FAQ, présentation, implantations
+  const reperes = (sections[2] || '').replace(/<p>Mission en cours[\s\S]*?(?=<a href="\/references">)/, '');
+  const suite = [reperes, ...sections.slice(3)].filter((s) => s && !/Contactez-nous/.test(s)).join('\n');
+  const porte = (cls, lien, nom, texte, img, alt, w, h) => `<a class="porte porte--${cls}" href="${lien}">
+    <span class="porte__vous">Vous êtes</span>
+    <h2>${nom}</h2>
+    <p>${texte}</p>
+    <span class="porte__photo"><img src="/img/${img}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async"></span>
+    <span class="porte__lien">Entrer dans le parcours</span>
+  </a>`;
   return `<section class="ouverture">
-  <div class="ouverture__texte">
-    <h1>Conseil, audit et formation pour les cuisines professionnelles</h1>
-    <p class="ouverture__chapeau">Nous accompagnons restaurants, hôtels, collectivités et installateurs, de l’audit des équipements à la formation des techniciens.</p>
-    <p class="relais__actions"><a class="action" href="/nous-contacter">Présenter votre projet</a> <a href="/services">Voir nos services</a></p>
-  </div>
-  <figure class="ouverture__plan">
-    <img src="/img/conception-plan-zones.webp" alt="Plan de zonage d’une cuisine professionnelle : réception, stockage, préparations, cuisson, laverie" width="997" height="715" fetchpriority="high">
-    <figcaption>Plan de zonage établi par le cabinet — marche en avant, de la réception des marchandises à la laverie.</figcaption>
-  </figure>
+  <h1>Conseil, audit et formation pour les cuisines professionnelles</h1>
+  <p class="ouverture__chapeau">Cabinet indépendant des fabricants. Nous auditons, concevons et formons, de l’ouverture d’un restaurant au marché public d’une cuisine centrale. Choisissez votre parcours.</p>
 </section>
-<ul class="publics" aria-label="Vous êtes">
-  <li class="publics__chr"><a href="/secteurs/restauration-commerciale"><span>Vous êtes</span><h2>Restaurants &amp; hôtels</h2><p>Audit des équipements, ouverture ou reprise d’établissement, formation HACCP et métiers de l’hôtellerie.</p></a></li>
-  <li class="publics__collectivites"><a href="/secteurs/restauration-collective"><span>Vous êtes</span><h2>Collectivités</h2><p>Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements, label qualité.</p></a></li>
-  <li class="publics__installateurs"><a href="/secteurs/installateurs-cuisine"><span>Vous êtes</span><h2>Installateurs &amp; bureaux d’études</h2><p>Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.</p></a></li>
-</ul>
-<ul class="trois-metiers">
-  <li><a href="/services/conseil-audit"><h2>Conseil &amp; audit</h2><p>Audit des équipements, conception de cuisine, CCTP et marchés publics, suivi de chantier.</p></a></li>
-  <li><a href="/services/formation"><h2>Formation</h2><p>Techniciens de cuisine professionnelle, maintenance, HACCP, métiers de l’hôtellerie. Organisme certifié Qualiopi.</p></a></li>
-  <li><a href="/services/digitalisation"><h2>Digitalisation</h2><p>GMAO, logiciel SAV, présence web et outils sur mesure pour installateurs et exploitants.</p></a></li>
-</ul>
-${corps}`;
+<nav class="portes" aria-label="Choisissez votre parcours">
+  ${porte('installateurs', '/secteurs/installateurs-cuisine', 'Installateurs &amp; bureaux d’études', 'Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.', 'porte-installateurs.webp', 'Vue 3D d’une cuisine professionnelle conçue par le cabinet', 1000, 748)}
+  ${porte('chr', '/secteurs/restauration-commerciale', 'Restaurants &amp; hôtels', 'Audit des équipements, ouverture ou reprise d’établissement, HACCP et métiers de l’hôtellerie.', 'porte-chr.webp', 'Passe chaude d’un restaurant', 1000, 750)}
+  ${porte('collectivites', '/secteurs/restauration-collective', 'Collectivités', 'Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements.', 'porte-collectivites.webp', 'Ligne de self-service en restauration collective', 1000, 625)}
+</nav>
+<section class="bloc-accueil metiers">
+  <h2>Trois métiers, un même interlocuteur</h2>
+  <ul>
+    <li><a href="/services/conseil-audit"><h3>Conseil &amp; audit</h3><p>Audit des équipements, conception 2D/3D, CCTP et marchés publics, suivi de chantier.</p></a></li>
+    <li><a href="/services/formation"><h3>Formation</h3><p>Techniciens de cuisine pro, maintenance, HACCP, hôtellerie. Organisme certifié Qualiopi.</p></a></li>
+    <li><a href="/services/digitalisation"><h3>Digitalisation</h3><p>GMAO, logiciel SAV, présence web pour installateurs et exploitants.</p></a></li>
+  </ul>
+</section>
+<section class="bloc-accueil mission">
+  <figure>
+    <img src="/img/conception-plan-zones.webp" alt="Plan de zonage d’une cuisine professionnelle : réception, stockage, préparations, cuisson, laverie" width="997" height="715" loading="lazy" decoding="async">
+    <figcaption>Plan de zonage établi par le cabinet — marche en avant, de la réception à la laverie.</figcaption>
+  </figure>
+  <div>
+    <p class="mission__contexte">Mission en cours</p>
+    <h2>Lycée hôtelier de Cotonou, Bénin</h2>
+    <p>Programmation, zonage et CCTP complet des cuisines pédagogiques : vingt-neuf zones, de la réception des marchandises à la laverie.</p>
+    <p><a href="/references">Voir nos références</a></p>
+  </div>
+</section>
+${suite}`;
 }
 
 // --- Pages FR ----------------------------------------------------------------
