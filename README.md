@@ -58,10 +58,10 @@ Après un ajout de page anglaise ou un retrait : `node outils/redirections.mjs`.
 
 | Nom | Valeur |
 |---|---|
-| `RESEND_API_KEY` | clé Resend (`re_…`) |
-| `MAIL_DESTINATION` | `e.portier@cabinet-exki.com` (ou plusieurs, séparées par des virgules) |
-| `MAIL_EXPEDITEUR` | `Cabinet EXKI <site@cabinet-exki.com>` — domaine vérifié chez Resend |
-| `FORM_SECRET` | chaîne aléatoire ≥ 24 caractères (console du navigateur : `crypto.randomUUID()+crypto.randomUUID()`) |
+| `RESEND_API_KEY` | clé Resend (`re_…`) — **la seule variable indispensable** |
+| `MAIL_DESTINATION` | facultatif — par défaut `e.portier@cabinet-exki.com` (plusieurs adresses : séparées par des virgules) |
+| `MAIL_EXPEDITEUR` | facultatif — par défaut `Cabinet EXKI <site@cabinet-exki.com>` |
+| `FORM_SECRET` | facultatif — sans elle, les jetons anti-spam sont signés avec la clé Resend |
 
 Le domaine `cabinet-exki.com` doit être vérifié dans Resend (enregistrements SPF/DKIM chez le
 registrar). Sans ces variables, le site fonctionne mais le formulaire répond « indisponible ».
