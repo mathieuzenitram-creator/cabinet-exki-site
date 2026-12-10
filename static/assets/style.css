@@ -427,3 +427,10 @@ h3.question { font-size: 1.12rem; font-weight: 500; margin: 1.8rem 0 .5rem; padd
   .agences-accueil li + li a { padding-left: 0; }
   .bande { padding: 3rem 0; }
 }
+
+/* ---------- Articles : métadonnées compactes ---------- */
+.famille-article .corps > section:first-child > a[href="/actualites"] { display: none; }
+.famille-article .corps > section:first-child > p:nth-last-of-type(-n+3) { display: inline-block; margin: 1rem 1.25rem 0 0; font-size: .9rem; color: var(--encre-douce); }
+.famille-article .corps > section:first-child > p:nth-last-of-type(-n+2)::before { content: ""; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: currentColor; vertical-align: middle; margin-right: 1.25rem; opacity: .5; }
+.famille-rubrique .grille > a[href^="/actualites/"] > p:nth-last-of-type(-n+2) { display: inline-block; margin: 0 1rem 0 0; font-size: .85rem; color: var(--encre-douce); }
+.famille-rubrique .grille > a[href^="/actualites/"] > p:nth-last-of-type(3) { margin-bottom: .9rem; }
