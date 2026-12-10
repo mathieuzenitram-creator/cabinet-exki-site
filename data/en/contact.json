@@ -1,0 +1,10 @@
+{
+ "fr": "/nous-contacter",
+ "chemin": "/en/nous-contacter",
+ "famille": "contact",
+ "formulaire": true,
+ "titre": "Contact Cabinet EXKI — food service consulting",
+ "description": "Contact Cabinet EXKI about an equipment audit, a training programme or a professional kitchen project. Reply within one working day.",
+ "h1": "Contact us",
+ "html": "<section class=\"contact\"><h1>Contact us</h1>\n<div class=\"contact__grille\"><div>\n<p>Describe your establishment and your needs. We reply within one working day with an initial opinion and, where relevant, a quotation. We work in French, English and Russian.</p>\n<dl class=\"coordonnees\"><dt>Phone</dt><dd><a href=\"tel:+33783534316\">+33 7 83 53 43 16</a></dd><dt>Email</dt><dd><a href=\"mailto:e.portier@cabinet-exki.com\">e.portier@cabinet-exki.com</a></dd><dt>Hours</dt><dd>Monday to Friday, 9 am to 6 pm (Paris time)</dd><dt>Head office</dt><dd>23 Grand'Rue<br>76270 Mesnières-en-Bray, France</dd></dl>\n</div>\n<!--formulaire-->\n</div></section>"
+}

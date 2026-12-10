@@ -1,0 +1,259 @@
+// ---------------------------------------------------------------------------
+// Générateur du site statique Cabinet EXKI
+//   node build.mjs   →   génère le dossier /public prêt à déployer sur Vercel
+// Aucune dépendance : Node ≥ 20 suffit.
+// ---------------------------------------------------------------------------
+import { mkdir, writeFile, readFile, readdir, cp, rm } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { site, segments, agences } from './data/site.mjs';
+import { page, ariane, schemaAriane, organisation, esc, absolue } from './src/layout.mjs';
+import { formulaire } from './src/formulaire.mjs';
+import { pagesRetirees, nettoyages } from './data/retraits.mjs';
+
+const OUT = 'public';
+const sitemap = [];           // { chemin, maj, priorite, alternates }
+const toutes = new Map();     // chemin → page source (FR)
+
+const lireJson = async (f) => JSON.parse(await readFile(f, 'utf8'));
+const sansEmoji = (s) => s.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]\s?/gu, '');
+
+// Petites corrections de forme héritées de l'extraction
+function harmoniser(h) {
+  h = h.replace(/^<ol>(?:(?!<\/ol>)[\s\S])*?Accueil[\s\S]*?<\/ol>/, '');               // fil d'Ariane interne de Lovable
+  if (!h.startsWith('<section>')) {                                                      // ouverture hors section
+    const i = h.indexOf('<section>');
+    h = i < 0 ? `<section>${h}</section>` : `<section>${h.slice(0, i)}</section>${h.slice(i)}`;
+  }
+  const fin = h.lastIndexOf('</section>') + 10;                                          // contenu après la dernière section
+  if (fin < h.length && h.slice(fin).replace(/<a href="[^"]*"><\/a>/g, '').trim()) h = `${h.slice(0, fin)}<section>${h.slice(fin)}</section>`;
+  return h
+    .replace(/<a href="[^"]*">\s*<\/a>/g, '')                                        // liens vides (icônes)
+    .replace(/<div class="carte"><p>([^<]{2,60})<\/p><\/div>(?=<h2>)/g, '<p>$1</p>')   // pastille au-dessus d'un titre
+    .replace(/<p>([A-Z])<\/p>(?=<p>)/g, '')                                             // initiales d'avatar
+    .replace(/^<section><div class="carte"><p>([^<]{2,60})<\/p><\/div>/, '<section><p class="contexte">$1</p>') // pastille du hero
+    .replace(/\s*(→|->)\s*(?=<)/g, '')                                                 // flèches décoratives
+    .replace(/<section>((?:<p>[^<]{1,80}<\/p>)?<h2>(?:(?!<\/h2>).)*<\/h2>)/g, '<section><div class="titre-section">$1</div>')
+    .replace(/<div class="carte"><p>([^<]{1,14})<\/p><p>([^<]{2,40})<\/p><\/div>/g, (m, v, l) =>       // chiffres clés
+      /\d/.test(v) || v.length <= 14 ? `<div class="carte chiffre"><p class="chiffre__valeur">${v}</p><p>${l}</p></div>` : m)
+    .replace(/\s+\.\s/g, '. ').replace(/ ,/g, ',');
+}
+
+// Questions de FAQ : on reprend les questions du schéma FAQPage pour les marquer comme titres
+function questionsFaq(h, schemas = []) {
+  for (const s of schemas.filter((x) => x['@type'] === 'FAQPage')) {
+    for (const q of s.mainEntity || []) {
+      const t = esc(q.name).replace(/&quot;/g, '"');
+      h = h.replace(`<p>${t}</p>`, `<h3 class="question">${t}</h3>`).replace(`<h4 class="question">${t}</h4>`, `<h3 class="question">${t}</h3>`);
+    }
+  }
+  return h;
+}
+
+async function ecrire(chemin, html) {
+  const fichier = chemin === '/' ? join(OUT, 'index.html') : join(OUT, chemin, 'index.html');
+  await mkdir(dirname(fichier), { recursive: true });
+  await writeFile(fichier, html, 'utf8');
+}
+
+// --- Chargement des contenus ----------------------------------------------
+const complements = await lireJson('data/seo-complements.json');
+const videos = await lireJson('data/videos.json');
+const blocVideo = (p) => (videos[p.chemin] || []).map((v) => `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(v.titre === 'Vidéo' ? p.h1 : v.titre)}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></figure>`).join('');
+for (const f of (await readdir('data/pages')).filter((f) => f.endsWith('.json')).sort()) {
+  const p = await lireJson(join('data/pages', f));
+  if (pagesRetirees.includes(p.chemin)) continue;
+  Object.assign(p, complements[p.chemin] || {});
+  p.html = harmoniser(sansEmoji(p.html));
+  if (nettoyages[p.chemin]) p.html = nettoyages[p.chemin](p.html);
+  p.html = questionsFaq(p.html, p.schemas);
+  for (const r of pagesRetirees) p.html = p.html.replaceAll(`href="${r}"`, 'href="/references"');
+  p.h1 = sansEmoji(p.h1);
+  toutes.set(p.chemin, p);
+}
+const pagesEn = new Map();
+if (existsSync('data/en')) {
+  for (const f of (await readdir('data/en')).filter((f) => f.endsWith('.json'))) {
+    const p = await lireJson(join('data/en', f));
+    pagesEn.set(p.fr, p);
+  }
+}
+
+// --- Fil d'Ariane -----------------------------------------------------------
+const alias = { '/services/formation-maintenance': '/services/formation-maintenance-generaliste', '/secteurs': '/secteurs-activites' };
+const court = (t) => (t.length > 48 ? t.slice(0, 46).replace(/\s+\S*$/, '') + '…' : t);
+function miettes(chemin, h1) {
+  const m = [{ nom: 'Accueil', chemin: '/' }];
+  const parts = chemin.split('/').filter(Boolean);
+  let acc = '';
+  parts.forEach((seg, i) => {
+    acc += '/' + seg;
+    const cible = alias[acc] || acc;
+    const dernier = i === parts.length - 1;
+    if (!dernier && !toutes.has(cible)) return;
+    const nom = dernier ? court(h1) : segments[seg] || court(toutes.get(cible)?.h1 || seg);
+    if (m.at(-1).chemin !== cible) m.push({ nom, chemin: cible });
+  });
+  return m;
+}
+
+// --- Bloc de contact en fin de page ----------------------------------------
+function blocContact(langue = 'fr') {
+  if (langue === 'en') return `<section class="relais"><h2>Tell us about your project</h2><p>We answer within one working day. Missions in France, Africa and Central Asia.</p><p class="relais__actions"><a class="action" href="/en/nous-contacter">Contact us</a> <a href="tel:${site.telephone.replace(/\s/g, '')}">${site.telephone}</a></p></section>`;
+  return `<section class="relais"><h2>Parlons de votre projet</h2><p>Nous répondons sous un jour ouvré, depuis nos agences de Rouen, Bergerac et Aix-en-Provence.</p><p class="relais__actions"><a class="action" href="/nous-contacter">Nous contacter</a> <a href="tel:${site.telephone.replace(/\s/g, '')}">${site.telephoneAffiche}</a></p></section>`;
+}
+
+// --- Schémas de page : on rattache les URL au domaine canonique --------------
+function schemasDePage(p) {
+  return (p.schemas || []).map((s) => {
+    const c = JSON.parse(JSON.stringify(s).replaceAll('https://www.cabinet-exki.com', site.url));
+    if (c['@type'] === 'Article') {
+      c.mainEntityOfPage = absolue(p.chemin);
+      c.publisher = { '@id': site.url + '/#cabinet' };
+      if (!c.image && p.image) c.image = absolue(p.image);
+    }
+    if (c['@type'] === 'Service') c.provider = { '@id': site.url + '/#cabinet' };
+    if (c.url) c.url = absolue(p.chemin);
+    return c;
+  });
+}
+const premiereImage = (html) => (html.match(/<img src="([^"]+)"/) || [])[1];
+
+// --- Accueil : seul gabarit dessiné à part ----------------------------------
+function contenuAccueil(p) {
+  const sections = p.html.match(/<section>.*?<\/section>/gs) || [];
+  // La liste détaillée des services (onglets) fait doublon avec /services : on s'arrête avant.
+  sections[1] = (sections[1] || '').replace(/<h3>Tous nos services<\/h3>[\s\S]*$/, '</section>');
+  const corps = sections.slice(1).filter((s) => !/Contactez-nous/.test(s)).join('\n');
+  return `<section class="ouverture">
+  <div class="ouverture__texte">
+    <h1>Conseil, audit et formation pour les cuisines professionnelles</h1>
+    <p class="ouverture__chapeau">Nous accompagnons restaurants, hôtels, collectivités et installateurs, de l’audit des équipements à la formation des techniciens.</p>
+    <p class="relais__actions"><a class="action" href="/nous-contacter">Présenter votre projet</a> <a href="/services">Voir nos services</a></p>
+  </div>
+  <figure class="ouverture__plan">
+    <img src="/img/conception-plan-zones.webp" alt="Plan de zonage d’une cuisine professionnelle : réception, stockage, préparations, cuisson, laverie" width="997" height="715" fetchpriority="high">
+    <figcaption>Plan de zonage établi par le cabinet — marche en avant, de la réception des marchandises à la laverie.</figcaption>
+  </figure>
+</section>
+<ul class="trois-metiers">
+  <li><a href="/services/conseil-audit"><h2>Conseil &amp; audit</h2><p>Audit des équipements, conception de cuisine, CCTP et marchés publics, suivi de chantier.</p></a></li>
+  <li><a href="/services/formation"><h2>Formation</h2><p>Techniciens de cuisine professionnelle, maintenance, HACCP, métiers de l’hôtellerie. Organisme certifié Qualiopi.</p></a></li>
+  <li><a href="/services/digitalisation"><h2>Digitalisation</h2><p>GMAO, logiciel SAV, présence web et outils sur mesure pour installateurs et exploitants.</p></a></li>
+</ul>
+${corps}`;
+}
+
+// --- Pages FR ----------------------------------------------------------------
+for (const p of toutes.values()) {
+  if (p.chemin === '/nous-contacter') continue; // gabarit dédié plus bas
+  const m = miettes(p.chemin, p.h1);
+  const en = pagesEn.get(p.chemin);
+  const alternates = en ? [{ langue: 'fr', chemin: p.chemin }, { langue: 'en', chemin: en.chemin }, { langue: 'x-default', chemin: p.chemin }] : [];
+  const html = videos[p.chemin] ? p.html.replace('</section>', blocVideo(p) + '</section>') : p.html;
+  let contenu = p.famille === 'accueil' ? contenuAccueil(p) : `${ariane(m)}\n<div class="corps">${html}</div>`;
+  if (!['legal'].includes(p.famille)) contenu += '\n' + blocContact();
+  const image = p.famille === 'accueil' ? '/img/conception-plan-zones.webp' : premiereImage(p.html);
+  const schemas = [organisation(), schemaAriane(m), ...schemasDePage({ ...p, image })];
+  await ecrire(p.chemin, page({
+    chemin: p.chemin, famille: p.famille, titre: p.titre || `${p.h1} | Cabinet EXKI`, description: p.description,
+    contenu, schemas, alternates, image, type: p.famille === 'article' ? 'article' : 'website',
+  }));
+  sitemap.push({ chemin: p.chemin, maj: p.maj || p.date || site.miseAJour, priorite: p.chemin === '/' ? 1 : p.chemin.split('/').length <= 3 ? 0.8 : 0.6, alternates });
+}
+
+// --- Contact -----------------------------------------------------------------
+{
+  const chemin = '/nous-contacter';
+  const m = miettes(chemin, 'Contact');
+  const ag = agences.map((a) => `<li><a href="${a.chemin}">${esc(a.ville)}</a><br><span>${esc(a.nom)} — ${esc(a.zone)}</span></li>`).join('');
+  const contenu = `${ariane(m)}
+<div class="corps"><section class="contact">
+  <h1>Nous contacter</h1>
+  <div class="contact__grille">
+    <div>
+      <p>Décrivez votre établissement et votre besoin : nous revenons vers vous sous un jour ouvré, avec un premier avis et, si besoin, une proposition chiffrée.</p>
+      <dl class="coordonnees">
+        <dt>Téléphone</dt><dd><a href="tel:${site.telephone.replace(/\s/g, '')}">${site.telephoneAffiche}</a></dd>
+        <dt>E-mail</dt><dd><a href="mailto:${site.email}">${site.email}</a></dd>
+        <dt>Horaires</dt><dd>Du lundi au vendredi, de 9 h à 18 h</dd>
+        <dt>Siège</dt><dd>${esc(site.adresse.rue)}<br>${site.adresse.cp} ${esc(site.adresse.ville)}</dd>
+      </dl>
+      <h2>Nos agences</h2>
+      <ul class="liste-agences">${ag}</ul>
+    </div>
+    ${formulaire('fr')}
+  </div>
+</section></div>`;
+  await ecrire(chemin, page({
+    chemin, famille: 'contact', titre: 'Contact — audit, formation, conception | Cabinet EXKI',
+    description: "Contactez Cabinet EXKI pour un audit d'équipements, une formation ou un projet de cuisine professionnelle. Réponse sous un jour ouvré. Rouen, Bergerac, Aix-en-Provence.",
+    contenu, schemas: [organisation(), schemaAriane(m), { '@context': 'https://schema.org', '@type': 'ContactPage', url: absolue(chemin), about: { '@id': site.url + '/#cabinet' } }],
+    alternates: pagesEn.has(chemin) ? [{ langue: 'fr', chemin }, { langue: 'en', chemin: '/en/nous-contacter' }, { langue: 'x-default', chemin }] : [],
+  }));
+  sitemap.push({ chemin, maj: site.miseAJour, priorite: 0.8, alternates: pagesEn.has(chemin) ? [{ langue: 'fr', chemin }, { langue: 'en', chemin: '/en/nous-contacter' }] : [] });
+  await ecrire('/nous-contacter/merci', page({
+    chemin: '/nous-contacter/merci', famille: 'contact', titre: 'Message envoyé | Cabinet EXKI', robots: 'noindex',
+    description: 'Votre message a bien été transmis à Cabinet EXKI.',
+    contenu: `<div class="corps"><section class="contact"><h1>Message envoyé</h1><p>Merci. Nous revenons vers vous sous un jour ouvré. Pour une urgence, appelez le <a href="tel:${site.telephone.replace(/\s/g, '')}">${site.telephoneAffiche}</a>.</p><p><a href="/">Retour à l’accueil</a></p></section></div>`,
+  }));
+}
+
+// --- Pages EN ------------------------------------------------------------------
+for (const p of pagesEn.values()) {
+  const alternates = [{ langue: 'fr', chemin: p.fr }, { langue: 'en', chemin: p.chemin }, { langue: 'x-default', chemin: p.fr }];
+  const m = p.chemin === '/en' ? [] : [{ nom: 'Home', chemin: '/en' }, { nom: p.h1, chemin: p.chemin }];
+  let contenu = p.chemin === '/en' ? p.html : ariane(m) + `\n<div class="corps">${p.html}</div>`;
+  if (p.formulaire) contenu = contenu.replace('<!--formulaire-->', formulaire('en'));
+  else contenu += '\n' + blocContact('en');
+  await ecrire(p.chemin, page({
+    chemin: p.chemin, langue: 'en', famille: p.famille || 'page', titre: p.titre, description: p.description, contenu, alternates,
+    image: p.chemin === '/en' ? '/img/conception-plan-zones.webp' : premiereImage(p.html),
+    schemas: [organisation(), ...(m.length ? [schemaAriane(m)] : [])],
+  }));
+  sitemap.push({ chemin: p.chemin, maj: site.miseAJour, priorite: 0.6, alternates });
+}
+
+// --- Plan du site --------------------------------------------------------------
+{
+  const groupes = [
+    ['Services', (c) => c.startsWith('/services')],
+    ['Expertises métiers', (c) => c.startsWith('/secteurs')],
+    ['Actualités', (c) => c.startsWith('/actualites')],
+    ['Label qualité', (c) => c.startsWith('/label-qualite')],
+    ['Références', (c) => c.startsWith('/references')],
+    ['Agences', (c) => c.startsWith('/agences')],
+  ];
+  const fr = [...toutes.values()].sort((a, b) => a.chemin.localeCompare(b.chemin));
+  const vus = new Set();
+  let html = '';
+  for (const [titre, f] of groupes) {
+    const ps = fr.filter((p) => f(p.chemin)); ps.forEach((p) => vus.add(p.chemin));
+    html += `<h2>${titre}</h2><ul class="plan">${ps.map((p) => `<li><a href="${p.chemin}">${esc(p.h1)}</a></li>`).join('')}</ul>`;
+  }
+  const autres = fr.filter((p) => !vus.has(p.chemin));
+  html = `<h2>Le cabinet</h2><ul class="plan">${autres.map((p) => `<li><a href="${p.chemin}">${esc(p.h1)}</a></li>`).join('')}</ul>` + html;
+  const m = [{ nom: 'Accueil', chemin: '/' }, { nom: 'Plan du site', chemin: '/plan-du-site' }];
+  await ecrire('/plan-du-site', page({
+    chemin: '/plan-du-site', titre: 'Plan du site | Cabinet EXKI', description: 'Toutes les pages du site de Cabinet EXKI : services, expertises métiers, actualités, références et agences.',
+    contenu: `${ariane(m)}<div class="corps"><section><h1>Plan du site</h1>${html}</section></div>`, schemas: [schemaAriane(m)],
+  }));
+  sitemap.push({ chemin: '/plan-du-site', maj: site.miseAJour, priorite: 0.3, alternates: [] });
+}
+
+// --- 404, sitemap, robots, fichiers statiques ------------------------------
+await writeFile(join(OUT, '404.html'), page({
+  chemin: '/404', titre: 'Page introuvable | Cabinet EXKI', robots: 'noindex', description: 'Cette page n’existe pas ou a été déplacée.',
+  contenu: `<div class="corps"><section><h1>Page introuvable</h1><p>Cette adresse ne correspond à aucune page du site. Elle a peut-être été déplacée lors de la refonte.</p><p><a class="action" href="/">Retour à l’accueil</a> <a href="/plan-du-site">Plan du site</a></p></section></div>`,
+}), 'utf8');
+
+const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${sitemap.sort((a, b) => a.chemin.localeCompare(b.chemin)).map((u) => `  <url><loc>${absolue(u.chemin)}</loc><lastmod>${u.maj}</lastmod><priority>${u.priorite.toFixed(1)}</priority>${u.alternates.filter((a) => a.langue !== 'x-default').map((a) => `<xhtml:link rel="alternate" hreflang="${a.langue}" href="${absolue(a.chemin)}"/>`).join('')}</url>`).join('\n')}
+</urlset>
+`;
+await writeFile(join(OUT, 'sitemap.xml'), xml, 'utf8');
+await writeFile(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /nous-contacter/merci\n\nSitemap: ${site.url}/sitemap.xml\n`, 'utf8');
+await cp('static', OUT, { recursive: true });
+
+console.log(`✓ ${sitemap.length} pages indexables générées dans /${OUT}`);

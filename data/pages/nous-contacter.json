@@ -1,0 +1,10 @@
+{
+ "chemin": "/nous-contacter",
+ "famille": "rubrique",
+ "h1": "Nous Contacter",
+ "titre": "Nous Contacter | Cabinet EXKI",
+ "description": "Contactez Cabinet EXKI pour vos projets restauration professionnelle. Audit, formation, digitalisation. Réponse sous 24h.",
+ "motsCles": "contact cabinet exki, conseil restauration, audit équipements cuisine, devis gratuit",
+ "html": "<section><div class=\"carte\"><p>Réponse sous 24h</p></div><h1>Nous Contacter</h1><p>Une question ? Un projet ? Notre équipe d'experts est à votre disposition pour vous accompagner.</p><div class=\"grille\"><div class=\"carte\"><p>24h</p><p>Réponse</p></div><div class=\"carte\"><p>+20</p><p>Projets / an</p></div><div class=\"carte\"><p>95%</p><p>Satisfaction</p></div></div></section><section><div class=\"grille\"><div class=\"carte\"><p>Coordonnées</p><h2>Nos Coordonnées</h2><p>N'hésitez pas à nous contacter par le moyen qui vous convient le mieux. Nous nous engageons à vous répondre sous 24 heures.</p><div class=\"carte\"><p>Email</p><a href=\"mailto:e.portier@cabinet-exki.com\">e.portier@cabinet-exki.com</a></div><div class=\"carte\"><p>Téléphone</p><a href=\"tel:+33783534316\">+33 7 83 53 43 16</a><a href=\"tel:+33641830278\">+33 6 41 83 02 78</a></div><div class=\"carte\"><p>Adresse</p><p>23 Grand'Rue<br>76270 Mesnières-en-Bray<br>France</p></div><h3>Horaires d'ouverture</h3><p>Disponibles pour vous accompagner</p><p>Lundi - Vendredi</p><p>9h00 - 18h00</p><p>Samedi</p><p>Sur rendez-vous</p><p>Dimanche</p><p>Fermé</p><div class=\"grille\"><div class=\"carte\"><p>24h</p><p>Temps de réponse</p></div><div class=\"carte\"><p>+20</p><p>Projets / an</p></div></div></div><h3>Envoyez-nous un message</h3><p>Nous vous répondrons rapidement</p></div></section><section><h2>Besoin d'une réponse rapide ?</h2><p>Appelez-nous directement pour discuter de votre projet avec un expert</p><a href=\"tel:+33783534316\"></a><a href=\"/services\"></a></section>",
+ "schemas": []
+}

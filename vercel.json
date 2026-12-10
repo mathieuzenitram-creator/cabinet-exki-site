@@ -1,0 +1,1664 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "public",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
+        }
+      ]
+    },
+    {
+      "source": "/(assets|fonts|img)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/references/restaurant-le-gourmet",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/references/brasserie-express",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/references/hotel-le-palace",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/references/hotel-grand-confort",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/references/install-pro-services",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/references/cuisine-collective",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/references/equipements-pro-plus",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/configurateur",
+      "destination": "/nous-contacter",
+      "permanent": true
+    },
+    {
+      "source": "/simulateur",
+      "destination": "/nous-contacter",
+      "permanent": true
+    },
+    {
+      "source": "/secteurs",
+      "destination": "/secteurs-activites",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-maintenance",
+      "destination": "/services/formation-maintenance-generaliste",
+      "permanent": true
+    },
+    {
+      "source": "/espace-client/:chemin*",
+      "destination": "https://app.cabinet-exki.com/espace-client/:chemin*",
+      "permanent": false
+    },
+    {
+      "source": "/techacademy/:chemin*",
+      "destination": "https://app.cabinet-exki.com/techacademy/:chemin*",
+      "permanent": false
+    },
+    {
+      "source": "/admin/:chemin*",
+      "destination": "https://app.cabinet-exki.com/admin/:chemin*",
+      "permanent": false
+    },
+    {
+      "source": "/qcm",
+      "destination": "https://app.cabinet-exki.com/qcm",
+      "permanent": false
+    },
+    {
+      "source": "/qcm/:chemin*",
+      "destination": "https://app.cabinet-exki.com/qcm/:chemin*",
+      "permanent": false
+    },
+    {
+      "source": "/qcm-confirmation",
+      "destination": "https://app.cabinet-exki.com/qcm-confirmation",
+      "permanent": false
+    },
+    {
+      "source": "/unsubscribe",
+      "destination": "https://app.cabinet-exki.com/unsubscribe",
+      "permanent": false
+    },
+    {
+      "source": "/brochure-:nom",
+      "destination": "https://app.cabinet-exki.com/brochure-:nom",
+      "permanent": false
+    },
+    {
+      "source": "/catalogue-brochure",
+      "destination": "https://app.cabinet-exki.com/catalogue-brochure",
+      "permanent": false
+    },
+    {
+      "source": "/catalogue-brochure-kz",
+      "destination": "https://app.cabinet-exki.com/catalogue-brochure-kz",
+      "permanent": false
+    },
+    {
+      "source": "/download-banner",
+      "destination": "https://app.cabinet-exki.com/download-banner",
+      "permanent": false
+    },
+    {
+      "source": "/ru",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/services",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/conseil-audit",
+      "destination": "/services/conseil-audit",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation",
+      "destination": "/services/digitalisation",
+      "permanent": true
+    },
+    {
+      "source": "/ru/nous-contacter",
+      "destination": "/nous-contacter",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite",
+      "destination": "/label-qualite",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite",
+      "destination": "/label-qualite",
+      "permanent": true
+    },
+    {
+      "source": "/en/configurateur",
+      "destination": "/nous-contacter",
+      "permanent": true
+    },
+    {
+      "source": "/ru/configurateur",
+      "destination": "/nous-contacter",
+      "permanent": true
+    },
+    {
+      "source": "/en/catalogue",
+      "destination": "/catalogue",
+      "permanent": true
+    },
+    {
+      "source": "/ru/catalogue",
+      "destination": "/catalogue",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites",
+      "destination": "/actualites",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites",
+      "destination": "/actualites",
+      "permanent": true
+    },
+    {
+      "source": "/en/references",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/equipe",
+      "destination": "/equipe",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs-activites",
+      "destination": "/secteurs-activites",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs-activites",
+      "destination": "/secteurs-activites",
+      "permanent": true
+    },
+    {
+      "source": "/en/agences/normandie",
+      "destination": "/agences/normandie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/agences/normandie",
+      "destination": "/agences/normandie",
+      "permanent": true
+    },
+    {
+      "source": "/en/agences/nouvelle-aquitaine",
+      "destination": "/agences/nouvelle-aquitaine",
+      "permanent": true
+    },
+    {
+      "source": "/ru/agences/nouvelle-aquitaine",
+      "destination": "/agences/nouvelle-aquitaine",
+      "permanent": true
+    },
+    {
+      "source": "/en/agences/paca",
+      "destination": "/agences/paca",
+      "permanent": true
+    },
+    {
+      "source": "/ru/agences/paca",
+      "destination": "/agences/paca",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/certification-qualiopi",
+      "destination": "/actualites/certification-qualiopi",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/certification-qualiopi",
+      "destination": "/actualites/certification-qualiopi",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/aides-carsat-2026-prevention-tms",
+      "destination": "/actualites/aides-carsat-2026-prevention-tms",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/aides-carsat-2026-prevention-tms",
+      "destination": "/actualites/aides-carsat-2026-prevention-tms",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/normes-haccp-2025-guide-complet",
+      "destination": "/actualites/normes-haccp-2025-guide-complet",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/normes-haccp-2025-guide-complet",
+      "destination": "/actualites/normes-haccp-2025-guide-complet",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/maintenance-preventive-cuisine-pro",
+      "destination": "/actualites/maintenance-preventive-cuisine-pro",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/maintenance-preventive-cuisine-pro",
+      "destination": "/actualites/maintenance-preventive-cuisine-pro",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/digitalisation-restauration-roi",
+      "destination": "/actualites/digitalisation-restauration-roi",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/digitalisation-restauration-roi",
+      "destination": "/actualites/digitalisation-restauration-roi",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/audit-energetique-cuisine-economies",
+      "destination": "/actualites/audit-energetique-cuisine-economies",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/audit-energetique-cuisine-economies",
+      "destination": "/actualites/audit-energetique-cuisine-economies",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/formation-technicien-cuisine-competences",
+      "destination": "/actualites/formation-technicien-cuisine-competences",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/formation-technicien-cuisine-competences",
+      "destination": "/actualites/formation-technicien-cuisine-competences",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/marches-publics-restauration-collective",
+      "destination": "/actualites/marches-publics-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/marches-publics-restauration-collective",
+      "destination": "/actualites/marches-publics-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/ouvrir-restaurant-guide-technique-financier",
+      "destination": "/actualites/ouvrir-restaurant-guide-technique-financier",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/ouvrir-restaurant-guide-technique-financier",
+      "destination": "/actualites/ouvrir-restaurant-guide-technique-financier",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/gmao-sur-mesure-restauration-multi-sites",
+      "destination": "/actualites/gmao-sur-mesure-restauration-multi-sites",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/gmao-sur-mesure-restauration-multi-sites",
+      "destination": "/actualites/gmao-sur-mesure-restauration-multi-sites",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/panne-equipement-chr-gestion-urgence",
+      "destination": "/actualites/panne-equipement-chr-gestion-urgence",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/panne-equipement-chr-gestion-urgence",
+      "destination": "/actualites/panne-equipement-chr-gestion-urgence",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/audit-materiel-cuisine-collective-renouveler-ou-reparer",
+      "destination": "/actualites/audit-materiel-cuisine-collective-renouveler-ou-reparer",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/audit-materiel-cuisine-collective-renouveler-ou-reparer",
+      "destination": "/actualites/audit-materiel-cuisine-collective-renouveler-ou-reparer",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/haccp-cuisine-collective-points-controle-oublies",
+      "destination": "/actualites/haccp-cuisine-collective-points-controle-oublies",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/haccp-cuisine-collective-points-controle-oublies",
+      "destination": "/actualites/haccp-cuisine-collective-points-controle-oublies",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/cout-total-possession-materiel-cuisine-10-ans",
+      "destination": "/actualites/cout-total-possession-materiel-cuisine-10-ans",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/cout-total-possession-materiel-cuisine-10-ans",
+      "destination": "/actualites/cout-total-possession-materiel-cuisine-10-ans",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/economie-energie-restauration-collective",
+      "destination": "/actualites/economie-energie-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/economie-energie-restauration-collective",
+      "destination": "/actualites/economie-energie-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/label-qualite-cuisine-collective",
+      "destination": "/actualites/label-qualite-cuisine-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/label-qualite-cuisine-collective",
+      "destination": "/actualites/label-qualite-cuisine-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/guide-achat-materiel-restauration-collective",
+      "destination": "/actualites/guide-achat-materiel-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/guide-achat-materiel-restauration-collective",
+      "destination": "/actualites/guide-achat-materiel-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/sous-traitance-vs-internalisation-cuisine-collective",
+      "destination": "/actualites/sous-traitance-vs-internalisation-cuisine-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/sous-traitance-vs-internalisation-cuisine-collective",
+      "destination": "/actualites/sous-traitance-vs-internalisation-cuisine-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/maintenance-preventive-cuisine-collective",
+      "destination": "/actualites/maintenance-preventive-cuisine-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/maintenance-preventive-cuisine-collective",
+      "destination": "/actualites/maintenance-preventive-cuisine-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/digitalisation-restauration-collective",
+      "destination": "/actualites/digitalisation-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/digitalisation-restauration-collective",
+      "destination": "/actualites/digitalisation-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/actualites/conception-cuisine-centrale-erreurs",
+      "destination": "/actualites/conception-cuisine-centrale-erreurs",
+      "permanent": true
+    },
+    {
+      "source": "/ru/actualites/conception-cuisine-centrale-erreurs",
+      "destination": "/actualites/conception-cuisine-centrale-erreurs",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements",
+      "destination": "/services/audit-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements",
+      "destination": "/services/audit-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/maintenance-technique",
+      "destination": "/services/maintenance-technique",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/maintenance-technique",
+      "destination": "/services/maintenance-technique",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/suivi-chantier",
+      "destination": "/services/suivi-chantier",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/suivi-chantier",
+      "destination": "/services/suivi-chantier",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/marches-publics",
+      "destination": "/services/marches-publics",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/marches-publics",
+      "destination": "/services/marches-publics",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens",
+      "destination": "/services/formation-techniciens",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens",
+      "destination": "/services/formation-techniciens",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance-generaliste",
+      "destination": "/services/formation-maintenance-generaliste",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance-generaliste",
+      "destination": "/services/formation-maintenance-generaliste",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie",
+      "destination": "/services/formation-hotellerie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie",
+      "destination": "/services/formation-hotellerie",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp",
+      "destination": "/services/formation-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp",
+      "destination": "/services/formation-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation-installateurs",
+      "destination": "/services/digitalisation-installateurs",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation-installateurs",
+      "destination": "/services/digitalisation-installateurs",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/accompagnement-recrutement",
+      "destination": "/services/accompagnement-recrutement",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/accompagnement-recrutement",
+      "destination": "/services/accompagnement-recrutement",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/conception-cuisine-professionnelle",
+      "destination": "/services/conception-cuisine-professionnelle",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/conception-cuisine-professionnelle",
+      "destination": "/services/conception-cuisine-professionnelle",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/techacademy",
+      "destination": "/services/techacademy",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/techacademy",
+      "destination": "/services/techacademy",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/starter-pack",
+      "destination": "/services/audit-equipements/starter-pack",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/starter-pack",
+      "destination": "/services/audit-equipements/starter-pack",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/reprise-restaurant",
+      "destination": "/services/audit-equipements/reprise-restaurant",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/reprise-restaurant",
+      "destination": "/services/audit-equipements/reprise-restaurant",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/evolution-cuisine",
+      "destination": "/services/audit-equipements/evolution-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/evolution-cuisine",
+      "destination": "/services/audit-equipements/evolution-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/franchise",
+      "destination": "/services/audit-equipements/franchise",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/franchise",
+      "destination": "/services/audit-equipements/franchise",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/bilan-energetique",
+      "destination": "/services/audit-equipements/bilan-energetique",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/bilan-energetique",
+      "destination": "/services/audit-equipements/bilan-energetique",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/cctp-collectivites",
+      "destination": "/services/audit-equipements/cctp-collectivites",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/cctp-collectivites",
+      "destination": "/services/audit-equipements/cctp-collectivites",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/suivi-ouverture",
+      "destination": "/services/audit-equipements/suivi-ouverture",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/suivi-ouverture",
+      "destination": "/services/audit-equipements/suivi-ouverture",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/conception-marche-public",
+      "destination": "/services/audit-equipements/conception-marche-public",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/conception-marche-public",
+      "destination": "/services/audit-equipements/conception-marche-public",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/renouvellement-equipements",
+      "destination": "/services/audit-equipements/renouvellement-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/renouvellement-equipements",
+      "destination": "/services/audit-equipements/renouvellement-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/audit-equipements/evolution-cuisine-collectivite",
+      "destination": "/services/audit-equipements/evolution-cuisine-collectivite",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/audit-equipements/evolution-cuisine-collectivite",
+      "destination": "/services/audit-equipements/evolution-cuisine-collectivite",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation/presence-web",
+      "destination": "/services/digitalisation/presence-web",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation/presence-web",
+      "destination": "/services/digitalisation/presence-web",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation/boutique-en-ligne",
+      "destination": "/services/digitalisation/boutique-en-ligne",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation/boutique-en-ligne",
+      "destination": "/services/digitalisation/boutique-en-ligne",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation/nouvelle-image",
+      "destination": "/services/digitalisation/nouvelle-image",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation/nouvelle-image",
+      "destination": "/services/digitalisation/nouvelle-image",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation/gestion-gmao",
+      "destination": "/services/digitalisation/gestion-gmao",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation/gestion-gmao",
+      "destination": "/services/digitalisation/gestion-gmao",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation/logiciel-sav",
+      "destination": "/services/digitalisation/logiciel-sav",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation/logiciel-sav",
+      "destination": "/services/digitalisation/logiciel-sav",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/digitalisation/accompagnement-complet",
+      "destination": "/services/digitalisation/accompagnement-complet",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/digitalisation/accompagnement-complet",
+      "destination": "/services/digitalisation/accompagnement-complet",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/audit-competences",
+      "destination": "/services/formation-techniciens/audit-competences",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/audit-competences",
+      "destination": "/services/formation-techniciens/audit-competences",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/module-cuisson",
+      "destination": "/services/formation-techniciens/module-cuisson",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/module-cuisson",
+      "destination": "/services/formation-techniciens/module-cuisson",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/module-froid",
+      "destination": "/services/formation-techniciens/module-froid",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/module-froid",
+      "destination": "/services/formation-techniciens/module-froid",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/module-laverie",
+      "destination": "/services/formation-techniciens/module-laverie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/module-laverie",
+      "destination": "/services/formation-techniciens/module-laverie",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/module-buanderie",
+      "destination": "/services/formation-techniciens/module-buanderie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/module-buanderie",
+      "destination": "/services/formation-techniciens/module-buanderie",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/ventilation",
+      "destination": "/services/formation-techniciens/ventilation",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/ventilation",
+      "destination": "/services/formation-techniciens/ventilation",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/hygiene-haccp",
+      "destination": "/services/formation-techniciens/hygiene-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/hygiene-haccp",
+      "destination": "/services/formation-techniciens/hygiene-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/securite-gaz",
+      "destination": "/services/formation-techniciens/securite-gaz",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/securite-gaz",
+      "destination": "/services/formation-techniciens/securite-gaz",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/securite-incendie",
+      "destination": "/services/formation-techniciens/securite-incendie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/securite-incendie",
+      "destination": "/services/formation-techniciens/securite-incendie",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/conformite-electrique",
+      "destination": "/services/formation-techniciens/conformite-electrique",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/conformite-electrique",
+      "destination": "/services/formation-techniciens/conformite-electrique",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/traitement-eaux",
+      "destination": "/services/formation-techniciens/traitement-eaux",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/traitement-eaux",
+      "destination": "/services/formation-techniciens/traitement-eaux",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/legionelles-ecs",
+      "destination": "/services/formation-techniciens/legionelles-ecs",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/legionelles-ecs",
+      "destination": "/services/formation-techniciens/legionelles-ecs",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/icpe-environnement",
+      "destination": "/services/formation-techniciens/icpe-environnement",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/icpe-environnement",
+      "destination": "/services/formation-techniciens/icpe-environnement",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-techniciens/chiffrage-maintenance",
+      "destination": "/services/formation-techniciens/chiffrage-maintenance",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-techniciens/chiffrage-maintenance",
+      "destination": "/services/formation-techniciens/chiffrage-maintenance",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/base-technique-transversale",
+      "destination": "/services/formation-maintenance/base-technique-transversale",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/base-technique-transversale",
+      "destination": "/services/formation-maintenance/base-technique-transversale",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/methodologie-diagnostic",
+      "destination": "/services/formation-maintenance/methodologie-diagnostic",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/methodologie-diagnostic",
+      "destination": "/services/formation-maintenance/methodologie-diagnostic",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/electricite-appliquee",
+      "destination": "/services/formation-maintenance/electricite-appliquee",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/electricite-appliquee",
+      "destination": "/services/formation-maintenance/electricite-appliquee",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/hydraulique-pompes",
+      "destination": "/services/formation-maintenance/hydraulique-pompes",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/hydraulique-pompes",
+      "destination": "/services/formation-maintenance/hydraulique-pompes",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/thermique-chauffage",
+      "destination": "/services/formation-maintenance/thermique-chauffage",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/thermique-chauffage",
+      "destination": "/services/formation-maintenance/thermique-chauffage",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/froid-climatisation",
+      "destination": "/services/formation-maintenance/froid-climatisation",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/froid-climatisation",
+      "destination": "/services/formation-maintenance/froid-climatisation",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/ventilation-extraction",
+      "destination": "/services/formation-maintenance/ventilation-extraction",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/ventilation-extraction",
+      "destination": "/services/formation-maintenance/ventilation-extraction",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/mecanique-transmission",
+      "destination": "/services/formation-maintenance/mecanique-transmission",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/mecanique-transmission",
+      "destination": "/services/formation-maintenance/mecanique-transmission",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/materiel-cuisson",
+      "destination": "/services/formation-maintenance/materiel-cuisson",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/materiel-cuisson",
+      "destination": "/services/formation-maintenance/materiel-cuisson",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/analyse-devis-rapports",
+      "destination": "/services/formation-maintenance/analyse-devis-rapports",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/analyse-devis-rapports",
+      "destination": "/services/formation-maintenance/analyse-devis-rapports",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-maintenance/synthese-cas-reels",
+      "destination": "/services/formation-maintenance/synthese-cas-reels",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-maintenance/synthese-cas-reels",
+      "destination": "/services/formation-maintenance/synthese-cas-reels",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/catalogue",
+      "destination": "/services/formation-hotellerie/catalogue",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/catalogue",
+      "destination": "/services/formation-hotellerie/catalogue",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/reception-accueil",
+      "destination": "/services/formation-hotellerie/reception-accueil",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/reception-accueil",
+      "destination": "/services/formation-hotellerie/reception-accueil",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/gouvernance-housekeeping",
+      "destination": "/services/formation-hotellerie/gouvernance-housekeeping",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/gouvernance-housekeeping",
+      "destination": "/services/formation-hotellerie/gouvernance-housekeeping",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/service-salle-restaurant",
+      "destination": "/services/formation-hotellerie/service-salle-restaurant",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/service-salle-restaurant",
+      "destination": "/services/formation-hotellerie/service-salle-restaurant",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/bar-mixologie",
+      "destination": "/services/formation-hotellerie/bar-mixologie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/bar-mixologie",
+      "destination": "/services/formation-hotellerie/bar-mixologie",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/conciergerie-services-premium",
+      "destination": "/services/formation-hotellerie/conciergerie-services-premium",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/conciergerie-services-premium",
+      "destination": "/services/formation-hotellerie/conciergerie-services-premium",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/excellence-service-client",
+      "destination": "/services/formation-hotellerie/excellence-service-client",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/excellence-service-client",
+      "destination": "/services/formation-hotellerie/excellence-service-client",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/spa-bien-etre",
+      "destination": "/services/formation-hotellerie/spa-bien-etre",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/spa-bien-etre",
+      "destination": "/services/formation-hotellerie/spa-bien-etre",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/management-hotelier",
+      "destination": "/services/formation-hotellerie/management-hotelier",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/management-hotelier",
+      "destination": "/services/formation-hotellerie/management-hotelier",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "destination": "/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "destination": "/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/savoir-etre-elegance",
+      "destination": "/services/formation-hotellerie/savoir-etre-elegance",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/savoir-etre-elegance",
+      "destination": "/services/formation-hotellerie/savoir-etre-elegance",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/night-audit",
+      "destination": "/services/formation-hotellerie/night-audit",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/night-audit",
+      "destination": "/services/formation-hotellerie/night-audit",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/evenementiel-banquets",
+      "destination": "/services/formation-hotellerie/evenementiel-banquets",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/evenementiel-banquets",
+      "destination": "/services/formation-hotellerie/evenementiel-banquets",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/revenue-management",
+      "destination": "/services/formation-hotellerie/revenue-management",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/revenue-management",
+      "destination": "/services/formation-hotellerie/revenue-management",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/technologies-hotelieres",
+      "destination": "/services/formation-hotellerie/technologies-hotelieres",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/technologies-hotelieres",
+      "destination": "/services/formation-hotellerie/technologies-hotelieres",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-hotellerie/initiation-cuisine-pro",
+      "destination": "/services/formation-hotellerie/initiation-cuisine-pro",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-hotellerie/initiation-cuisine-pro",
+      "destination": "/services/formation-hotellerie/initiation-cuisine-pro",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/hygiene-alimentaire",
+      "destination": "/services/formation-haccp/hygiene-alimentaire",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/hygiene-alimentaire",
+      "destination": "/services/formation-haccp/hygiene-alimentaire",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/plan-maitrise-sanitaire",
+      "destination": "/services/formation-haccp/plan-maitrise-sanitaire",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/plan-maitrise-sanitaire",
+      "destination": "/services/formation-haccp/plan-maitrise-sanitaire",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/methode-haccp-7-principes",
+      "destination": "/services/formation-haccp/methode-haccp-7-principes",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/methode-haccp-7-principes",
+      "destination": "/services/formation-haccp/methode-haccp-7-principes",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/tracabilite-alimentaire",
+      "destination": "/services/formation-haccp/tracabilite-alimentaire",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/tracabilite-alimentaire",
+      "destination": "/services/formation-haccp/tracabilite-alimentaire",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/gestion-allergenes",
+      "destination": "/services/formation-haccp/gestion-allergenes",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/gestion-allergenes",
+      "destination": "/services/formation-haccp/gestion-allergenes",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/nettoyage-desinfection",
+      "destination": "/services/formation-haccp/nettoyage-desinfection",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/nettoyage-desinfection",
+      "destination": "/services/formation-haccp/nettoyage-desinfection",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/audit-interne-haccp",
+      "destination": "/services/formation-haccp/audit-interne-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/audit-interne-haccp",
+      "destination": "/services/formation-haccp/audit-interne-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/gestion-crise-sanitaire",
+      "destination": "/services/formation-haccp/gestion-crise-sanitaire",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/gestion-crise-sanitaire",
+      "destination": "/services/formation-haccp/gestion-crise-sanitaire",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/formation-formateurs-haccp",
+      "destination": "/services/formation-haccp/formation-formateurs-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/formation-formateurs-haccp",
+      "destination": "/services/formation-haccp/formation-formateurs-haccp",
+      "permanent": true
+    },
+    {
+      "source": "/en/services/formation-haccp/haccp-restauration-collective",
+      "destination": "/services/formation-haccp/haccp-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services/formation-haccp/haccp-restauration-collective",
+      "destination": "/services/formation-haccp/haccp-restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/restauration-commerciale",
+      "destination": "/secteurs/restauration-commerciale",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/restauration-commerciale",
+      "destination": "/secteurs/restauration-commerciale",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/restauration-collective",
+      "destination": "/secteurs/restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/restauration-collective",
+      "destination": "/secteurs/restauration-collective",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/gms-production",
+      "destination": "/secteurs/gms-production",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/gms-production",
+      "destination": "/secteurs/gms-production",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/entreprises-batiment",
+      "destination": "/secteurs/entreprises-batiment",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/entreprises-batiment",
+      "destination": "/secteurs/entreprises-batiment",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/installateurs-cuisine",
+      "destination": "/secteurs/installateurs-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/installateurs-cuisine",
+      "destination": "/secteurs/installateurs-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/architectes-bureaux-etude",
+      "destination": "/secteurs/architectes-bureaux-etude",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/architectes-bureaux-etude",
+      "destination": "/secteurs/architectes-bureaux-etude",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/cabinet-recrutement",
+      "destination": "/secteurs/cabinet-recrutement",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/cabinet-recrutement",
+      "destination": "/secteurs/cabinet-recrutement",
+      "permanent": true
+    },
+    {
+      "source": "/en/secteurs/blanchisserie-professionnelle",
+      "destination": "/secteurs/blanchisserie-professionnelle",
+      "permanent": true
+    },
+    {
+      "source": "/ru/secteurs/blanchisserie-professionnelle",
+      "destination": "/secteurs/blanchisserie-professionnelle",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/restaurant-le-gourmet",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/restaurant-le-gourmet",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/brasserie-express",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/brasserie-express",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/hotel-le-palace",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/hotel-le-palace",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/hotel-grand-confort",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/hotel-grand-confort",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/install-pro-services",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/install-pro-services",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/cuisine-collective",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/cuisine-collective",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/references/equipements-pro-plus",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/ru/references/equipements-pro-plus",
+      "destination": "/references",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine",
+      "destination": "/label-qualite/hygiene-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine",
+      "destination": "/label-qualite/hygiene-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/hygiene-personnelle",
+      "destination": "/label-qualite/hygiene-cuisine/hygiene-personnelle",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/hygiene-personnelle",
+      "destination": "/label-qualite/hygiene-cuisine/hygiene-personnelle",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/vetements-appropries",
+      "destination": "/label-qualite/hygiene-cuisine/vetements-appropries",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/vetements-appropries",
+      "destination": "/label-qualite/hygiene-cuisine/vetements-appropries",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/stockage-aliments",
+      "destination": "/label-qualite/hygiene-cuisine/stockage-aliments",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/stockage-aliments",
+      "destination": "/label-qualite/hygiene-cuisine/stockage-aliments",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/decongelation",
+      "destination": "/label-qualite/hygiene-cuisine/decongelation",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/decongelation",
+      "destination": "/label-qualite/hygiene-cuisine/decongelation",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/contamination-croisee",
+      "destination": "/label-qualite/hygiene-cuisine/contamination-croisee",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/contamination-croisee",
+      "destination": "/label-qualite/hygiene-cuisine/contamination-croisee",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/temperature-aliments",
+      "destination": "/label-qualite/hygiene-cuisine/temperature-aliments",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/temperature-aliments",
+      "destination": "/label-qualite/hygiene-cuisine/temperature-aliments",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/refroidissement-rapide",
+      "destination": "/label-qualite/hygiene-cuisine/refroidissement-rapide",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/refroidissement-rapide",
+      "destination": "/label-qualite/hygiene-cuisine/refroidissement-rapide",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/service-aliments",
+      "destination": "/label-qualite/hygiene-cuisine/service-aliments",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/service-aliments",
+      "destination": "/label-qualite/hygiene-cuisine/service-aliments",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/nettoyage-equipements",
+      "destination": "/label-qualite/hygiene-cuisine/nettoyage-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/nettoyage-equipements",
+      "destination": "/label-qualite/hygiene-cuisine/nettoyage-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/en/label-qualite/hygiene-cuisine/lavage-vaisselle",
+      "destination": "/label-qualite/hygiene-cuisine/lavage-vaisselle",
+      "permanent": true
+    },
+    {
+      "source": "/ru/label-qualite/hygiene-cuisine/lavage-vaisselle",
+      "destination": "/label-qualite/hygiene-cuisine/lavage-vaisselle",
+      "permanent": true
+    },
+    {
+      "source": "/en/brochure-conception-cuisine",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/brochure-conception-cuisine",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/brochure-conception-cuisine-en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/brochure-conception-cuisine-en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/brochure-restauration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/brochure-restauration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/brochure-label-benin",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/brochure-label-benin",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/brochure-societes-restauration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/brochure-societes-restauration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/brochure-formation-techniciens",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/brochure-formation-techniciens",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/mentions-legales",
+      "destination": "/mentions-legales",
+      "permanent": true
+    },
+    {
+      "source": "/ru/mentions-legales",
+      "destination": "/mentions-legales",
+      "permanent": true
+    },
+    {
+      "source": "/en/cgv",
+      "destination": "/cgv",
+      "permanent": true
+    },
+    {
+      "source": "/ru/cgv",
+      "destination": "/cgv",
+      "permanent": true
+    },
+    {
+      "source": "/en/politique-confidentialite",
+      "destination": "/politique-confidentialite",
+      "permanent": true
+    },
+    {
+      "source": "/ru/politique-confidentialite",
+      "destination": "/politique-confidentialite",
+      "permanent": true
+    },
+    {
+      "source": "/ru",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/:chemin*",
+      "destination": "/:chemin*",
+      "permanent": true
+    }
+  ]
+}

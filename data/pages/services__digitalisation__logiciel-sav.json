@@ -1,0 +1,10 @@
+{
+ "chemin": "/services/digitalisation/logiciel-sav",
+ "famille": "service",
+ "h1": "Logiciel de gestion SAV",
+ "titre": "",
+ "description": "",
+ "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
+ "html": "<section><a href=\"/services/digitalisation-installateurs\"></a><h1>Logiciel de gestion SAV</h1><p>Structurez votre service après-vente avec un logiciel dédié pour améliorer la satisfaction client</p><img src=\"/img/digital-sav-software.webp\" alt=\"Logiciel SAV\" width=\"800\" height=\"500\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Notre Approche</h3><p>Un service après-vente efficace est clé pour fidéliser vos clients. Nous mettons en place un logiciel complet qui centralise toutes vos interactions SAV et améliore votre réactivité.</p></div><div class=\"carte\"><h3>Prestations Incluses</h3><ul><li><p>Logiciel SAV complet</p></li><li><p>Suivi organisation RDV technique</p></li><li><p>Gestion des demandes clients</p></li><li><p>Base de données équipements</p></li><li><p>Historique interventions</p></li><li><p>Gestion des pièces détachées</p></li><li><p>Facturation intégrée</p></li><li><p>Reporting satisfaction client</p></li></ul></div><div class=\"carte\"><h3>Bénéfices</h3><ul><li><p>Satisfaction client maximisée</p></li><li><p>Réactivité accrue</p></li><li><p>Fidélisation renforcée</p></li><li><p>Organisation optimale</p></li><li><p>Traçabilité totale</p></li><li><p>Rentabilité SAV améliorée</p></li></ul></div></div><div class=\"carte\"><h2>Tarif du module</h2><p>Solution SAV professionnelle</p><p>3 550€</p><p>HT</p><div class=\"grille\"><div class=\"carte\"><p>Logiciel SAV complet</p></div><div class=\"carte\"><p>Formation équipes</p></div><div class=\"carte\"><p>Paramétrage sur-mesure</p></div><div class=\"carte\"><p>Support 6 mois inclus</p></div></div></div><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Commander ce module</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
+ "schemas": []
+}

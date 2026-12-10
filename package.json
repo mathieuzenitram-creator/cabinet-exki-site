@@ -1,0 +1,14 @@
+{
+  "name": "cabinet-exki-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine Cabinet EXKI — conseil, audit et formation pour les acteurs de la restauration",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node check.mjs",
+    "redirections": "node outils/redirections.mjs",
+    "dev": "node build.mjs && npx --yes serve public -l 3000"
+  }
+}

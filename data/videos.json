@@ -1,0 +1,72 @@
+{
+ "/label-qualite/hygiene-cuisine/hygiene-personnelle": [
+  {
+   "id": "ZvTfX13eafE",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/vetements-appropries": [
+  {
+   "id": "qTd6JSHa98s",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/stockage-aliments": [
+  {
+   "id": "LLG1CipvK9g",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/decongelation": [
+  {
+   "id": "25s4JuWnvOU",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/contamination-croisee": [
+  {
+   "id": "s3VsZUqQ0dM",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/temperature-aliments": [
+  {
+   "id": "RUeVNCEDbCo",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/refroidissement-rapide": [
+  {
+   "id": "wi4bo3MrGBU",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/service-aliments": [
+  {
+   "id": "RUeVNCEDbCo",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/nettoyage-equipements": [
+  {
+   "id": "fXyn4oWsjBE",
+   "titre": "Vidéo"
+  }
+ ],
+ "/label-qualite/hygiene-cuisine/lavage-vaisselle": [
+  {
+   "id": "XUnCRJU3JaA",
+   "titre": "Vidéo"
+  }
+ ],
+ "/services/formation-hotellerie/initiation-cuisine-pro": [
+  {
+   "id": "oSa4zoUo1V4",
+   "titre": "Les bases de la cuisine professionnelle"
+  },
+  {
+   "id": "ZJy1ajvMU1k",
+   "titre": "Les bases de la cuisine professionnelle"
+  }
+ ]
+}

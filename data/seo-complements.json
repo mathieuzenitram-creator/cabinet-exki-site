@@ -1,0 +1,64 @@
+{
+  "/": {
+    "description": "Cabinet EXKI conseille restaurants, hôtels, collectivités et installateurs de cuisine professionnelle : audit d'équipements, formation technique et HACCP, digitalisation."
+  },
+  "/catalogue": {
+    "description": "Catalogue des prestations de Cabinet EXKI : audit et conseil d'équipements, formation des techniciens, marchés publics, digitalisation. Packs et tarifs indicatifs."
+  },
+  "/cgv": {
+    "titre": "Conditions générales de prestations | Cabinet EXKI",
+    "description": "Conditions générales applicables aux prestations de conseil, d'audit et de formation de Cabinet EXKI, SAS immatriculée au RCS de Dieppe."
+  },
+  "/mentions-legales": {
+    "titre": "Mentions légales | Cabinet EXKI",
+    "description": "Mentions légales du site cabinet-exki.com : éditeur, siège social, immatriculation et hébergement."
+  },
+  "/politique-confidentialite": {
+    "titre": "Politique de confidentialité | Cabinet EXKI",
+    "description": "Comment Cabinet EXKI collecte, utilise et protège les données personnelles des utilisateurs du site, conformément au RGPD."
+  },
+  "/services/audit-equipements/bilan-energetique": {
+    "titre": "Bilan énergétique des équipements de cuisine | EXKI",
+    "description": "Mesure des consommations réelles de vos équipements de cuisine, gisements d'économies, calcul du retour sur investissement et pistes de financement."
+  },
+  "/services/audit-equipements/cctp-collectivites": {
+    "titre": "Rédaction du CCTP cuisine pour collectivités | EXKI",
+    "description": "Rédaction du CCTP de vos appels d'offres en restauration collective : école, hôpital, EHPAD, administration. Besoins, prescriptions techniques, analyse des offres."
+  },
+  "/services/audit-equipements/evolution-cuisine": {
+    "titre": "Moderniser ou agrandir sa cuisine professionnelle | EXKI",
+    "description": "Nouveaux menus, hausse de production, diversification : nous étudions l'évolution de votre cuisine professionnelle et les solutions d'extension adaptées."
+  },
+  "/services/audit-equipements/franchise": {
+    "titre": "Équipements standardisés pour franchise de restauration | EXKI",
+    "description": "Définition d'un parc d'équipements standardisé pour reproduire votre concept de restauration en franchise : cahier des charges et guide d'implantation."
+  },
+  "/services/audit-equipements/reprise-restaurant": {
+    "titre": "Audit des équipements avant reprise d'un restaurant | EXKI",
+    "description": "Avant de reprendre un restaurant, faites auditer ses équipements : état réel, mise aux normes, coûts à prévoir et priorités d'investissement."
+  },
+  "/services/audit-equipements/suivi-ouverture": {
+    "titre": "Accompagnement jusqu'à l'ouverture du restaurant | EXKI",
+    "description": "Un chef de projet unique de la conception à l'ouverture : coordination des intervenants, réception des équipements et mise en service."
+  },
+  "/services/digitalisation/accompagnement-complet": {
+    "titre": "Accompagnement digital complet | Cabinet EXKI",
+    "description": "Présence web, boutique en ligne, image de marque, GMAO et logiciel SAV regroupés dans un accompagnement suivi pour les professionnels de la cuisine."
+  },
+  "/services/digitalisation/boutique-en-ligne": {
+    "titre": "Créer une boutique en ligne professionnelle | EXKI",
+    "description": "Création d'une boutique en ligne pour vendre vos produits et services : catalogue, paiement, livraison et suivi des ventes."
+  },
+  "/services/digitalisation/logiciel-sav": {
+    "titre": "Logiciel de gestion SAV pour installateurs | EXKI",
+    "description": "Mise en place d'un logiciel de service après-vente : centralisation des demandes, planification des interventions et suivi des clients."
+  },
+  "/services/digitalisation/nouvelle-image": {
+    "titre": "Identité visuelle et image de marque | Cabinet EXKI",
+    "description": "Logo, charte graphique et supports : nous construisons une image de marque cohérente pour les entreprises de la cuisine professionnelle."
+  },
+  "/services/digitalisation/presence-web": {
+    "titre": "Présence web pour professionnels de la cuisine | EXKI",
+    "description": "État des lieux de votre visibilité, site internet, fiche Google et réseaux : une présence en ligne professionnelle qui vous amène des clients."
+  }
+}

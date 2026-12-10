@@ -1,0 +1,28 @@
+{
+ "chemin": "/services/techacademy",
+ "famille": "service",
+ "h1": "EXKI TechAcademy",
+ "titre": "TechAcademy Techniciens Cuisine | Cabinet EXKI",
+ "description": "Rejoignez la communauté EXKI TechAcademy : QCM, ressources techniques et entraide pour techniciens cuisine pro et frigoristes.",
+ "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
+ "html": "<ol><li><a href=\"/\"><p>Accueil</p></a></li><li><a href=\"/\"><p>Accueil</p></a></li><li><a href=\"/services/formation\"><p>Formation</p></a></li><li><a href=\"/services/techacademy\"><p>EXKI TechAcademy</p></a></li></ol><section><img src=\"/img/techacademy-hero.webp\" alt=\"Communauté de techniciens EXKI TechAcademy\" width=\"1280\" height=\"720\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><div class=\"carte\"><p>La communauté des techniciens</p></div><h1>EXKI TechAcademy</h1><p>La communauté des techniciens de cuisine professionnelle et frigoristes.</p><p>Rejoignez un réseau de professionnels passionnés. Évaluez vos compétences, partagez votre expertise et progressez ensemble grâce à des ressources techniques de qualité.</p><a href=\"/techacademy/login\">Rejoindre la communauté</a><a href=\"/qcm\">Passer un QCM</a></div><div class=\"grille\"><div class=\"carte\"><p>7</p><p>Catégories QCM</p></div><div class=\"carte\"><p>350+</p><p>Questions techniques</p></div><div class=\"carte\"><p>14</p><p>Modules de formation</p></div><div class=\"carte\"><p>4</p><p>Niveaux de progression</p></div></div></div></section><section><p>Notre communauté</p><h2>Bien plus qu'un portail de formation</h2><p>EXKI TechAcademy rassemble les <strong>techniciens de cuisine professionnelle</strong> et <strong>frigoristes</strong> autour d'un objectif commun : l'excellence technique et l'entraide entre professionnels.</p><div class=\"grille\"><h3>Entraide entre pairs</h3><p>Partagez vos expériences et bénéficiez du savoir-faire de techniciens cuisine pro et frigoristes de toute la France</p><h3>Montée en compétences</h3><p>Progressez du niveau Débutant à Expert grâce à des parcours structurés et des évaluations régulières</p><h3>Réseau professionnel</h3><p>Intégrez un réseau de techniciens qualifiés en cuisine professionnelle et froid commercial / climatisation</p><h3>Ressources partagées</h3><p>Accédez à une base de connaissances collaborative : schémas, diagnostics, retours terrain et bonnes pratiques</p></div><div class=\"carte\"><h3>À qui s'adresse la TechAcademy ?</h3><div class=\"grille\"><div class=\"carte\"><p>Techniciens de cuisine professionnelle</p></div><div class=\"carte\"><p>Frigoristes (froid commercial &amp; climatisation)</p></div><div class=\"carte\"><p>Techniciens SAV équipements CHR</p></div><div class=\"carte\"><p>Installateurs cuisine professionnelle</p></div><div class=\"carte\"><p>Techniciens de maintenance multi-technique</p></div><div class=\"carte\"><p>Apprentis et techniciens en reconversion</p></div></div></div></section><section><p>Fonctionnalités</p><h2>Les outils de la communauté</h2><p>Évaluations, documentation technique et ressources pédagogiques réunis dans un seul portail</p><div class=\"grille\"><a href=\"/qcm\"><h3>QCM d'évaluation</h3><p>Disponible</p><p>Testez vos connaissances techniques avec nos questionnaires par catégorie et niveau de difficulté</p><p>Accéder</p></a><a href=\"/qcm/resultats\"><h3>Suivi des résultats</h3><p>Disponible</p><p>Consultez vos scores, votre progression et les recommandations personnalisées après chaque évaluation</p><p>Accéder</p></a><h3>Bibliothèque technique</h3><p>Bientôt</p><p>Accédez à des guides techniques, manuels fabricants, fiches de raccordement électrique et astuces métier</p><h3>Manuels produits</h3><p>Bientôt</p><p>Documentation des plus grands fabricants : Rational, Electrolux, Hobart, Winterhalter et bien d'autres</p><h3>Schémas techniques</h3><p>Bientôt</p><p>Raccordements électriques type (démarrage étoile/triangle), schémas hydrauliques et pneumatiques</p><h3>Astuces terrain</h3><p>Bientôt</p><p>Conseils pratiques et retours d'expérience de techniciens confirmés pour résoudre les cas courants</p></div></section><section><h2>Rejoignez la communauté TechAcademy</h2><p>Technicien cuisine pro ou frigoriste ? Intégrez un réseau de professionnels engagés et faites progresser votre carrière.</p><a href=\"/techacademy/login\">Rejoindre la communauté</a><a href=\"/nous-contacter\">Contacter un formateur</a></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "serviceType": "TechAcademy",
+   "name": "TechAcademy",
+   "provider": {
+    "@type": "ProfessionalService",
+    "name": "Cabinet EXKI",
+    "url": "https://cabinet-exki.com"
+   },
+   "description": "Communauté de techniciens cuisine pro : QCM, ressources techniques, entraide.",
+   "url": "https://cabinet-exki.com/services/techacademy",
+   "areaServed": {
+    "@type": "Country",
+    "name": "France"
+   }
+  }
+ ]
+}

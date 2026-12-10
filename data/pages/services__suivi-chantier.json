@@ -1,0 +1,28 @@
+{
+ "chemin": "/services/suivi-chantier",
+ "famille": "service",
+ "h1": "Suivi de Chantier & Maîtrise d'Ouvrage",
+ "titre": "Suivi de Chantier Cuisine Pro | Cabinet EXKI",
+ "description": "Pilotage et suivi de chantier cuisine professionnelle : réception, contrôle qualité, coordination. Cabinet EXKI.",
+ "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
+ "html": "<section><h1>Suivi de Chantier &amp; Maîtrise d'Ouvrage</h1><p>Expertise technique pour garantir des équipements durables et fiables grâce à une installation maîtrisée et adaptée</p><img src=\"/img/secteur-entreprises-batiment.webp\" alt=\"Suivi de chantier\" width=\"1024\" height=\"640\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Notre Approche</h3><p>La durabilité et la fiabilité de vos équipements de cuisine professionnelle dépendent avant tout de la qualité de leur installation. Notre forte expérience technique nous permet d'assurer une maîtrise d'ouvrage complète, du conseil à la mise en service, garantissant que chaque équipement soit parfaitement adapté et correctement installé.</p><p>Un matériel bien installé et bien adapté dure très longtemps.</p></div><div class=\"carte\"><h3>Nos Prestations</h3><ul><li><p>Analyse approfondie de vos besoins et contraintes d'exploitation</p></li><li><p>Conseil expert sur le choix des équipements les plus adaptés et durables</p></li><li><p>Maîtrise d'ouvrage complète : pilotage et coordination du projet</p></li><li><p>Suivi de chantier rigoureux avec contrôle qualité à chaque étape</p></li><li><p>Validation technique des installations et raccordements</p></li><li><p>Vérification minutieuse des réglages et optimisation des performances</p></li><li><p>Réception technique et formation à l'utilisation optimale</p></li><li><p>Suivi post-installation pour garantir la fiabilité dans le temps</p></li></ul></div><div class=\"carte\"><h3>Bénéfices</h3><ul><li><p>Investissement protégé : équipements durables et fiables</p></li><li><p>Installation parfaitement adaptée à votre exploitation</p></li><li><p>Performances optimales dès la mise en service</p></li><li><p>Réduction drastique des risques de panne et de mauvais fonctionnement</p></li><li><p>Respect des délais et du budget</p></li><li><p>Tranquillité d'esprit grâce à une expertise technique avérée</p></li></ul></div></div><h3>Nos Packs Tarifaires</h3><p>Choisissez la formule qui correspond le mieux à vos besoins</p><div class=\"carte\"><h3>Pack Supervision</h3><p>À partir de 1 500€</p><p>Contrôle qualité essentiel</p><ul><li><p>Analyse besoins et contraintes</p></li><li><p>Conseil choix équipements</p></li><li><p>Validation technique installations</p></li><li><p>Support par email (48h)</p></li></ul></div><div class=\"carte\"><p>Populaire</p><h3>Pack Maîtrise</h3><p>À partir de 3 500€</p><p>Pilotage complet de votre projet</p><ul><li><p>Tout du Pack Supervision</p></li><li><p>Maîtrise d'ouvrage complète</p></li><li><p>Suivi de chantier rigoureux</p></li><li><p>Contrôle qualité à chaque étape</p></li><li><p>Support prioritaire</p></li></ul></div><div class=\"carte\"><h3>Pack Garantie</h3><p>À partir de 6 500€</p><p>Fiabilité maximale et sérénité totale</p><ul><li><p>Tout du Pack Maîtrise</p></li><li><p>Optimisation performances avancée</p></li><li><p>Réception technique approfondie</p></li><li><p>Formation utilisation optimale</p></li><li><p>Suivi post-installation 6 mois</p></li><li><p>Garantie fiabilité long terme</p></li></ul></div><div class=\"carte\"><h3>Pack Sur Mesure</h3><p>Devis personnalisé</p><p>Une solution entièrement adaptée à vos besoins spécifiques</p><ul><li><p>Analyse détaillée de vos besoins</p></li><li><p>Proposition personnalisée</p></li><li><p>Flexibilité totale</p></li><li><p>Accompagnement dédié</p></li><li><p>Tarification sur mesure</p></li></ul></div><p>* Les tarifs sont indicatifs et peuvent varier selon la complexité du projet. Tous nos prix sont HT et sujets à devis personnalisé.</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un accompagnement</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "serviceType": "Suivi de Chantier Cuisine Pro",
+   "name": "Suivi de Chantier Cuisine Pro",
+   "provider": {
+    "@type": "ProfessionalService",
+    "name": "Cabinet EXKI",
+    "url": "https://cabinet-exki.com"
+   },
+   "description": "Pilotage et suivi de chantier cuisine professionnelle.",
+   "url": "https://cabinet-exki.com/services/suivi-chantier",
+   "areaServed": {
+    "@type": "Country",
+    "name": "France"
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "fr": "/equipe",
+ "chemin": "/en/equipe",
+ "famille": "rubrique",
+ "titre": "The firm and its team | Cabinet EXKI",
+ "description": "Cabinet EXKI is an independent consulting firm for the food service industry, founded by Eric Portier and Christophe Saïs. Offices in Rouen, Bergerac and Aix-en-Provence.",
+ "h1": "The firm",
+ "html": "<section><h1>The firm</h1>\n<p>An independent consulting firm for the food service industry. We sell no equipment — only our expertise.</p></section>\n<section><div class=\"titre-section\"><h2>Founders</h2></div>\n<div class=\"grille\">\n <div class=\"carte\"><img src=\"/img/team-eric.webp\" alt=\"Eric Portier\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\"><h3>Eric Portier</h3><p>CEO and co-founder. Food service equipment specialist with more than 35 years of experience advising professionals.</p></div>\n <div class=\"carte\"><img src=\"/img/team-christophe.webp\" alt=\"Christophe Saïs\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\"><h3>Christophe Saïs</h3><p>CTO and co-founder. Engineer specialised in the maintenance and optimisation of professional kitchen equipment.</p></div>\n</div></section>\n<section><div class=\"titre-section\"><h2>Consultants</h2></div>\n<div class=\"grille\">\n <div class=\"carte\"><img src=\"/img/team-mathieu.webp\" alt=\"Mathieu Martinez\" width=\"400\" height=\"400\" loading=\"lazy\" decoding=\"async\"><h3>Mathieu Martinez</h3><p>Digital transformation and coaching for kitchen installers: public tenders, technical training, business development.</p></div>\n <div class=\"carte\"><img src=\"/img/team-laurent.webp\" alt=\"Laurent Lemetteil\" width=\"400\" height=\"400\" loading=\"lazy\" decoding=\"async\"><h3>Laurent Lemetteil</h3><p>HACCP consultant: food hygiene and compliance support for establishments.</p></div>\n</div></section>"
+}
