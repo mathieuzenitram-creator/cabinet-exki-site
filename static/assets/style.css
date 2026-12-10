@@ -77,14 +77,14 @@ li::marker { color: var(--encre-douce); }
 .marque img { width: auto; height: 2.1rem; }
 .menu { display: none; }
 .nav-large { display: flex; align-items: center; gap: 1.6rem; }
-.nav-large ul, .menu ul { display: flex; gap: 1.35rem; list-style: none; margin: 0; padding: 0; }
+.nav-large ul, .menu ul { display: flex; gap: clamp(.9rem, 1.4vw, 1.35rem); list-style: none; margin: 0; padding: 0; }
 .nav-large li, .menu li { margin: 0; }
-.nav-large ul a, .menu ul a { color: var(--encre); text-decoration: none; font-size: .95rem; padding: .3rem 0; border-bottom: 1px solid transparent; }
+.nav-large ul a, .menu ul a { color: var(--encre); text-decoration: none; font-size: .95rem; white-space: nowrap; padding: .3rem 0; border-bottom: 1px solid transparent; }
 .nav-large ul a:hover, .nav-large ul a[aria-current] { border-bottom-color: var(--laiton); }
 .entete__contact { font-size: .95rem; font-weight: 500; text-decoration: none; padding: .55em 1em; border: 1px solid var(--bleu); white-space: nowrap; }
 .entete__contact:hover { background: var(--bleu); color: var(--blanc); }
 
-@media (max-width: 1080px) {
+@media (max-width: 1240px) {
   .nav-large { display: none; }
   .menu { display: block; position: static; }
   .menu summary { display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; cursor: pointer; list-style: none; }
