@@ -63,7 +63,7 @@ export default async function handler(req, res) {
   const corps = await lireCorps(req);
   const json = String(req.headers['content-type'] || '').includes('application/json');
   const en = corps.langue === 'en';
-  const tel = en ? '+33 7 83 53 43 16' : TEL;
+  const tel = en ? '+33 6 41 83 02 78' : TEL;
   const reponse = (statut, erreur, extra = {}) => {
     if (!json) {
       // Formulaire envoyé sans JavaScript
@@ -155,7 +155,7 @@ export default async function handler(req, res) {
         from: EXPEDITEUR, to: [email], reply_to: DESTINATION.split(',')[0].trim(),
         subject: en ? 'We have received your enquiry — Cabinet EXKI' : 'Nous avons bien reçu votre demande — Cabinet EXKI',
         text: en
-          ? `Hello ${nom},\n\nThank you for your enquiry (${sujet}). We will reply within one working day.\n\nYour message:\n${message}\n\nCabinet EXKI\n+33 7 83 53 43 16 — ${DESTINATION}`
+          ? `Hello ${nom},\n\nThank you for your enquiry (${sujet}). We will reply within one working day.\n\nYour message:\n${message}\n\nCabinet EXKI\n+33 6 41 83 02 78 — ${DESTINATION}`
           : `Bonjour ${nom},\n\nNous avons bien reçu votre demande (${sujet}). Nous revenons vers vous sous un jour ouvré.\n\nVotre message :\n${message}\n\nCabinet EXKI\nConseil, audit et formation pour les acteurs de la restauration\n${TEL} — ${DESTINATION}`,
       }).catch((e) => console.warn('Accusé de réception non envoyé :', e?.message));
     }
