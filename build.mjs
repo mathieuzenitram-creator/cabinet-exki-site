@@ -126,7 +126,41 @@ function contenuAccueil(p) {
   const sections = p.html.match(/<section>.*?<\/section>/gs) || [];
   // Repères (sans la mission de Cotonou, mise en avant plus haut), actualités, FAQ, présentation, implantations
   const reperes = (sections[2] || '').replace(/<p>Mission en cours[\s\S]*?(?=<a href="\/references">)/, '');
-  const suite = [reperes, ...sections.slice(3)].filter((s) => s && !/Contactez-nous/.test(s)).join('\n');
+  // Quatre derniers articles, dans l'ordre de la page Actualités
+  const liste = toutes.get('/actualites')?.html || '';
+  const articles = [...liste.matchAll(/<a href="(\/actualites\/[^"]+)"><div class="carte">([^<]*)<\/div><h3>([^<]*)<\/h3><p>([^<]*)<\/p><p>[^<]*<\/p><p>([^<]*)<\/p>/g)]
+    .filter(([, lien]) => toutes.has(lien)).slice(0, 4);
+  const blocArticles = `<section class="bande bande--chaude"><div class="bande__inner">
+  <div class="bande__tete"><h2>Conseils et réglementation</h2><a href="/actualites">Tous les articles</a></div>
+  <ul class="articles">${articles.map(([, lien, cat, titre, resume, date]) => `<li data-segment="${segmentDe(lien) || ''}"><a href="${lien}"><span class="articles__cat">${cat}</span><h3>${titre}</h3><p>${resume}</p><span class="articles__date">${date}</span></a></li>`).join('')}</ul>
+</div></section>`;
+  // Questions fréquentes en accordéon (mêmes questions que le schéma FAQPage)
+  const faq = (p.schemas || []).find((s) => s['@type'] === 'FAQPage');
+  const blocFaq = faq ? `<section class="bloc-accueil faq-accueil">
+  <h2>Questions fréquentes</h2>
+  <div>${faq.mainEntity.map((q) => `<details><summary>${esc(q.name)}</summary><p>${esc(q.acceptedAnswer.text)}</p></details>`).join('')}</div>
+</section>` : '';
+  const blocCabinet = `<section class="bande bande--inox"><div class="bande__inner cabinet-accueil">
+  <div>
+    <h2>Un cabinet de praticiens</h2>
+    <p>Cabinet EXKI a été fondé par Eric Portier, spécialiste des équipements de cuisine professionnelle depuis plus de trente-cinq ans, et Christophe Saïs, ingénieur en maintenance et optimisation des équipements.</p>
+    <p>Nous ne vendons aucun matériel : nos recommandations ne dépendent d’aucun fabricant ni distributeur. Nos formateurs et consultants viennent du terrain, de l’installation et du SAV.</p>
+    <p><a href="/equipe">Découvrir l’équipe</a></p>
+  </div>
+  <ul class="equipe-accueil">
+    <li><img src="/img/team-eric.webp" alt="Eric Portier" width="1024" height="1024" loading="lazy" decoding="async"><strong>Eric Portier</strong><span>Président, cofondateur</span></li>
+    <li><img src="/img/team-christophe.webp" alt="Christophe Saïs" width="1024" height="1024" loading="lazy" decoding="async"><strong>Christophe Saïs</strong><span>Directeur technique, cofondateur</span></li>
+  </ul>
+</div></section>`;
+  const blocAgences = `<section class="bloc-accueil agences-accueil">
+  <h2>Trois agences, une intervention nationale</h2>
+  <ul>
+    <li><a href="/agences/normandie"><span class="agences-accueil__ville">Rouen</span><span>Siège — Normandie, Île-de-France, Hauts-de-France</span></a></li>
+    <li><a href="/agences/nouvelle-aquitaine"><span class="agences-accueil__ville">Bergerac</span><span>Sud-Ouest — Nouvelle-Aquitaine, Occitanie</span></a></li>
+    <li><a href="/agences/paca"><span class="agences-accueil__ville">Aix-en-Provence</span><span>Sud-Est — PACA, Auvergne-Rhône-Alpes</span></a></li>
+  </ul>
+</section>`;
+  const suite = [reperes.replace('<section>', '<section class="bloc-accueil reperes-accueil">'), blocArticles, blocFaq, blocCabinet, blocAgences].join('\n');
   const porte = (cls, lien, nom, texte, img, alt, w, h) => `<a class="porte porte--${cls}" href="${lien}">
     <span class="porte__vous">Vous êtes</span>
     <h2>${nom}</h2>
@@ -163,7 +197,7 @@ function contenuAccueil(p) {
     <p><a href="/references">Voir nos références</a></p>
   </div>
 </section>
-<section class="bloc-accueil realisations">
+<section class="bande bande--inox"><div class="bande__inner realisations">
   <h2>Réalisations du bureau d’études</h2>
   <p>Modélisations 3D produites par le cabinet pour ses projets de cuisine et de restauration.</p>
   <ul>
@@ -173,7 +207,7 @@ function contenuAccueil(p) {
     <li><figure><img src="/img/realisation-terrasse.webp" alt="Modélisation 3D d’une terrasse de restaurant et de son mobilier" width="1200" height="758" loading="lazy" decoding="async"><figcaption>Terrasse et mobilier</figcaption></figure></li>
   </ul>
   <p><a href="/services/conception-cuisine-professionnelle">Découvrir la conception de cuisine</a></p>
-</section>
+</div></section>
 ${suite}`;
 }
 
