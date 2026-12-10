@@ -71,6 +71,9 @@ for f in sorted(glob.glob(f'{SRC}/*.json')):
                 p['schemas'].append(x)
             if x.get('@type') == 'Article': p['date'] = x.get('datePublished', '')[:10]; p['maj'] = x.get('dateModified', '')[:10]
     nom = (r.strip('/').replace('/', '__') or 'accueil') + '.json'
+    existant = os.path.join(OUT, nom)
+    if os.path.exists(existant) and json.load(open(existant)).get('redige'):
+        continue  # page réécrite à la main depuis la migration : ne pas l'écraser
     json.dump(p, open(os.path.join(OUT, nom), 'w'), ensure_ascii=False, indent=1)
     pages.append(r)
 json.dump(dims, open('data/images.json', 'w'), indent=0)

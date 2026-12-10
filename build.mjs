@@ -22,7 +22,7 @@ const sansEmoji = (s) => s.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F
 // Petites corrections de forme héritées de l'extraction
 function harmoniser(h) {
   h = h.replace(/^<ol>(?:(?!<\/ol>)[\s\S])*?Accueil[\s\S]*?<\/ol>/, '');               // fil d'Ariane interne de Lovable
-  if (!h.startsWith('<section>')) {                                                      // ouverture hors section
+  if (!h.startsWith('<section')) {                                                      // ouverture hors section
     const i = h.indexOf('<section>');
     h = i < 0 ? `<section>${h}</section>` : `<section>${h.slice(0, i)}</section>${h.slice(i)}`;
   }
@@ -168,7 +168,7 @@ ${suite}`;
 // --- Pages FR ----------------------------------------------------------------
 for (const p of toutes.values()) {
   if (p.chemin === '/nous-contacter') continue; // gabarit dédié plus bas
-  const m = miettes(p.chemin, p.h1);
+  const m = miettes(p.chemin, p.ariane || p.h1);
   const en = pagesEn.get(p.chemin);
   const alternates = en ? [{ langue: 'fr', chemin: p.chemin }, { langue: 'en', chemin: en.chemin }, { langue: 'x-default', chemin: p.chemin }] : [];
   const html = videos[p.chemin] ? p.html.replace('</section>', blocVideo(p) + '</section>') : p.html;

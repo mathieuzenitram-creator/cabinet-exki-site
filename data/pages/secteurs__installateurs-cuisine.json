@@ -1,10 +1,43 @@
 {
  "chemin": "/secteurs/installateurs-cuisine",
  "famille": "secteur",
- "h1": "Installateurs de Cuisine Professionnelle",
- "titre": "Installateurs Cuisine Pro | Cabinet EXKI",
- "description": "Formation, support technique, GMAO et digitalisation SAV pour installateurs cuisine professionnelle et frigoristes.",
- "motsCles": "installateur cuisine professionnelle, formation technicien cuisine, support technique CHR, digitalisation installateur",
- "html": "<section><h1>Installateurs de Cuisine Professionnelle</h1><p>Votre partenaire technique privilégié. Nous vous accompagnons avec notre expertise pour garantir la réussite de vos installations et interventions.</p></section><section><h2>Nos Services pour les Installateurs</h2><div class=\"grille\"><h3>Support technique expert</h3><p>Assistance technique pointue pour résoudre vos problématiques d'installation</p><h3>Formation aux nouveaux équipements</h3><p>Sessions de formation sur les dernières technologies et équipements</p><h3>Documentation technique complète</h3><p>Accès à tous les manuels techniques et plans d'installation</p><h3>Fourniture de pièces détachées</h3><p>Service rapide de fourniture de pièces de rechange certifiées</p><h3>Assistance au diagnostic</h3><p>Support pour identifier et résoudre les pannes complexes</p><h3>Veille technologique</h3><p>Information sur les innovations et évolutions du secteur</p></div></section><section><h2>Nos Services Adaptés aux Installateurs</h2><p>Découvrez nos services spécialement conçus pour accompagner les installateurs de cuisine professionnelle dans leur développement.</p><div class=\"grille\"><a href=\"/services/formation-techniciens\"><h3>Formation Techniciens</h3><p>Formations spécialisées pour vos techniciens sur les équipements de cuisine professionnelle</p><p>En savoir plus</p></a><a href=\"/services/digitalisation-installateurs\"><h3>Digitalisation</h3><p>Solutions digitales pour optimiser votre activité : GMAO, logiciel SAV, présence web</p><p>En savoir plus</p></a><a href=\"/services/formation-maintenance-generaliste\"><h3>Formation Maintenance</h3><p>Formation complète à la maintenance généraliste des équipements de cuisine</p><p>En savoir plus</p></a></div></section><section><h2>Professionnels que nous accompagnons</h2><div class=\"grille\"><div class=\"carte\"><p>Installateurs de cuisine professionnelle</p></div><div class=\"carte\"><p>Techniciens de maintenance</p></div><div class=\"carte\"><p>Entreprises de SAV spécialisées</p></div><div class=\"carte\"><p>Frigoristes et climaticiens</p></div><div class=\"carte\"><p>Électriciens spécialisés CHR</p></div><div class=\"carte\"><p>Plombiers équipementiers</p></div><div class=\"carte\"><p>Entreprises multi-techniques</p></div><div class=\"carte\"><p>Techniciens indépendants</p></div></div><h3>Besoin d'un support technique ?</h3><p>Rejoignez notre réseau de partenaires installateurs et bénéficiez de notre expertise technique, nos formations et notre service de pièces détachées.</p></section>",
- "schemas": []
+ "h1": "Installateurs de cuisine professionnelle : formez vos techniciens, structurez votre SAV",
+ "ariane": "Installateurs & BET",
+ "titre": "Installateurs de cuisine pro : formation, GMAO, appels d’offres | EXKI",
+ "description": "Formation certifiée Qualiopi des techniciens, aide aux appels d'offres, GMAO et logiciel SAV, plans techniques pour les installateurs de cuisine professionnelle et les BET.",
+ "motsCles": "",
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\">Installateurs, bureaux d’études, mainteneurs</p><h1>Installateurs de cuisine professionnelle : formez vos techniciens, structurez votre SAV</h1><p>Formation terrain certifiée Qualiopi, digitalisation métier et appui technique pour les installateurs de cuisines professionnelles, les frigoristes et les bureaux d'études.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Former mon équipe</a> <a href=\"/services/formation-techniciens\">Voir le programme de formation</a></p></div><img src=\"/img/porte-installateurs.webp\" alt=\"Vue 3D d’une cuisine professionnelle conçue par le cabinet\" width=\"1000\" height=\"748\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Nos prestations pour vous</h2></div><p>Pour les entreprises qui installent, entretiennent et dépannent les cuisines professionnelles.</p><div class=\"grille\"><a href=\"/services/formation-techniciens\"><h3>Formation des techniciens</h3><p>Froid, cuisson, laverie, buanderie, gaz, électricité, ventilation : des modules sur votre site.</p></a><a href=\"/services/formation-maintenance-generaliste\"><h3>Maintenance généraliste</h3><p>Électricité, hydraulique, thermique et mécanique pour techniciens polyvalents.</p></a><a href=\"/services/marches-publics\"><h3>Appels d'offres publics</h3><p>Lecture des CCTP, vérification de la conformité de votre offre, appui technique jusqu'à la remise.</p></a><a href=\"/services/digitalisation/gestion-gmao\"><h3>GMAO sur mesure</h3><p>Interventions, contrats d'entretien, pièces et rapports clients dans un seul outil.</p></a><a href=\"/services/digitalisation/logiciel-sav\"><h3>Logiciel SAV</h3><p>Demandes, planification et suivi des dépannages, sur téléphone ou tablette.</p></a><a href=\"/services/conception-cuisine-professionnelle\"><h3>Plans techniques 2D/3D</h3><p>Plans d'implantation et d'exécution pour vos dossiers et vos chantiers.</p></a></div></section><section><div class=\"titre-section\"><h2>Comment se déroule une formation</h2></div><ol class=\"etapes\"><li><h3>Test de niveau</h3><p>Un questionnaire pour situer chaque technicien.</p></li><li><h3>Programme sur mesure</h3><p>Modules choisis selon les écarts constatés.</p></li><li><h3>Formation sur site</h3><p>Sur vos équipements, avec douze stagiaires au plus.</p></li><li><h3>Évaluation</h3><p>Attestation et bilan des acquis par technicien.</p></li></ol></section><section><div class=\"titre-section\"><h2>Professionnels accompagnés</h2></div><ul class=\"colonnes\"><li>Installateurs de cuisine professionnelle</li><li>Techniciens de maintenance</li><li>Entreprises de SAV</li><li>Frigoristes et climaticiens</li><li>Électriciens spécialisés CHR</li><li>Entreprises multitechniques</li><li>Bureaux d'études et architectes</li><li>Techniciens indépendants</li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Les formations sont-elles finançables par l'OPCO ?</h3><p>Oui. Le cabinet est certifié Qualiopi pour ses actions de formation. Les entreprises de moins de 50 salariés sont prioritaires et l'enveloppe annuelle est souvent épuisée dès le troisième trimestre : mieux vaut anticiper.</p><h3 class=\"question\">Où se déroulent les formations ?</h3><p>Sur votre site, sur vos propres équipements, ce qui rend les exercices directement utiles à vos interventions.</p><h3 class=\"question\">Pouvez-vous nous aider sur un appel d'offres en cours ?</h3><p>Oui : lecture du CCTP, vérification technique de votre offre et appui jusqu'à la remise.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Les formations sont-elles finançables par l'OPCO ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Le cabinet est certifié Qualiopi pour ses actions de formation. Les entreprises de moins de 50 salariés sont prioritaires et l'enveloppe annuelle est souvent épuisée dès le troisième trimestre : mieux vaut anticiper."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Où se déroulent les formations ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sur votre site, sur vos propres équipements, ce qui rend les exercices directement utiles à vos interventions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pouvez-vous nous aider sur un appel d'offres en cours ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : lecture du CCTP, vérification technique de votre offre et appui jusqu'à la remise."
+     }
+    }
+   ]
+  }
+ ],
+ "redige": true
 }

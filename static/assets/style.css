@@ -339,3 +339,19 @@ h3.question { font-size: 1.12rem; font-weight: 500; margin: 1.8rem 0 .5rem; padd
 .famille-accueil main > section:not(.ouverture):not(.relais):not(.bloc-accueil) { max-width: var(--large); margin: var(--espace) auto 0; padding: var(--espace) var(--marge) 0; border-top: 1px solid var(--filet); }
 .famille-accueil main > section:not(.ouverture):not(.relais):not(.bloc-accueil) > :is(p, h2, h3, ul) { max-width: var(--mesure); }
 .pied { background: #16212c; }
+
+/* ---------- Pages parcours réécrites ---------- */
+.corps > section.ouv-deux { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.corps > section.ouv-deux h1 { font-size: clamp(2.1rem, 1.3rem + 2.6vw, 3.5rem); max-width: 18ch; }
+.corps > section.ouv-deux img { width: 100%; height: 100%; max-height: 30rem; object-fit: cover; margin: 0; }
+.ouv-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 1.75rem; }
+.ouv-actions a:not(.action) { font-weight: 500; }
+@media (max-width: 860px) { .corps > section.ouv-deux { grid-template-columns: 1fr; } .corps > section.ouv-deux img { max-height: 16rem; } }
+.etapes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; counter-reset: etape; }
+.etapes li { counter-increment: etape; border-top: 1px solid var(--accent-doux); padding-top: 1rem; margin: 0; }
+.etapes li::before { content: counter(etape); display: block; font-size: 2rem; color: var(--accent); line-height: 1.1; margin-bottom: .4rem; }
+.etapes h3 { font-size: 1.1rem; margin-bottom: .4rem; }
+.etapes p { font-size: .95rem; color: var(--encre-douce); margin: 0; }
+@media (max-width: 900px) { .etapes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.colonnes { columns: 2 16rem; column-gap: 2.5rem; padding-left: 1.1em; }
+.colonnes li { break-inside: avoid; }

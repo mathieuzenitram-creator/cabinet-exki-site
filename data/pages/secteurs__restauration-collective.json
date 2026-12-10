@@ -1,10 +1,43 @@
 {
  "chemin": "/secteurs/restauration-collective",
  "famille": "secteur",
- "h1": "Restauration Collective",
- "titre": "Restauration Collective & HACCP | Cabinet EXKI",
- "description": "Conception cuisines centrales, équipements liaison froide/chaude, HACCP et CCTP collectivités. RIE, EHPAD, cantines.",
- "motsCles": "restauration collective, cuisine centrale, HACCP collectivité, CCTP cuisine, équipements liaison froide",
- "html": "<section><h1>Restauration Collective</h1><p>Expertise complète pour les établissements de santé, collectivités et cuisines centrales. Nous garantissons efficacité, conformité et qualité de service.</p></section><section><h2>Nos Services pour la Restauration Collective</h2><div class=\"grille\"><h3>Conception de cuisines centrales</h3><p>Planification et aménagement de cuisines de production à grande échelle</p><h3>Équipements de liaison froide/chaude</h3><p>Solutions adaptées pour la préparation et distribution en différé</p><h3>Mise aux normes HACCP</h3><p>Accompagnement complet pour la conformité aux normes d'hygiène</p><h3>Optimisation des flux de production</h3><p>Analyse et amélioration de l'organisation du travail en cuisine</p><h3>Équipements de remise en température</h3><p>Matériel professionnel pour le service en collectivité</p><h3>Formation des équipes</h3><p>Accompagnement du personnel sur les équipements et process</p></div></section><section><h2>Nos Services Adaptés au Secteur</h2><p>Découvrez nos services spécialement conçus pour accompagner les professionnels de la restauration collective dans leur développement.</p><div class=\"grille\"><a href=\"/services/audit-equipements\"><h3>Audit Équipements</h3><p>Diagnostic complet de vos installations et recommandations d'optimisation</p><p>En savoir plus</p></a><a href=\"/services/formation-techniciens\"><h3>Formation Techniciens</h3><p>Formation de vos équipes techniques sur les équipements de cuisine collective</p><p>En savoir plus</p></a><a href=\"/services/maintenance-technique\"><h3>Maintenance Technique</h3><p>Conseil en stratégie de maintenance pour assurer la continuité de service</p><p>En savoir plus</p></a><a href=\"/services/marches-publics\"><h3>Marchés Publics</h3><p>Accompagnement à la rédaction de CCTP et réponses aux appels d'offres</p><p>En savoir plus</p></a></div></section><section><h2>Types d'établissements accompagnés</h2><div class=\"grille\"><div class=\"carte\"><p>Restaurants Inter-Entreprises (RIE)</p></div><div class=\"carte\"><p>EPHAD et établissements de santé</p></div><div class=\"carte\"><p>Cuisines centrales municipales</p></div><div class=\"carte\"><p>Cantines scolaires et universitaires</p></div><div class=\"carte\"><p>Centres de loisirs</p></div><div class=\"carte\"><p>Établissements pénitentiaires</p></div><div class=\"carte\"><p>Résidences seniors</p></div><div class=\"carte\"><p>Hôpitaux et cliniques</p></div></div><h3>Besoin d'optimiser votre cuisine collective ?</h3><p>Bénéficiez de notre expertise en restauration collective pour améliorer votre efficacité opérationnelle tout en respectant les contraintes budgétaires et réglementaires.</p><a class=\"action\" href=\"/nous-contacter\">Demander un audit gratuit</a></section>",
- "schemas": []
+ "h1": "Restauration collective : des CCTP solides, des marchés publics sécurisés",
+ "ariane": "Collectivités",
+ "titre": "Restauration collective : CCTP, marchés publics, audit | Cabinet EXKI",
+ "description": "Audit avant renouvellement, rédaction du CCTP, analyse des offres et HACCP pour les cuisines centrales, écoles, EHPAD et établissements publics, en France et à l'international.",
+ "motsCles": "",
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\">Communes, CCAS, lycées, établissements de santé</p><h1>Restauration collective : des CCTP solides, des marchés publics sécurisés</h1><p>Audit, rédaction du CCTP et analyse des offres pour les communes, CCAS, lycées et établissements de santé, en France et à l'international.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre marché</a> <a href=\"/references\">Voir la mission de Cotonou</a></p></div><img src=\"/img/porte-collectivites.webp\" alt=\"Ligne de self-service en restauration collective\" width=\"1000\" height=\"625\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Nos prestations pour vous</h2></div><p>Nous couvrons la partie technique du marché. Le règlement de consultation et le CCAP restent à vos services juridiques.</p><div class=\"grille\"><a href=\"/services/audit-equipements/renouvellement-equipements\"><h3>Audit avant renouvellement</h3><p>État du parc, capacité de production et besoins réels, pour un programme juste et argumenté.</p></a><a href=\"/services/audit-equipements/cctp-collectivites\"><h3>Rédaction du CCTP</h3><p>Prescriptions techniques fondées sur les normes en vigueur, sans verrouiller la concurrence.</p></a><a href=\"/services/marches-publics\"><h3>Accompagnement du marché</h3><p>Définition du besoin, analyse des offres, appui à la commission.</p></a><a href=\"/services/audit-equipements/conception-marche-public\"><h3>Conception de cuisine centrale</h3><p>Programme, zonage et marche en avant pour les cuisines de production.</p></a><a href=\"/services/formation-haccp/haccp-restauration-collective\"><h3>HACCP en restauration collective</h3><p>Formation des équipes, plan de maîtrise sanitaire, liaison froide et chaude.</p></a><a href=\"/label-qualite\"><h3>Label qualité</h3><p>Évaluation et reconnaissance du niveau d'hygiène des cuisines.</p></a></div></section><section><div class=\"titre-section\"><h2>Les quatre temps d'un marché</h2></div><ol class=\"etapes\"><li><h3>Audit</h3><p>Visite des cuisines et état des lieux.</p></li><li><h3>Programme et CCTP</h3><p>Les besoins traduits en exigences mesurables.</p></li><li><h3>Analyse des offres</h3><p>Notation technique objective des candidats.</p></li><li><h3>Suivi d'exécution</h3><p>Réception et mise en service contrôlées.</p></li></ol></section><section><div class=\"titre-section\"><h2>Établissements accompagnés</h2></div><ul class=\"colonnes\"><li>Cuisines centrales municipales</li><li>Cantines scolaires et universitaires</li><li>Lycées hôteliers</li><li>EHPAD et résidences seniors</li><li>Hôpitaux et cliniques</li><li>Restaurants inter-entreprises</li><li>Centres de loisirs</li><li>Établissements pénitentiaires</li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Rédigez-vous l'ensemble du dossier de consultation ?</h3><p>Non. Nous rédigeons la partie technique, le CCTP, et participons à l'analyse des offres. Le règlement de consultation et le CCAP relèvent de vos services juridiques et achats.</p><h3 class=\"question\">Intervenez-vous hors de France ?</h3><p>Oui. Le cabinet a notamment établi le programme, le zonage et le CCTP des cuisines pédagogiques d'un lycée hôtelier à Cotonou, au Bénin.</p><h3 class=\"question\">À quel moment nous solliciter ?</h3><p>Le plus tôt possible : dès la définition du besoin, avant la consultation. Un CCTP juste évite les offres inadaptées et les avenants.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Rédigez-vous l'ensemble du dossier de consultation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Nous rédigeons la partie technique, le CCTP, et participons à l'analyse des offres. Le règlement de consultation et le CCAP relèvent de vos services juridiques et achats."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Intervenez-vous hors de France ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Le cabinet a notamment établi le programme, le zonage et le CCTP des cuisines pédagogiques d'un lycée hôtelier à Cotonou, au Bénin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "À quel moment nous solliciter ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le plus tôt possible : dès la définition du besoin, avant la consultation. Un CCTP juste évite les offres inadaptées et les avenants."
+     }
+    }
+   ]
+  }
+ ],
+ "redige": true
 }
