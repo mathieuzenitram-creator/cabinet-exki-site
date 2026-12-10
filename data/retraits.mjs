@@ -36,3 +36,35 @@ export const nettoyages = {
     .replace(section('Nos clients</h2>'), ''),
   '/secteurs/blanchisserie-professionnelle': (h) => h.replace(section('Cas Client : Hôtel Grand Confort'), ''),
 };
+
+// ---------------------------------------------------------------------------
+// Chiffres sur l'activité du cabinet repris de Lovable, retirés en décembre 2026 :
+// invérifiables et contradictoires d'une page à l'autre (20+ projets/an contre
+// 500+ audits, 80+ contre 200+ personnes formées, 95 %, 98 % et 85 % de
+// satisfaction…). À remettre une fois établis à partir de données réelles.
+// ---------------------------------------------------------------------------
+export const chiffresRetires = [
+  ['20+', 'Projets par an'], ['80+', 'Professionnels formés'], ['95%', 'Satisfaction client'], ['95%', 'Taux de satisfaction'],
+  ['500+', 'Audits réalisés'], ['+500', 'Projets'], ['98%', 'Clients satisfaits'], ['200+', 'Techniciens formés'],
+  ['100%', 'Taux de réussite'], ['50+', 'Sites créés'], ['+40%', 'Croissance moyenne'], ['24/7', 'Support'],
+  ['24h', 'Support réactif'], ['85%', 'clients satisfaits'], ['x2', 'taux de réussite'], ['25+', 'Années d&#39;expertise'], ['25+', "Années d'expertise"],
+];
+
+// Repères vérifiables, à la place des chiffres d'activité sur l'accueil et la page Références
+export const reperes = '<div class="grille">'
+  + '<div class="carte chiffre"><p class="chiffre__valeur">3</p><p>Agences : Rouen, Bergerac, Aix-en-Provence</p></div>'
+  + '<div class="carte chiffre"><p class="chiffre__valeur">35 ans</p><p>D’expérience en équipement de cuisine professionnelle</p></div>'
+  + '<div class="carte chiffre"><p class="chiffre__valeur">Qualiopi</p><p>Organisme de formation certifié</p></div>'
+  + '<div class="carte chiffre"><p class="chiffre__valeur">International</p><p>France, Afrique de l’Ouest, Asie centrale</p></div>'
+  + '</div>';
+
+export function retirerChiffres(h) {
+  // Bloc de repères d'activité (accueil, références) → repères vérifiables
+  h = h.replace(/<div class="grille">(?:<div class="carte[^"]*">(?:<p[^>]*>[^<]*<\/p>){1,2}<\/div>)+<\/div>/g,
+    (m) => (m.includes('Projets par an') ? reperes : m));
+  for (const [v, l] of chiffresRetires) {
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    h = h.replace(new RegExp(`<div class="carte chiffre"><p class="chiffre__valeur">${esc(v)}</p><p>${esc(l)}</p></div>`, 'g'), '');
+  }
+  return h.replace(/<div class="grille">\s*<\/div>/g, '');
+}

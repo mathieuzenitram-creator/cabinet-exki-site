@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { site, segments, agences } from './data/site.mjs';
 import { page, ariane, schemaAriane, organisation, esc, absolue } from './src/layout.mjs';
 import { formulaire } from './src/formulaire.mjs';
-import { pagesRetirees, nettoyages } from './data/retraits.mjs';
+import { pagesRetirees, nettoyages, retirerChiffres } from './data/retraits.mjs';
 import { segmentDe } from './data/segments.mjs';
 
 const OUT = 'public';
@@ -67,6 +67,7 @@ for (const f of (await readdir('data/pages')).filter((f) => f.endsWith('.json'))
   Object.assign(p, complements[p.chemin] || {});
   p.html = harmoniser(sansEmoji(p.html));
   if (nettoyages[p.chemin]) p.html = nettoyages[p.chemin](p.html);
+  p.html = retirerChiffres(p.html);
   p.html = questionsFaq(p.html, p.schemas);
   for (const r of pagesRetirees) p.html = p.html.replaceAll(`href="${r}"`, 'href="/references"');
   p.h1 = sansEmoji(p.h1);
