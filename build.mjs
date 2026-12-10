@@ -142,9 +142,9 @@ function contenuAccueil(p) {
 </section>` : '';
   const blocCabinet = `<section class="bande bande--inox"><div class="bande__inner cabinet-accueil">
   <div>
-    <h2>Un cabinet de praticiens</h2>
+    <h2>Le connecteur de tous les métiers</h2>
     <p>Cabinet EXKI a été fondé par Eric Portier, spécialiste des équipements de cuisine professionnelle depuis plus de trente-cinq ans, et Christophe Saïs, ingénieur en maintenance et optimisation des équipements.</p>
-    <p>Le cabinet se situe à la croisée de tous les métiers de la cuisine et de la buanderie professionnelles : exploitants, chefs, gestionnaires de collectivités, installateurs, frigoristes, techniciens SAV, bureaux d’études. Nos consultants et formateurs viennent de ces métiers.</p>
+    <p>Cabinet EXKI fait le lien entre tous les métiers de la cuisine et de la buanderie professionnelles : exploitants, chefs, gestionnaires de collectivités, installateurs, frigoristes, techniciens SAV, bureaux d’études. Nos consultants et formateurs viennent de ces métiers.</p>
     <p>Nous ne vendons aucun matériel : nos recommandations partent de votre besoin, pas d’une gamme à placer.</p>
     <p><a href="/equipe">Découvrir l’équipe</a></p>
   </div>
@@ -171,7 +171,7 @@ function contenuAccueil(p) {
   </a>`;
   return `<section class="ouverture">
   <h1>Conseil, audit et formation pour les cuisines professionnelles</h1>
-  <p class="ouverture__chapeau">Un cabinet à la croisée de tous les métiers de la cuisine et de la buanderie professionnelles. Nous auditons, concevons et formons, de l’ouverture d’un restaurant au marché public d’une cuisine centrale. Choisissez votre parcours.</p>
+  <p class="ouverture__chapeau">Le connecteur de tous les métiers de la cuisine et de la buanderie professionnelles. Nous auditons, concevons et formons, de l’ouverture d’un restaurant au marché public d’une cuisine centrale. Choisissez votre parcours.</p>
 </section>
 <nav class="portes" aria-label="Choisissez votre parcours">
   ${porte('installateurs', '/secteurs/installateurs-cuisine', 'Installateurs &amp; bureaux d’études', 'Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.', 'porte-installateurs.webp', 'Vue 3D d’une cuisine professionnelle conçue par le cabinet', 1000, 748)}
