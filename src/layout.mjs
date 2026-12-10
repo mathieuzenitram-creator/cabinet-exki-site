@@ -139,7 +139,7 @@ export function page(p) {
   <link rel="stylesheet" href="/assets/style.css?v=${VERSION}">
   ${schemas}
 </head>
-<body class="famille-${p.famille || 'page'}">
+<body class="famille-${p.famille || 'page'}"${p.segment ? ` data-segment="${p.segment}"` : ''}>
 <a class="evitement" href="#contenu">${langue === 'en' ? 'Skip to content' : 'Aller au contenu'}</a>
 ${enTete(p.chemin, langue)}
 <main id="contenu">

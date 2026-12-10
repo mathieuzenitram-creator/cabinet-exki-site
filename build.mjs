@@ -10,6 +10,7 @@ import { site, segments, agences } from './data/site.mjs';
 import { page, ariane, schemaAriane, organisation, esc, absolue } from './src/layout.mjs';
 import { formulaire } from './src/formulaire.mjs';
 import { pagesRetirees, nettoyages } from './data/retraits.mjs';
+import { segmentDe } from './data/segments.mjs';
 
 const OUT = 'public';
 const sitemap = [];           // { chemin, maj, priorite, alternates }
@@ -123,7 +124,8 @@ const premiereImage = (html) => (html.match(/<img src="([^"]+)"/) || [])[1];
 function contenuAccueil(p) {
   const sections = p.html.match(/<section>.*?<\/section>/gs) || [];
   // La liste détaillée des services (onglets) fait doublon avec /services : on s'arrête avant.
-  sections[1] = (sections[1] || '').replace(/<h3>Tous nos services<\/h3>[\s\S]*$/, '</section>');
+  sections[1] = (sections[1] || '').replace(/<h3>Tous nos services<\/h3>[\s\S]*$/, '</section>')
+    .replace(/<h3>À qui s'adresse le Cabinet EXKI \?<\/h3>[\s\S]*?<\/div><\/a><\/div>/, ''); // remplacé par le bandeau des publics
   const corps = sections.slice(1).filter((s) => !/Contactez-nous/.test(s)).join('\n');
   return `<section class="ouverture">
   <div class="ouverture__texte">
@@ -136,6 +138,11 @@ function contenuAccueil(p) {
     <figcaption>Plan de zonage établi par le cabinet — marche en avant, de la réception des marchandises à la laverie.</figcaption>
   </figure>
 </section>
+<ul class="publics" aria-label="Vous êtes">
+  <li class="publics__chr"><a href="/secteurs/restauration-commerciale"><span>Vous êtes</span><h2>Restaurants &amp; hôtels</h2><p>Audit des équipements, ouverture ou reprise d’établissement, formation HACCP et métiers de l’hôtellerie.</p></a></li>
+  <li class="publics__collectivites"><a href="/secteurs/restauration-collective"><span>Vous êtes</span><h2>Collectivités</h2><p>Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements, label qualité.</p></a></li>
+  <li class="publics__installateurs"><a href="/secteurs/installateurs-cuisine"><span>Vous êtes</span><h2>Installateurs &amp; bureaux d’études</h2><p>Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.</p></a></li>
+</ul>
 <ul class="trois-metiers">
   <li><a href="/services/conseil-audit"><h2>Conseil &amp; audit</h2><p>Audit des équipements, conception de cuisine, CCTP et marchés publics, suivi de chantier.</p></a></li>
   <li><a href="/services/formation"><h2>Formation</h2><p>Techniciens de cuisine professionnelle, maintenance, HACCP, métiers de l’hôtellerie. Organisme certifié Qualiopi.</p></a></li>
@@ -156,7 +163,7 @@ for (const p of toutes.values()) {
   const image = p.famille === 'accueil' ? '/img/conception-plan-zones.webp' : premiereImage(p.html);
   const schemas = [organisation(), schemaAriane(m), ...schemasDePage({ ...p, image })];
   await ecrire(p.chemin, page({
-    chemin: p.chemin, famille: p.famille, titre: p.titre || `${p.h1} | Cabinet EXKI`, description: p.description,
+    segment: segmentDe(p.chemin), chemin: p.chemin, famille: p.famille, titre: p.titre || `${p.h1} | Cabinet EXKI`, description: p.description,
     contenu, schemas, alternates, image, type: p.famille === 'article' ? 'article' : 'website',
   }));
   sitemap.push({ chemin: p.chemin, maj: p.maj || p.date || site.miseAJour, priorite: p.chemin === '/' ? 1 : p.chemin.split('/').length <= 3 ? 0.8 : 0.6, alternates });
@@ -207,7 +214,7 @@ for (const p of pagesEn.values()) {
   if (p.formulaire) contenu = contenu.replace('<!--formulaire-->', formulaire('en'));
   else contenu += '\n' + blocContact('en');
   await ecrire(p.chemin, page({
-    chemin: p.chemin, langue: 'en', famille: p.famille || 'page', titre: p.titre, description: p.description, contenu, alternates,
+    segment: segmentDe(p.chemin), chemin: p.chemin, langue: 'en', famille: p.famille || 'page', titre: p.titre, description: p.description, contenu, alternates,
     image: p.chemin === '/en' ? '/img/conception-plan-zones.webp' : premiereImage(p.html),
     schemas: [organisation(), ...(m.length ? [schemaAriane(m)] : [])],
   }));

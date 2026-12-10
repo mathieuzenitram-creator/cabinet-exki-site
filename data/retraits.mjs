@@ -28,8 +28,9 @@ export const nettoyages = {
     .replace(/<div class="grille"><div class="carte"><p>"L'audit réalisé[\s\S]*?<\/div><\/div>(?=<p>Mission en cours)/, '')
     .replace(/<p>Nos clients nous recommandent<\/p>[\s\S]*?(?=<a href="\/references">Voir toutes nos références)/, '')
     .replace('<a href="/references">Nos références</a>', '')
-    .replace('<h2>Des clients satisfaits</h2><p>Découvrez les témoignages de nos clients et les résultats concrets de nos accompagnements</p>',
-      '<h2>Le cabinet en quelques repères</h2>'),
+    .replace('<h2>Des clients satisfaits</h2>', '<h2>Le cabinet en quelques repères</h2>')
+    .replace('<p>Découvrez les témoignages de nos clients et les résultats concrets de nos accompagnements</p>', '')
+    .replace('<p>Ils nous font confiance</p>', '<p>Repères</p>'),
   '/references': (h) => h
     .replace(section('Nos références en France'), '')
     .replace(section('Nos clients</h2>'), ''),
