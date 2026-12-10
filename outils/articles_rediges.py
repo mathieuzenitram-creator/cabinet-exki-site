@@ -141,7 +141,7 @@ A['certification-qualiopi'] = dict(
     cat='Formation', auteur='Christophe SAÏS', lecture=4,
     h1="Formations EXKI : comment les faire financer par votre OPCO",
     titre="Formations cuisine professionnelle finançables par les OPCO | Cabinet EXKI",
-    description="Les formations techniques du Cabinet EXKI sont dispensées avec LS Formation, organisme certifié Qualiopi, et peuvent être prises en charge par les OPCO. Démarches et délais.",
+    description="Les formations techniques du Cabinet EXKI peuvent être prises en charge par l'OPCO de votre entreprise. Démarches, délais et documents à fournir.",
     chapeau="Nos formations techniques sont dispensées en partenariat avec LS Formation, organisme certifié Qualiopi. Elles peuvent donc être prises en charge par l'OPCO de votre entreprise. Voici comment procéder et quels délais prévoir.",
     corps="""
 <h2>Pourquoi la certification Qualiopi compte</h2>

@@ -54,7 +54,7 @@ export const chiffresRetires = [
 export const reperes = '<div class="grille">'
   + '<div class="carte chiffre"><p class="chiffre__valeur">3</p><p>Agences : Rouen, Bergerac, Aix-en-Provence</p></div>'
   + '<div class="carte chiffre"><p class="chiffre__valeur">35 ans</p><p>D’expérience en équipement de cuisine professionnelle</p></div>'
-  + '<div class="carte chiffre"><p class="chiffre__valeur">Qualiopi</p><p>Organisme de formation certifié</p></div>'
+  + '<div class="carte chiffre"><p class="chiffre__valeur">OPCO</p><p>Formations finançables par votre OPCO</p></div>'
   + '<div class="carte chiffre"><p class="chiffre__valeur">International</p><p>France, Afrique de l’Ouest, Asie centrale</p></div>'
   + '</div>';
 

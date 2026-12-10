@@ -86,7 +86,6 @@ export function organisation() {
     address: { '@type': 'PostalAddress', streetAddress: site.adresse.rue, postalCode: site.adresse.cp, addressLocality: site.adresse.ville, addressRegion: site.adresse.region, addressCountry: 'FR' },
     areaServed: { '@type': 'Country', name: 'France' },
     sameAs: [site.linkedin],
-    hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Certification Qualiopi — actions de formation' },
   };
 }
 
