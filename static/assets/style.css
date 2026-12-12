@@ -470,3 +470,9 @@ details.faq p { margin: 0 0 1.2rem; color: var(--encre-douce); max-width: var(--
 .signature a { font-size: .9rem; font-weight: 500; }
 @media (max-width: 600px) { .signature { align-items: flex-start; } .signature img { width: 72px; height: 72px; } .signature__main { font-size: 2.1rem; } }
 .cta-article .action { margin-right: 1.25rem; } .cta-article { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 0; }
+
+/* ---------- Figures dans le corps des pages ---------- */
+.corps section > figure { margin: 2rem 0; }
+.corps section > figure img { width: 100%; height: auto; max-height: 34rem; object-fit: contain; object-position: left center; background: var(--fond-doux, #f3f4f5); }
+.famille-article .corps section > figure img[height="1280"] { max-width: 22rem; }
+.corps section > figure figcaption { margin-top: .6rem; font-size: .9rem; color: var(--encre-douce); max-width: var(--mesure); }

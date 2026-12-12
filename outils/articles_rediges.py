@@ -300,6 +300,7 @@ A['panne-equipement-chr-gestion-urgence'] = dict(
 <li><strong>Appeler le prestataire avec les bonnes informations</strong> : marque, modèle et numéro de série (photo de la plaque signalétique), code défaut affiché, ce qui s'est passé juste avant.</li>
 <li><strong>Adapter la carte</strong> plutôt que de forcer un appareil de secours inadapté.</li>
 </ol>
+<figure><img src="/img/terrain-plaque-signaletique.webp" alt="Plaque signalétique d'une laveuse professionnelle : modèle, numéro de série, tension et puissance" width="960" height="1280" loading="lazy" decoding="async"><figcaption>La plaque signalétique donne au technicien le modèle, le numéro de série, la tension et la puissance : une photo suffit pour qu'il arrive avec les bonnes pièces.</figcaption></figure>
 
 <h2>Avant la panne : le plan de continuité</h2>
 <p>Il tient sur une page affichée en cuisine :</p>

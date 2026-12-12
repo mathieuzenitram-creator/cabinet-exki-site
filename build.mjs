@@ -220,12 +220,12 @@ function contenuAccueil(p) {
 </section>
 <section class="bande bande--inox"><div class="bande__inner realisations">
   <h2>Réalisations du bureau d’études</h2>
-  <p>Modélisations 3D produites par le cabinet pour ses projets de cuisine et de restauration.</p>
+  <p>Plans et rendus 3D produits par le cabinet pour ses projets de cuisine et de restauration.</p>
   <ul>
+    <li><figure><img src="/img/realisation-corner-cuisson.webp" alt="Rendu 3D d’un corner de cuisson vitré avec rôtissoire et bacs gastronormes" width="1448" height="1086" loading="lazy" decoding="async"><figcaption>Corner de cuisson en salle</figcaption></figure></li>
+    <li><figure><img src="/img/conception-plan-implantation.webp" alt="Plan d’implantation repéré d’un espace de restauration avec corners et buffets" width="1407" height="695" loading="lazy" decoding="async"><figcaption>Plan d’implantation repéré</figcaption></figure></li>
+    <li><figure><img src="/img/realisation-buffet.webp" alt="Rendu 3D d’une ligne de buffet en bois et pierre avec plaques chauffantes" width="1254" height="1254" loading="lazy" decoding="async"><figcaption>Ligne de buffet</figcaption></figure></li>
     <li><figure><img src="/img/realisation-self.webp" alt="Modélisation 3D d’une salle de self avec ses lignes de distribution" width="1200" height="899" loading="lazy" decoding="async"><figcaption>Salle de self et lignes de distribution</figcaption></figure></li>
-    <li><figure><img src="/img/realisation-cuisson.webp" alt="Modélisation 3D d’une ligne de cuisson sous hotte" width="843" height="699" loading="lazy" decoding="async"><figcaption>Ligne de cuisson sous hotte</figcaption></figure></li>
-    <li><figure><img src="/img/realisation-comptoir.webp" alt="Modélisation 3D d’un comptoir de service en bois avec vitrines" width="1200" height="844" loading="lazy" decoding="async"><figcaption>Comptoir de service et vitrines</figcaption></figure></li>
-    <li><figure><img src="/img/realisation-terrasse.webp" alt="Modélisation 3D d’une terrasse de restaurant et de son mobilier" width="1200" height="758" loading="lazy" decoding="async"><figcaption>Terrasse et mobilier</figcaption></figure></li>
   </ul>
   <p><a href="/services/conception-cuisine-professionnelle">Découvrir la conception de cuisine</a></p>
 </div></section>
