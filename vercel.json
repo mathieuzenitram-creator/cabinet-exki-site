@@ -61,6 +61,71 @@
       "permanent": true
     },
     {
+      "source": "/services/conseil-audit",
+      "destination": "/services/audit-equipements",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/secteurs-activites",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/audit-equipements/evolution-cuisine-collectivite",
+      "destination": "/services/audit-equipements/evolution-cuisine",
+      "permanent": true
+    },
+    {
+      "source": "/services/audit-equipements/cctp-collectivites",
+      "destination": "/services/marches-publics",
+      "permanent": true
+    },
+    {
+      "source": "/services/audit-equipements/conception-marche-public",
+      "destination": "/services/marches-publics",
+      "permanent": true
+    },
+    {
+      "source": "/services/audit-equipements/suivi-ouverture",
+      "destination": "/services/audit-equipements/starter-pack",
+      "permanent": true
+    },
+    {
+      "source": "/services/digitalisation-installateurs",
+      "destination": "/services/digitalisation/presence-web",
+      "permanent": true
+    },
+    {
+      "source": "/services/digitalisation/nouvelle-image",
+      "destination": "/services/digitalisation/presence-web",
+      "permanent": true
+    },
+    {
+      "source": "/services/digitalisation/boutique-en-ligne",
+      "destination": "/services/digitalisation/presence-web",
+      "permanent": true
+    },
+    {
+      "source": "/services/digitalisation/accompagnement-complet",
+      "destination": "/services/digitalisation/presence-web",
+      "permanent": true
+    },
+    {
+      "source": "/secteurs/entreprises-batiment",
+      "destination": "/secteurs/architectes-bureaux-etude",
+      "permanent": true
+    },
+    {
+      "source": "/secteurs/cabinet-recrutement",
+      "destination": "/services/accompagnement-recrutement",
+      "permanent": true
+    },
+    {
       "source": "/services/formation-hotellerie",
       "destination": "/services/formation",
       "permanent": true
@@ -272,7 +337,7 @@
     },
     {
       "source": "/ru/services/conseil-audit",
-      "destination": "/services/conseil-audit",
+      "destination": "/services/audit-equipements",
       "permanent": true
     },
     {
@@ -312,12 +377,12 @@
     },
     {
       "source": "/en/catalogue",
-      "destination": "/catalogue",
+      "destination": "/services",
       "permanent": true
     },
     {
       "source": "/ru/catalogue",
-      "destination": "/catalogue",
+      "destination": "/services",
       "permanent": true
     },
     {
@@ -347,12 +412,12 @@
     },
     {
       "source": "/en/secteurs-activites",
-      "destination": "/secteurs-activites",
+      "destination": "/services",
       "permanent": true
     },
     {
       "source": "/ru/secteurs-activites",
-      "destination": "/secteurs-activites",
+      "destination": "/services",
       "permanent": true
     },
     {
@@ -677,12 +742,12 @@
     },
     {
       "source": "/en/services/digitalisation-installateurs",
-      "destination": "/services/digitalisation-installateurs",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
       "source": "/ru/services/digitalisation-installateurs",
-      "destination": "/services/digitalisation-installateurs",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
@@ -767,32 +832,32 @@
     },
     {
       "source": "/en/services/audit-equipements/cctp-collectivites",
-      "destination": "/services/audit-equipements/cctp-collectivites",
+      "destination": "/services/marches-publics",
       "permanent": true
     },
     {
       "source": "/ru/services/audit-equipements/cctp-collectivites",
-      "destination": "/services/audit-equipements/cctp-collectivites",
+      "destination": "/services/marches-publics",
       "permanent": true
     },
     {
       "source": "/en/services/audit-equipements/suivi-ouverture",
-      "destination": "/services/audit-equipements/suivi-ouverture",
+      "destination": "/services/audit-equipements/starter-pack",
       "permanent": true
     },
     {
       "source": "/ru/services/audit-equipements/suivi-ouverture",
-      "destination": "/services/audit-equipements/suivi-ouverture",
+      "destination": "/services/audit-equipements/starter-pack",
       "permanent": true
     },
     {
       "source": "/en/services/audit-equipements/conception-marche-public",
-      "destination": "/services/audit-equipements/conception-marche-public",
+      "destination": "/services/marches-publics",
       "permanent": true
     },
     {
       "source": "/ru/services/audit-equipements/conception-marche-public",
-      "destination": "/services/audit-equipements/conception-marche-public",
+      "destination": "/services/marches-publics",
       "permanent": true
     },
     {
@@ -807,12 +872,12 @@
     },
     {
       "source": "/en/services/audit-equipements/evolution-cuisine-collectivite",
-      "destination": "/services/audit-equipements/evolution-cuisine-collectivite",
+      "destination": "/services/audit-equipements/evolution-cuisine",
       "permanent": true
     },
     {
       "source": "/ru/services/audit-equipements/evolution-cuisine-collectivite",
-      "destination": "/services/audit-equipements/evolution-cuisine-collectivite",
+      "destination": "/services/audit-equipements/evolution-cuisine",
       "permanent": true
     },
     {
@@ -827,22 +892,22 @@
     },
     {
       "source": "/en/services/digitalisation/boutique-en-ligne",
-      "destination": "/services/digitalisation/boutique-en-ligne",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
       "source": "/ru/services/digitalisation/boutique-en-ligne",
-      "destination": "/services/digitalisation/boutique-en-ligne",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
       "source": "/en/services/digitalisation/nouvelle-image",
-      "destination": "/services/digitalisation/nouvelle-image",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
       "source": "/ru/services/digitalisation/nouvelle-image",
-      "destination": "/services/digitalisation/nouvelle-image",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
@@ -867,12 +932,12 @@
     },
     {
       "source": "/en/services/digitalisation/accompagnement-complet",
-      "destination": "/services/digitalisation/accompagnement-complet",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
       "source": "/ru/services/digitalisation/accompagnement-complet",
-      "destination": "/services/digitalisation/accompagnement-complet",
+      "destination": "/services/digitalisation/presence-web",
       "permanent": true
     },
     {
@@ -1417,12 +1482,12 @@
     },
     {
       "source": "/en/secteurs/entreprises-batiment",
-      "destination": "/secteurs/entreprises-batiment",
+      "destination": "/secteurs/architectes-bureaux-etude",
       "permanent": true
     },
     {
       "source": "/ru/secteurs/entreprises-batiment",
-      "destination": "/secteurs/entreprises-batiment",
+      "destination": "/secteurs/architectes-bureaux-etude",
       "permanent": true
     },
     {
@@ -1447,12 +1512,12 @@
     },
     {
       "source": "/en/secteurs/cabinet-recrutement",
-      "destination": "/secteurs/cabinet-recrutement",
+      "destination": "/services/accompagnement-recrutement",
       "permanent": true
     },
     {
       "source": "/ru/secteurs/cabinet-recrutement",
-      "destination": "/secteurs/cabinet-recrutement",
+      "destination": "/services/accompagnement-recrutement",
       "permanent": true
     },
     {

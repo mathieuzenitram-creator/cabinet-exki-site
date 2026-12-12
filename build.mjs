@@ -102,7 +102,7 @@ if (existsSync('data/en')) {
 }
 
 // --- Fil d'Ariane -----------------------------------------------------------
-const alias = { '/services/formation-maintenance': '/services/formation-maintenance-generaliste', '/secteurs': '/secteurs-activites' };
+const alias = { '/services/formation-maintenance': '/services/formation-maintenance-generaliste', '/secteurs': '/services' };
 const court = (t) => (t.length > 48 ? t.slice(0, 46).replace(/\s+\S*$/, '') + '…' : t);
 function miettes(chemin, h1) {
   const m = [{ nom: 'Accueil', chemin: '/' }];
@@ -201,7 +201,7 @@ function contenuAccueil(p) {
 <section class="bloc-accueil metiers">
   <h2>Trois métiers, un même interlocuteur</h2>
   <ul>
-    <li><a href="/services/conseil-audit"><h3>Conseil &amp; audit</h3><p>Audit des équipements, conception 2D/3D, CCTP et marchés publics, suivi de chantier.</p></a></li>
+    <li><a href="/services/audit-equipements"><h3>Conseil &amp; audit</h3><p>Audit des équipements, conception 2D/3D, CCTP et marchés publics, suivi de chantier.</p></a></li>
     <li><a href="/services/formation"><h3>Formation</h3><p>Techniciens de cuisine pro, maintenance multi-technique, HACCP. Finançables par votre OPCO.</p></a></li>
     <li><a href="/services/digitalisation"><h3>Digitalisation</h3><p>GMAO, logiciel SAV, présence web pour installateurs et exploitants.</p></a></li>
   </ul>

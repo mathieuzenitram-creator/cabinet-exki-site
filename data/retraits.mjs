@@ -36,10 +36,29 @@ export const pagesHotellerie = [
 // l'enregistrement de l'organisme auprès de la DRAAF (décision du 12/12/2026).
 export const pagesFormationSuspendues = ['/services/formation-haccp/hygiene-alimentaire'];
 
-export const cibleRetrait = (chemin) => (pagesHotellerie.includes(chemin) ? '/services/formation'
+// Simplification du site (décision du 12/12/2026) : pages doublons fusionnées
+// dans une page plus complète ; l'ancienne adresse redirige (301) vers la cible.
+export const fusions = {
+  '/services/conseil-audit': '/services/audit-equipements',
+  '/catalogue': '/services',
+  '/secteurs-activites': '/services',
+  '/services/audit-equipements/evolution-cuisine-collectivite': '/services/audit-equipements/evolution-cuisine',
+  '/services/audit-equipements/cctp-collectivites': '/services/marches-publics',
+  '/services/audit-equipements/conception-marche-public': '/services/marches-publics',
+  '/services/audit-equipements/suivi-ouverture': '/services/audit-equipements/starter-pack',
+  '/services/digitalisation-installateurs': '/services/digitalisation/presence-web',
+  '/services/digitalisation/nouvelle-image': '/services/digitalisation/presence-web',
+  '/services/digitalisation/boutique-en-ligne': '/services/digitalisation/presence-web',
+  '/services/digitalisation/accompagnement-complet': '/services/digitalisation/presence-web',
+  '/secteurs/entreprises-batiment': '/secteurs/architectes-bureaux-etude',
+  '/secteurs/cabinet-recrutement': '/services/accompagnement-recrutement',
+};
+
+export const cibleRetrait = (chemin) => fusions[chemin] || (pagesHotellerie.includes(chemin) ? '/services/formation'
   : pagesFormationSuspendues.includes(chemin) ? '/services/formation-haccp' : '/references');
 
 export const pagesRetirees = [
+  ...Object.keys(fusions),
   ...pagesHotellerie,
   ...pagesFormationSuspendues,
   '/references/restaurant-le-gourmet',
