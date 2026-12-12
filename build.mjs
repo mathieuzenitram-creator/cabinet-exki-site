@@ -45,11 +45,29 @@ function questionsFaq(h, schemas = []) {
   for (const s of schemas.filter((x) => x['@type'] === 'FAQPage')) {
     for (const q of s.mainEntity || []) {
       const t = esc(q.name).replace(/&quot;/g, '"');
-      h = h.replace(`<p>${t}</p>`, `<h3 class="question">${t}</h3>`).replace(`<h4 class="question">${t}</h4>`, `<h3 class="question">${t}</h3>`);
+      h = h.replace(`<p>${t}</p>`, `<h3 class="question">${t}</h3>`).replace(`<h3><h4 class="question">${t}</h4></h3>`, `<h3 class="question">${t}</h3>`).replace(`<h4 class="question">${t}</h4>`, `<h3 class="question">${t}</h3>`);
+      // Réponse absente de l'extraction (accordéon fermé côté Lovable) : on la reprend du schéma
+      const q3 = `<h3 class="question">${t}</h3>`;
+      const i = h.indexOf(q3);
+      if (i >= 0 && !h.startsWith('<p>', i + q3.length)) h = h.slice(0, i + q3.length) + `<p>${esc(q.acceptedAnswer?.text || '')}</p>` + h.slice(i + q3.length);
     }
   }
-  return h;
+  // Affichage en accordéon : question visible, réponse au clic
+  return h.replace(/<h3 class="question">(.*?)<\/h3><p>(.*?)<\/p>/g, '<details class="faq"><summary>$1</summary><p>$2</p></details>');
 }
+
+// Niveaux d'accompagnement (remplace le curseur interactif de l'ancien site)
+const NIVEAUX = [
+  ['Découverte', 'À partir de 490 € HT', 'Premier diagnostic et recommandations essentielles', ['Visite diagnostic de 2 heures', 'Rapport synthétique', 'Liste des priorités', 'Estimation budgétaire indicative']],
+  ['Accompagné', 'À partir de 1 490 € HT', 'Audit structuré avec suivi', ['Audit complet sur site', 'Rapport détaillé illustré', "Plan d'action priorisé", 'Deux points de suivi', 'Assistance téléphonique']],
+  ['Guidé', 'À partir de 2 990 € HT', 'Accompagnement du projet', ['Audit multicritères', "Plan d'implantation", 'Consultation et comparaison des fournisseurs', 'Suivi de projet mensuel', 'Réception des travaux']],
+  ['Expert', 'À partir de 4 990 € HT', 'Pilotage complet', ['Coordination des intervenants', 'Suivi hebdomadaire', 'Contrôle qualité des installations', 'Prise en main par les équipes']],
+  ['Sur mesure', 'Sur devis', 'Projets multi-sites ou atypiques', ['Analyse des besoins spécifiques', 'Équipe dédiée', 'Planning et prestations à la carte']],
+];
+const blocNiveaux = `<section class="niveaux"><div class="titre-section"><h2>Niveaux d’accompagnement</h2></div>
+<p>Les prix indiqués sont des points de départ ; le devis dépend de la taille du projet et des déplacements.</p>
+<ul class="niveaux__liste">${NIVEAUX.map(([n, prix, d, l]) => `<li><h3>${n}</h3><p class="niveaux__prix">${prix}</p><p>${d}</p><ul>${l.map((x) => `<li>${x}</li>`).join('')}</ul></li>`).join('')}</ul>
+</section>`;
 
 async function ecrire(chemin, html) {
   const fichier = chemin === '/' ? join(OUT, 'index.html') : join(OUT, chemin, 'index.html');
@@ -65,7 +83,9 @@ for (const f of (await readdir('data/pages')).filter((f) => f.endsWith('.json'))
   const p = await lireJson(join('data/pages', f));
   if (pagesRetirees.includes(p.chemin)) continue;
   Object.assign(p, complements[p.chemin] || {});
+  p.html = p.html.replace('<!--niveaux-->', '<section class="niveaux-ici"></section>');
   p.html = harmoniser(sansEmoji(p.html));
+  p.html = p.html.replace(/<section><h3>Choisissez votre niveau d'accompagnement<\/h3>.*?<\/section>/s, blocNiveaux).replace(/<section class="niveaux-ici"><\/section>/, blocNiveaux);
   if (nettoyages[p.chemin]) p.html = nettoyages[p.chemin](p.html);
   p.html = retirerChiffres(p.html);
   p.html = questionsFaq(p.html, p.schemas);

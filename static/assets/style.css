@@ -434,3 +434,25 @@ h3.question { font-size: 1.12rem; font-weight: 500; margin: 1.8rem 0 .5rem; padd
 .famille-article .corps > section:first-child > p:nth-last-of-type(-n+2)::before { content: ""; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: currentColor; vertical-align: middle; margin-right: 1.25rem; opacity: .5; }
 .famille-rubrique .grille > a[href^="/actualites/"] > p:nth-last-of-type(-n+2) { display: inline-block; margin: 0 1rem 0 0; font-size: .85rem; color: var(--encre-douce); }
 .famille-rubrique .grille > a[href^="/actualites/"] > p:nth-last-of-type(3) { margin-bottom: .9rem; }
+
+/* ---------- FAQ en accordéon (toutes pages) ---------- */
+details.faq { border-top: 1px solid var(--filet); }
+details.faq:last-of-type { border-bottom: 1px solid var(--filet); }
+details.faq summary { cursor: pointer; list-style: none; padding: 1.1rem 2.5rem 1.1rem 0; font-size: 1.08rem; font-weight: 500; position: relative; }
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; position: absolute; right: .25rem; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 300; color: var(--accent, #7a5830); }
+details.faq[open] summary::after { content: "–"; }
+details.faq summary:focus-visible { outline: 2px solid var(--accent, #1e3a5f); outline-offset: 2px; }
+details.faq p { margin: 0 0 1.2rem; color: var(--encre-douce); max-width: var(--mesure); }
+
+/* ---------- Niveaux d'accompagnement ---------- */
+.niveaux__liste { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--filet); border: 1px solid var(--filet); }
+.niveaux__liste > li { margin: 0; background: #fff; padding: 1.4rem 1.2rem; }
+.niveaux__liste h3 { font-size: 1.1rem; margin: 0 0 .35rem; }
+.niveaux__prix { font-weight: 600; color: var(--accent, #1e3a5f); margin: 0 0 .6rem; }
+.niveaux__liste > li > p:not(.niveaux__prix) { font-size: .92rem; color: var(--encre-douce); margin: 0 0 .8rem; }
+.niveaux__liste ul { margin: 0; padding-left: 1.1rem; font-size: .92rem; }
+.niveaux__liste ul li { margin: .25rem 0; }
+.corps > section.niveaux { display: block; }
+@media (max-width: 1100px) { .niveaux__liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .niveaux__liste { grid-template-columns: 1fr; } }
