@@ -1,10 +1,47 @@
 {
  "chemin": "/services/formation-maintenance/mecanique-transmission",
  "famille": "service",
- "h1": "Mécanique & Transmission",
- "titre": "Mécanique & Transmission - Formation Maintenance | Cabinet EXKI",
- "description": "Compétences mécaniques pour la maintenance d'équipements industriels. Maîtrisez les roulements, courroies, réducteurs et techniques d'alignement.",
+ "h1": "Mécanique et transmission : roulements, courroies, réducteurs",
+ "titre": "Formation mécanique maintenance : roulements, courroies, alignement | Cabinet EXKI",
+ "description": "Deux jours de mécanique pour agents de maintenance : roulements et paliers, courroies et chaînes, réducteurs, lubrification, alignement.",
  "motsCles": "formation mécanique, transmission, roulements, courroies, réducteurs, alignement",
- "html": "<section><a href=\"/services/formation-maintenance-generaliste\">Retour aux modules</a><p>Module 10</p><h1>Mécanique &amp; Transmission</h1><p>Compétences mécaniques pour la maintenance d'équipements industriels. Maîtrisez les roulements, courroies, réducteurs et techniques d'alignement.</p><div class=\"grille\"><div class=\"carte\"><p>1 000 €</p></div><div class=\"carte\"><p>2 jours</p></div><div class=\"carte\"><p>1-6 techniciens</p></div></div></section><section><h2>Objectifs de la formation</h2><div class=\"grille\"><div class=\"carte\"><p>Diagnostiquer et remplacer les roulements et paliers</p></div><div class=\"carte\"><p>Maintenir les systèmes de transmission par courroies et chaînes</p></div><div class=\"carte\"><p>Intervenir sur les réducteurs et motoréducteurs</p></div><div class=\"carte\"><p>Réaliser l'alignement et l'équilibrage des machines</p></div></div></section><section><h2>Programme détaillé</h2><div class=\"carte\"><h3>Roulements et paliers</h3><ul><li>Types de roulements</li><li>Diagnostic d'usure</li><li>Techniques de montage</li><li>Lubrification</li></ul></div><div class=\"carte\"><h3>Courroies et chaînes</h3><ul><li>Types de courroies</li><li>Tension et alignement</li><li>Usure et remplacement</li><li>Chaînes de transmission</li></ul></div><div class=\"carte\"><h3>Réducteurs et motoréducteurs</h3><ul><li>Principes de réduction</li><li>Entretien des réducteurs</li><li>Vidange et lubrification</li><li>Diagnostic des pannes</li></ul></div><div class=\"carte\"><h3>Alignement et équilibrage</h3><ul><li>Contrôle géométrique</li><li>Alignement laser</li><li>Équilibrage dynamique</li><li>Vibrations et diagnostic</li></ul></div></section><section><h2>La formation comprend</h2><div class=\"grille\"><div class=\"carte\"><p>Support de formation complet</p></div><div class=\"carte\"><p>Travaux pratiques sur machines</p></div><div class=\"carte\"><p>Outils de mesure</p></div><div class=\"carte\"><p>Attestation de formation</p></div></div></section><section><h2>Intéressé par ce module ?</h2><p>Contactez-nous pour planifier votre session de formation</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-maintenance-generaliste\">Maintenance multi-technique</a> · Module 2 jours</p><h1>Mécanique et transmission : roulements, courroies, réducteurs</h1><p>Ventilateurs, convoyeurs, laveuses, pompes : beaucoup de pannes sont mécaniques. Deux jours pour diagnostiquer et remplacer les pièces d'usure avant la casse.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/service-maintenance-training.webp\" alt=\"Agent de maintenance dans un local technique\" width=\"1024\" height=\"576\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Agents et techniciens de maintenance polyvalents des collectivités, établissements de santé, hôtels, grandes surfaces et cuisines centrales.</p><p><strong>Prérequis :</strong> aucun ; les modules base technique et électricité appliquée sont un bon point de départ.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>diagnostiquer l'usure d'un roulement</li><li>tendre et aligner une transmission par courroie</li><li>entretenir un réducteur</li><li>lubrifier selon les préconisations</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Roulements et lubrification</h3><ul><li>Types de roulements et paliers</li><li>Diagnostic d'usure, montage</li><li>Lubrification</li></ul></li><li><h3>Jour 2 · Transmissions</h3><ul><li>Courroies et chaînes : tension, alignement</li><li>Réducteurs et motoréducteurs</li><li>Alignement et équilibrage</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Les exercices se font sur les installations de votre établissement : relevés, mesures, observation des points d'entretien. Les participants repartent avec des fiches réutilisables.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>2 jours, soit 14 heures</td></tr><tr><th scope=\"row\">Participants</th><td>1 à 6</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise, sur vos installations</td></tr><tr><th scope=\"row\">Tarif</th><td>1 000 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, exercices sur site</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Complète l'électricité appliquée pour les moteurs et entraînements.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-maintenance/electricite-appliquee\">Électricité appliquée</a></li><li><a href=\"/services/formation-maintenance/hydraulique-pompes\">Hydraulique et pompes</a></li><li><a href=\"/services/formation-maintenance/methodologie-diagnostic\">Méthode de diagnostic</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Peut-on combiner plusieurs modules ?</h3><p>Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous.</p><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Mécanique et transmission : roulements, courroies, réducteurs",
+   "description": "Deux jours de mécanique pour agents de maintenance : roulements et paliers, courroies et chaînes, réducteurs, lubrification, alignement.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Peut-on combiner plusieurs modules ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Mécanique et transmission : roulements, courroies, réducteurs",
+ "redige": true
 }

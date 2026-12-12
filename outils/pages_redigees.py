@@ -217,7 +217,7 @@ fiche('services__formation-techniciens__module-froid',
 
 
 fiche('services__formation-maintenance__froid-climatisation',
-    retour='/services/formation-maintenance-generaliste', retour_lib='Maintenance multi-technique', contexte='Module 9 · 2 jours',
+    retour='/services/formation-maintenance-generaliste', retour_lib='Maintenance multi-technique', contexte='Module 2 jours',
     h1="Froid et climatisation : la maintenance de premier niveau pour agents techniques",
     titre="Formation froid et climatisation maintenance premier niveau | Cabinet EXKI",
     description="Deux jours pour que les agents de maintenance comprennent le cycle frigorifique, entretiennent chambres froides, meubles et climatisations, repèrent une fuite et sachent quand appeler le frigoriste.",
@@ -502,6 +502,228 @@ fiche('services__formation-techniciens__audit-competences', **T, contexte='1 jou
     apres="L'audit débouche sur un programme assemblé à partir des modules du parcours techniciens.",
     liens=[("/services/techacademy", "TechAcademy"), ("/services/formation-techniciens", "Parcours techniciens"), ("/services/accompagnement-recrutement", "Recrutement de techniciens")],
     questions=[("L'audit est-il obligatoire avant une formation ?", "Non, mais il est recommandé pour une équipe de plus de trois techniciens ou de niveaux très différents.")])
+
+
+# ------------------------------------------------------------------ Parcours maintenance multi-technique : modules
+def M(slug, h1, titre, description, chapeau, objectifs, j1, j2, apres, liens, image=None, alt="", pour_qui=None, prerequis="aucun ; les modules base technique et électricité appliquée sont un bon point de départ."):
+    fiche(f'services__formation-maintenance__{slug}', retour='/services/formation-maintenance-generaliste', retour_lib='Maintenance multi-technique',
+        contexte='Module 2 jours', h1=h1, titre=titre, description=description, chapeau=chapeau,
+        image=image or IMG_CLIM, image_alt=alt or "Agent de maintenance dans un local technique",
+        pour_qui=pour_qui or "Agents et techniciens de maintenance polyvalents des collectivités, établissements de santé, hôtels, grandes surfaces et cuisines centrales.",
+        prerequis=prerequis, objectifs=objectifs, programme=[j1, j2],
+        methode="<p>Les exercices se font sur les installations de votre établissement : relevés, mesures, observation des points d'entretien. Les participants repartent avec des fiches réutilisables.</p>",
+        modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
+                   ("Tarif", "1 000 € HT par participant"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+        apres=apres, liens=liens,
+        questions=[("Peut-on combiner plusieurs modules ?", "Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous."), OPCO_Q])
+
+L_BASE = ("/services/formation-maintenance/base-technique-transversale", "Base technique transversale")
+L_ELEC = ("/services/formation-maintenance/electricite-appliquee", "Électricité appliquée")
+L_HYD = ("/services/formation-maintenance/hydraulique-pompes", "Hydraulique et pompes")
+L_THER = ("/services/formation-maintenance/thermique-chauffage", "Thermique et chauffage")
+L_VENT = ("/services/formation-maintenance/ventilation-extraction", "Ventilation et extraction")
+L_MECA = ("/services/formation-maintenance/mecanique-transmission", "Mécanique et transmission")
+L_CUIS = ("/services/formation-maintenance/materiel-cuisson", "Matériel de cuisson")
+L_DIAG = ("/services/formation-maintenance/methodologie-diagnostic", "Méthode de diagnostic")
+L_FROID = ("/services/formation-maintenance/froid-climatisation", "Froid et climatisation")
+L_DEVIS = ("/services/formation-maintenance/analyse-devis-rapports", "Devis et rapports")
+L_SYNT = ("/services/formation-maintenance/synthese-cas-reels", "Synthèse sur cas réels")
+
+M('base-technique-transversale', "Les bases techniques de la maintenance multi-technique",
+  "Formation maintenance multi-technique : bases électricité, schémas, sécurité | Cabinet EXKI",
+  "Deux jours pour poser les bases d'un agent de maintenance polyvalent : électricité fondamentale, mesures, lecture de schémas, sécurité et réglementation.",
+  "Le premier module du parcours : les notions sans lesquelles les autres ne tiennent pas. Électricité de base, lecture de schémas, mesures et règles de sécurité.",
+  ["appliquer la loi d'Ohm et calculer une puissance", "utiliser multimètre et pince ampèremétrique en sécurité", "lire un schéma électrique, hydraulique ou frigorifique simple", "connaître les règles de sécurité et les limites de son habilitation"],
+  ("Jour 1 · Électricité fondamentale", ["Tension, intensité, résistance, puissance", "Monophasé et triphasé", "Appareils de mesure et bonnes pratiques"]),
+  ("Jour 2 · Schémas et sécurité", ["Lecture de schémas : symboles, repérage", "Consignation et sécurité électrique", "Normes et obligations de l'exploitant"]),
+  "Il ouvre le parcours ; la suite logique est l'électricité appliquée puis les modules par type d'installation.", [L_ELEC, L_DIAG, L_HYD],
+  prerequis="aucun.")
+M('electricite-appliquee', "Électricité appliquée à la maintenance : puissance, automatismes, dépannage",
+  "Formation électricité maintenance : moteurs, variateurs, automatismes | Cabinet EXKI",
+  "Deux jours pour dépanner les circuits de puissance et de commande : démarrage moteur, variateurs, protections, logique câblée, automates, régulation.",
+  "Après les bases, place aux circuits que l'on rencontre réellement : moteurs, variateurs, armoires de commande et régulation. Deux jours pour dépanner avec méthode et en sécurité.",
+  ["lire et dépanner un circuit de démarrage moteur", "contrôler un variateur de vitesse et ses paramètres", "vérifier protections et sections de câbles", "comprendre une logique câblée et le rôle d'un automate"],
+  ("Jour 1 · Circuits de puissance", ["Démarrage des moteurs", "Variateurs de vitesse", "Protections et dimensionnement des câbles"]),
+  ("Jour 2 · Commande et régulation", ["Logique câblée, relais, contacteurs", "Automates et régulateurs", "Recherche de panne électrique sur cas réels"]),
+  "Utile avant les modules froid, ventilation et cuisson, qui reposent tous sur des commandes électriques.", [L_BASE, L_FROID, L_VENT, L_CUIS],
+  prerequis="module base technique ou connaissances équivalentes, habilitation électrique adaptée.")
+M('hydraulique-pompes', "Hydraulique et pompes : comprendre et entretenir les réseaux",
+  "Formation hydraulique et pompes pour agents de maintenance | Cabinet EXKI",
+  "Deux jours sur les réseaux hydrauliques et les pompes : principes, pertes de charge, pompes centrifuges et volumétriques, surpresseurs, maintenance et diagnostic.",
+  "Pompes de relevage, surpresseurs, circulateurs de chauffage : les réseaux d'eau sont partout dans un établissement. Deux jours pour les comprendre et les entretenir.",
+  ["expliquer pression, débit et pertes de charge", "identifier un type de pompe et son usage", "réaliser l'entretien préventif d'une pompe", "diagnostiquer une perte de débit, un bruit ou une fuite"],
+  ("Jour 1 · Principes", ["Lois de l'hydraulique, pertes de charge", "Dimensionnement d'un réseau simple", "Fluides et matériaux"]),
+  ("Jour 2 · Pompes", ["Pompes centrifuges et volumétriques", "Surpresseurs et relevage", "Maintenance préventive et diagnostic"]),
+  "À compléter par la thermique pour les circuits de chauffage et d'eau chaude.", [L_THER, L_BASE, ("/services/formation-techniciens/legionelles-ecs", "Légionelles et eau chaude")])
+M('thermique-chauffage', "Thermique et chauffage : chaudières, régulation, eau chaude sanitaire",
+  "Formation thermique et chauffage pour agents de maintenance | Cabinet EXKI",
+  "Deux jours sur les installations de chauffage et d'eau chaude : chaudières et brûleurs, sécurités, régulation, loi d'eau, production d'eau chaude, efficacité énergétique.",
+  "Le chauffage et l'eau chaude représentent une part importante des consommations d'un établissement. Deux jours pour les entretenir, les régler et repérer les dérives.",
+  ["reconnaître les types de générateurs et leurs sécurités", "régler une régulation et une loi d'eau", "entretenir la production d'eau chaude sanitaire", "repérer les gisements d'économie d'énergie"],
+  ("Jour 1 · Production de chaleur", ["Types de chaudières, combustion, rendement", "Brûleurs gaz et fioul", "Sécurités de fonctionnement"]),
+  ("Jour 2 · Régulation et eau chaude", ["Sondes, régulateurs, loi d'eau", "Production et distribution d'eau chaude", "Efficacité énergétique"]),
+  "La prévention du risque légionelles est traitée dans une journée dédiée.", [L_HYD, L_VENT, ("/services/formation-techniciens/legionelles-ecs", "Légionelles et eau chaude")])
+M('ventilation-extraction', "Ventilation et extraction : CTA, VMC et hottes de cuisine",
+  "Formation ventilation, CTA, VMC et extraction cuisine pour maintenance | Cabinet EXKI",
+  "Deux jours sur le traitement d'air d'un établissement : centrales de traitement d'air, VMC simple et double flux, extraction de cuisine, filtration, équilibrage.",
+  "Une ventilation mal entretenue use les moteurs, encrasse les réseaux et dégrade le confort. Deux jours pour maîtriser CTA, VMC et extraction de cuisine.",
+  ["entretenir une centrale de traitement d'air et une VMC", "remplacer et choisir les filtres", "entretenir hottes et caissons d'extraction", "contrôler les débits et équilibrer un réseau"],
+  ("Jour 1 · CTA et VMC", ["Centrales de traitement d'air", "VMC simple et double flux, récupération d'énergie", "Régulation des débits"]),
+  ("Jour 2 · Extraction de cuisine", ["Hottes, caissons, réseaux de gaines", "Variateurs et asservissements", "Maintenance préventive et nettoyage"]),
+  "Le module ventilation du parcours techniciens va plus loin sur le dimensionnement des hottes.", [L_THER, L_ELEC, ("/services/formation-techniciens/ventilation", "Ventilation (techniciens)")])
+M('mecanique-transmission', "Mécanique et transmission : roulements, courroies, réducteurs",
+  "Formation mécanique maintenance : roulements, courroies, alignement | Cabinet EXKI",
+  "Deux jours de mécanique pour agents de maintenance : roulements et paliers, courroies et chaînes, réducteurs, lubrification, alignement.",
+  "Ventilateurs, convoyeurs, laveuses, pompes : beaucoup de pannes sont mécaniques. Deux jours pour diagnostiquer et remplacer les pièces d'usure avant la casse.",
+  ["diagnostiquer l'usure d'un roulement", "tendre et aligner une transmission par courroie", "entretenir un réducteur", "lubrifier selon les préconisations"],
+  ("Jour 1 · Roulements et lubrification", ["Types de roulements et paliers", "Diagnostic d'usure, montage", "Lubrification"]),
+  ("Jour 2 · Transmissions", ["Courroies et chaînes : tension, alignement", "Réducteurs et motoréducteurs", "Alignement et équilibrage"]),
+  "Complète l'électricité appliquée pour les moteurs et entraînements.", [L_ELEC, L_HYD, L_DIAG])
+M('materiel-cuisson', "Matériel de cuisson : maintenance de premier niveau en cuisine",
+  "Formation maintenance matériel de cuisson pour agents techniques | Cabinet EXKI",
+  "Deux jours pour les agents de maintenance qui ont une cuisine dans leur périmètre : fours et étuves, plaques et grills, friteuses, sécurité gaz et électrique.",
+  "Dans un établissement, l'agent technique est souvent le premier appelé quand un four ne chauffe plus. Deux jours pour faire les bons contrôles et savoir quand appeler le spécialiste.",
+  ["réaliser l'entretien courant des fours et étuves", "contrôler plaques, grills et friteuses", "appliquer les règles de sécurité gaz et électrique", "transmettre un signalement précis au technicien spécialisé"],
+  ("Jour 1 · Fours et étuves", ["Fours à convection et fours mixtes", "Étuves de maintien", "Programmation et régulation"]),
+  ("Jour 2 · Cuisson horizontale et friteuses", ["Plaques induction et gaz, grills, salamandres", "Friteuses professionnelles", "Sécurité gaz et électrique"]),
+  "Le module cuisson du parcours techniciens forme au dépannage complet en 4 jours.", [L_ELEC, L_FROID, ("/services/formation-techniciens/module-cuisson", "Module cuisson (techniciens)")],
+  image=('cuisson-inox.webp', 1000, 750), alt="Ligne de cuisson inox sous hotte")
+M('methodologie-diagnostic', "Méthode de diagnostic : trouver la cause d'une panne",
+  "Formation méthodologie de diagnostic de panne pour la maintenance | Cabinet EXKI",
+  "Deux jours pour adopter une démarche de diagnostic structurée : observation, questionnement, hypothèses, mesures, arbres de décision.",
+  "Changer des pièces au hasard coûte cher. Deux jours pour remonter méthodiquement d'un symptôme à sa cause, quel que soit l'équipement.",
+  ["recueillir les bonnes informations auprès de l'utilisateur", "formuler et tester des hypothèses dans le bon ordre", "utiliser les mesures pour confirmer une cause", "construire un arbre de décision réutilisable"],
+  ("Jour 1 · Analyser", ["Observation et questionnement", "Historique des interventions", "Indices et symptômes"]),
+  ("Jour 2 · Rechercher et conclure", ["Méthode par hypothèses", "Mesures et outils de diagnostic", "Arbres de décision sur cas réels"]),
+  "Le module synthèse applique cette méthode à des pannes complexes multi-techniques.", [L_SYNT, L_ELEC, L_DEVIS])
+M('analyse-devis-rapports', "Rapports d'intervention et analyse de devis",
+  "Formation rédaction de rapports et analyse de devis pour techniciens | Cabinet EXKI",
+  "Deux jours pour rédiger des rapports d'intervention clairs, lire et chiffrer un devis technique et mieux communiquer avec le client ou la direction.",
+  "Une intervention mal décrite est une intervention mal comprise et souvent contestée. Deux jours pour écrire des rapports utiles et lire un devis de prestataire d'un œil critique.",
+  ["structurer un rapport d'intervention", "illustrer avec photos et schémas", "analyser un devis : quantités, temps, pièces, conditions", "présenter une recommandation à un décideur"],
+  ("Jour 1 · Le rapport d'intervention", ["Structure d'un rapport", "Description précise, photos, schémas", "Recommandations techniques"]),
+  ("Jour 2 · Les devis", ["Lecture critique d'un devis", "Chiffrage de travaux", "Présentation et argumentation"]),
+  "Utile aux agents qui pilotent des prestataires extérieurs.", [L_SYNT, L_DIAG, ("/services/formation-techniciens/chiffrage-maintenance", "Chiffrage de contrats")])
+M('synthese-cas-reels', "Synthèse sur cas réels : pannes complexes et chiffrage",
+  "Formation maintenance : synthèse sur cas réels et études de devis | Cabinet EXKI",
+  "Deux jours de mise en pratique pour clore le parcours : pannes multi-techniques, défaillances intermittentes, chiffrage et présentation de solutions.",
+  "Le dernier module du parcours : des cas réels, où l'électricité, l'hydraulique et la mécanique se mélangent, pour consolider les acquis.",
+  ["résoudre une panne intermittente ou multi-technique", "chiffrer des travaux de maintenance", "présenter et défendre une solution", "évaluer ses acquis sur l'ensemble du parcours"],
+  ("Jour 1 · Études de cas", ["Cas réels multi-techniques", "Pannes intermittentes et défaillances multiples", "Travail en équipe et restitution"]),
+  ("Jour 2 · Chiffrage et bilan", ["Chiffrage de travaux", "Présentation de solutions", "Évaluation finale du parcours"]),
+  "Il clôt le parcours ; un nouvel audit des compétences permet de mesurer les progrès.", [L_DIAG, L_DEVIS, ("/services/formation-techniciens/audit-competences", "Audit des compétences")],
+  prerequis="avoir suivi plusieurs modules du parcours.")
+
+# ------------------------------------------------------------------ HACCP : modules
+def H(slug, h1, titre, description, chapeau, duree, heures, prix, pour_qui, objectifs, programme, apres, liens, questions=(), prerequis="aucun."):
+    fiche(f'services__formation-haccp__{slug}', retour='/services/formation-haccp', retour_lib='Formations HACCP', contexte=duree,
+        h1=h1, titre=titre, description=description, chapeau=chapeau,
+        image=('service-formation-haccp.webp', 1600, 900), image_alt="Formation hygiène et HACCP en cuisine professionnelle",
+        pour_qui=pour_qui, prerequis=prerequis, objectifs=objectifs, programme=programme,
+        methode="<p>Les exemples et exercices partent de votre établissement : documents existants, organisation de la cuisine, enregistrements. Sur site, une partie de la formation se déroule en cuisine.</p>",
+        modalites=[("Durée", f"{duree}, soit {heures} heures"), ("Participants", "12 au maximum"), ("Lieu", "Dans votre établissement ou en salle"),
+                   ("Tarif", f"{prix} € HT par participant"), ("Évaluation", "QCM avant et après, exercices"), ("Validation", "Attestation de fin de formation")],
+        apres=apres, liens=liens, questions=list(questions) + [OPCO_Q])
+
+LH_7 = ("/services/formation-haccp/methode-haccp-7-principes", "Méthode HACCP en 7 principes")
+LH_PMS = ("/services/formation-haccp/plan-maitrise-sanitaire", "Plan de maîtrise sanitaire")
+LH_ALL = ("/services/formation-haccp/gestion-allergenes", "Allergènes")
+LH_TRA = ("/services/formation-haccp/tracabilite-alimentaire", "Traçabilité")
+LH_NET = ("/services/formation-haccp/nettoyage-desinfection", "Nettoyage et désinfection")
+LH_AUD = ("/services/formation-haccp/audit-interne-haccp", "Audit interne")
+LH_COL = ("/services/formation-haccp/haccp-restauration-collective", "HACCP en restauration collective")
+LH_CRI = ("/services/formation-haccp/gestion-crise-sanitaire", "Gestion de crise")
+LH_FOR = ("/services/formation-haccp/formation-formateurs-haccp", "Formation de formateurs")
+
+H('methode-haccp-7-principes', "La méthode HACCP en 7 principes, appliquée à votre cuisine",
+  "Formation méthode HACCP 7 principes restauration | Cabinet EXKI",
+  "Trois jours pour construire une analyse HACCP : équipe, diagrammes, analyse des dangers, points critiques, limites, surveillance, actions correctives, vérification, documentation.",
+  "Trois jours pour passer de la théorie à une analyse HACCP réelle, construite sur les produits et les procédés de votre cuisine.", "3 jours", 21, 690,
+  "Chefs de cuisine, responsables qualité, gérants et responsables de production qui doivent écrire ou mettre à jour l'analyse des dangers de leur établissement.",
+  ["constituer l'équipe et décrire les produits", "construire et vérifier les diagrammes de fabrication", "analyser les dangers et identifier les points critiques",
+   "fixer limites, surveillance et actions correctives", "organiser vérification et documentation"],
+  [("Jour 1 · Préalables", ["Origine et cadre réglementaire de la méthode", "Équipe HACCP, description des produits", "Diagrammes de fabrication et vérification sur site"]),
+   ("Jour 2 · Principes 1 à 4", ["Analyse des dangers", "Points critiques pour la maîtrise", "Limites critiques et surveillance"]),
+   ("Jour 3 · Principes 5 à 7", ["Actions correctives", "Vérification", "Documentation et enregistrements"])],
+  "Le plan de maîtrise sanitaire intègre ensuite l'analyse HACCP aux bonnes pratiques et à la traçabilité.", [LH_PMS, LH_AUD, LH_TRA],
+  prerequis="connaître les bonnes pratiques d'hygiène en cuisine.")
+H('plan-maitrise-sanitaire', "Écrire et faire vivre le plan de maîtrise sanitaire",
+  "Formation plan de maîtrise sanitaire (PMS) restauration | Cabinet EXKI",
+  "Deux jours pour structurer le plan de maîtrise sanitaire : bonnes pratiques, analyse HACCP, traçabilité, enregistrements, gestion des non-conformités.",
+  "Le plan de maîtrise sanitaire est le document que demande l'inspecteur. Deux jours pour l'écrire, mais surtout pour qu'il corresponde à ce qui se fait vraiment en cuisine.", "2 jours", 14, 520,
+  "Gérants, chefs de cuisine, responsables qualité et de production en restauration commerciale et collective.",
+  ["connaître la structure et les exigences du plan de maîtrise sanitaire", "rédiger procédures et fiches d'enregistrement", "gérer les non-conformités", "tenir le plan à jour"],
+  [("Jour 1 · Structure", ["Obligations réglementaires", "Bonnes pratiques, HACCP, traçabilité", "Documents attendus lors d'un contrôle"]),
+   ("Jour 2 · Mise en œuvre", ["Rédaction des procédures", "Fiches d'enregistrement et autocontrôles", "Non-conformités et mise à jour"])],
+  "Pour vérifier que le plan est appliqué, voir l'audit interne.", [LH_7, LH_AUD, LH_NET])
+H('gestion-allergenes', "Allergènes en restauration : informer le client et éviter les contaminations",
+  "Formation allergènes restauration INCO 14 allergènes | Cabinet EXKI",
+  "Une journée sur les 14 allergènes à déclaration obligatoire : règlement INCO, information du client, prévention des contaminations croisées, conduite à tenir en cas de réaction.",
+  "Le client doit pouvoir savoir, pour chaque plat, s'il contient l'un des 14 allergènes réglementaires. Une journée pour organiser cette information et éviter les contaminations en cuisine.", "1 jour", 7, 350,
+  "Équipes de cuisine et de salle, responsables de restaurant et de restauration collective.",
+  ["identifier les 14 allergènes à déclaration obligatoire", "appliquer le règlement (UE) n° 1169/2011 et l'information écrite du consommateur",
+   "lire une fiche technique ou une étiquette fournisseur", "organiser les postes pour éviter les contaminations croisées", "réagir face à une réaction allergique"],
+  [("Matin · Réglementation", ["Les 14 allergènes", "Règlement INCO et information du client", "Lecture d'étiquettes fournisseurs"]),
+   ("Après-midi · En cuisine et en salle", ["Contaminations croisées", "Organisation des postes", "Communication avec le client, protocole d'urgence"])],
+  "À compléter par la traçabilité, qui permet de remonter à l'origine d'un ingrédient.", [LH_TRA, LH_PMS, LH_COL])
+H('tracabilite-alimentaire', "Traçabilité alimentaire : de la réception au retrait de produit",
+  "Formation traçabilité alimentaire restauration | Cabinet EXKI",
+  "Une journée sur la traçabilité en restauration : règlement (CE) n° 178/2002, lots, dates, étiquetage, procédures de retrait et de rappel.",
+  "Quand un fournisseur rappelle un lot, il faut savoir en quelques minutes où il est passé. Une journée pour mettre en place une traçabilité simple et fiable.", "1 jour", 7, 350,
+  "Responsables de cuisine, économes, responsables qualité.",
+  ["connaître les obligations du règlement (CE) n° 178/2002", "organiser la traçabilité amont et aval", "gérer lots, DLC et DDM", "appliquer une procédure de retrait ou de rappel"],
+  [("Matin · Obligations", ["Règlement (CE) n° 178/2002", "Traçabilité amont et aval", "Outils papier et numériques"]),
+   ("Après-midi · Pratique", ["Réception et contrôle", "Étiquetage et stockage", "Simulation de retrait"])],
+  "La traçabilité est l'un des piliers du plan de maîtrise sanitaire.", [LH_PMS, LH_CRI, LH_ALL])
+H('nettoyage-desinfection', "Nettoyage et désinfection en cuisine professionnelle",
+  "Formation nettoyage et désinfection cuisine professionnelle | Cabinet EXKI",
+  "Deux jours sur le nettoyage et la désinfection : principes, produits et dosages, sécurité, plan de nettoyage, contrôles visuels et ATP-métrie.",
+  "Un plan de nettoyage affiché ne suffit pas : il faut les bons produits, les bons dosages et des contrôles. Deux jours pour l'organiser.", "2 jours", 14, 490,
+  "Équipes de cuisine et de plonge, agents d'entretien, responsables d'hygiène.",
+  ["distinguer nettoyage et désinfection", "choisir produits et dosages", "travailler en sécurité avec les produits", "rédiger un plan de nettoyage par zone et par équipement", "contrôler l'efficacité"],
+  [("Jour 1 · Principes et produits", ["Nettoyage et désinfection", "Cercle de Sinner", "Produits, dosages, équipements de protection"]),
+   ("Jour 2 · Plan et contrôles", ["Plan de nettoyage-désinfection", "Protocoles par zone et par équipement", "Contrôles visuels et ATP-métrie, enregistrements"])],
+  "Le plan de nettoyage fait partie du plan de maîtrise sanitaire.", [LH_PMS, LH_AUD, LH_COL])
+H('haccp-restauration-collective', "HACCP en restauration collective : liaison chaude, liaison froide, plats témoins",
+  "Formation HACCP restauration collective liaison froide | Cabinet EXKI",
+  "Deux jours sur les spécificités de la restauration collective : arrêté du 21 décembre 2009, liaison chaude et froide, volumes, plats témoins, régimes, transport des repas.",
+  "Grandes séries, liaison froide, transport de repas, publics sensibles : la restauration collective a ses propres points critiques. Deux jours pour les maîtriser.", "2 jours", 14, 520,
+  "Équipes et responsables de cuisines scolaires, hospitalières, d'EHPAD, de cuisines centrales et de restaurants d'entreprise.",
+  ["appliquer l'arrêté du 21 décembre 2009 en restauration collective", "maîtriser liaison chaude et liaison froide, refroidissement et remise en température",
+   "gérer les plats témoins", "organiser régimes et allergènes", "sécuriser le transport des repas"],
+  [("Jour 1 · Spécificités", ["Réglementation applicable", "Liaison chaude et liaison froide", "Volumes, flux, plats témoins"]),
+   ("Jour 2 · Application", ["HACCP adapté aux menus collectifs", "Régimes et allergènes", "Transport et livraison ; exercices sur site"])],
+  "Pour aller plus loin : l'audit interne et la gestion de crise.", [LH_AUD, LH_CRI, LH_ALL])
+H('audit-interne-haccp', "Conduire un audit interne HACCP",
+  "Formation audit interne HACCP restauration | Cabinet EXKI",
+  "Deux jours pour préparer, conduire et restituer un audit interne d'hygiène : référentiel, check-lists, observation, constats, plan d'actions.",
+  "Un audit interne régulier évite de découvrir les écarts le jour du contrôle. Deux jours pour savoir le préparer, le mener et en faire un plan d'actions.", "2 jours", 14, 590,
+  "Responsables qualité, chefs de cuisine, responsables de sites multiples.",
+  ["préparer un audit : référentiel, check-list, planning", "observer et mener des entretiens", "rédiger des constats et un rapport", "suivre les actions correctives"],
+  [("Jour 1 · Préparer", ["Objectifs et types d'audits", "Référentiels applicables", "Check-list et techniques d'observation"]),
+   ("Jour 2 · Réaliser et suivre", ["Audit sur le terrain", "Constats et non-conformités", "Rapport, restitution, suivi"])],
+  "Les points de contrôle du label qualité EXKI peuvent servir de base à la check-list.", [("/label-qualite", "Label qualité"), LH_PMS, LH_7],
+  prerequis="connaître la méthode HACCP.")
+H('gestion-crise-sanitaire', "Gérer une crise sanitaire : alerte, rappel, communication",
+  "Formation gestion de crise sanitaire restauration | Cabinet EXKI",
+  "Deux jours pour se préparer à une crise sanitaire : cellule de crise, retrait et rappel, relations avec les autorités, communication, retour d'expérience.",
+  "Suspicion d'intoxication, rappel fournisseur, article de presse : une crise sanitaire se gère mieux quand on s'y est préparé. Deux jours pour bâtir et tester votre plan.", "2 jours", 14, 590,
+  "Dirigeants, responsables qualité et responsables de sites en restauration commerciale et collective.",
+  ["identifier les situations de crise possibles", "constituer une cellule et une procédure de crise", "conduire un retrait ou un rappel", "communiquer avec les autorités, les clients et les médias"],
+  [("Jour 1 · Anticiper", ["Risques de crise sanitaire", "Plan de gestion de crise", "Simulation de rappel ; relations avec la DDPP et l'ARS"]),
+   ("Jour 2 · Gérer et communiquer", ["Gestion opérationnelle", "Communication interne et externe", "Retour d'expérience"])],
+  "La traçabilité conditionne la rapidité d'un retrait.", [LH_TRA, LH_PMS, LH_COL])
+H('formation-formateurs-haccp', "Former vos formateurs internes HACCP",
+  "Formation de formateurs internes HACCP | Cabinet EXKI",
+  "Trois jours pour devenir formateur interne en hygiène : contenus, pédagogie, animation, évaluation des compétences et suivi des équipes.",
+  "Les groupes multi-sites gagnent à disposer de formateurs internes pour accueillir les nouveaux et entretenir les réflexes. Trois jours pour les former.", "3 jours", 21, 890,
+  "Responsables qualité, chefs de cuisine expérimentés et managers chargés d'intégrer et de former les équipes.",
+  ["adapter les contenus HACCP à un public de terrain", "animer une session et gérer un groupe", "concevoir QCM et évaluations pratiques", "suivre les équipes après la formation"],
+  [("Jour 1 · Contenus", ["Fondamentaux HACCP et actualité réglementaire", "Adapter au public", "Supports et outils"]),
+   ("Jour 2 · Pédagogie", ["Animation de groupe", "Profils d'apprenants", "Mises en situation"]),
+   ("Jour 3 · Évaluation", ["QCM et évaluations terrain", "Suivi post-formation", "Animation d'une séquence filmée et débriefée"])],
+  "Les formateurs internes forment à la culture d'hygiène de l'entreprise ; ils ne délivrent pas d'attestation réglementaire.", [LH_7, LH_AUD, LH_PMS],
+  prerequis="bonne maîtrise de la méthode HACCP.")
 
 
 def main():

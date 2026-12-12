@@ -1,10 +1,47 @@
 {
  "chemin": "/services/formation-maintenance/synthese-cas-reels",
  "famille": "service",
- "h1": "Synthèse Cas Réels & Études de Devis",
- "titre": "Synthèse Cas Réels & Études de Devis - Formation Maintenance | Cabinet EXKI",
- "description": "Mise en pratique avec des cas réels et études de devis complexes. Consolidez vos acquis et préparez-vous aux situations terrain.",
+ "h1": "Synthèse sur cas réels : pannes complexes et chiffrage",
+ "titre": "Formation maintenance : synthèse sur cas réels et études de devis | Cabinet EXKI",
+ "description": "Deux jours de mise en pratique pour clore le parcours : pannes multi-techniques, défaillances intermittentes, chiffrage et présentation de solutions.",
  "motsCles": "formation cas réels, études de devis, chiffrage travaux, synthèse maintenance",
- "html": "<section><a href=\"/services/formation-maintenance-generaliste\">Retour aux modules</a><p>Module 11</p><h1>Synthèse Cas Réels &amp; Études de Devis</h1><p>Mise en pratique avec des cas réels et études de devis complexes. Consolidez vos acquis et préparez-vous aux situations terrain.</p><div class=\"grille\"><div class=\"carte\"><p>1 000 €</p></div><div class=\"carte\"><p>2 jours</p></div><div class=\"carte\"><p>1-6 techniciens</p></div></div></section><section><h2>Objectifs de la formation</h2><div class=\"grille\"><div class=\"carte\"><p>Analyser et résoudre des cas de pannes complexes</p></div><div class=\"carte\"><p>Chiffrer des travaux de maintenance et réparation</p></div><div class=\"carte\"><p>Présenter et argumenter des solutions techniques</p></div><div class=\"carte\"><p>Consolider l'ensemble des acquis de la formation</p></div></div></section><section><h2>Programme détaillé</h2><div class=\"carte\"><h3>Études de cas terrain</h3><ul><li>Cas réels multi-techniques</li><li>Analyse de situations complexes</li><li>Travail en équipe</li><li>Restitution et débriefing</li></ul></div><div class=\"carte\"><h3>Analyse de pannes complexes</h3><ul><li>Pannes intermittentes</li><li>Défaillances multiples</li><li>Dégradations progressives</li><li>Causes racines</li></ul></div><div class=\"carte\"><h3>Chiffrage de travaux</h3><ul><li>Estimation des temps</li><li>Coût des pièces détachées</li><li>Marge et rentabilité</li><li>Devis compétitifs</li></ul></div><div class=\"carte\"><h3>Présentation et argumentation</h3><ul><li>Communication technique</li><li>Argumentation client</li><li>Négociation</li><li>Validation des solutions</li></ul></div></section><section><h2>La formation comprend</h2><div class=\"grille\"><div class=\"carte\"><p>Dossiers de cas réels</p></div><div class=\"carte\"><p>Exercices de chiffrage</p></div><div class=\"carte\"><p>Évaluation finale</p></div><div class=\"carte\"><p>Attestation de formation</p></div></div></section><section><h2>Intéressé par ce module ?</h2><p>Contactez-nous pour planifier votre session de formation</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-maintenance-generaliste\">Maintenance multi-technique</a> · Module 2 jours</p><h1>Synthèse sur cas réels : pannes complexes et chiffrage</h1><p>Le dernier module du parcours : des cas réels, où l'électricité, l'hydraulique et la mécanique se mélangent, pour consolider les acquis.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/service-maintenance-training.webp\" alt=\"Agent de maintenance dans un local technique\" width=\"1024\" height=\"576\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Agents et techniciens de maintenance polyvalents des collectivités, établissements de santé, hôtels, grandes surfaces et cuisines centrales.</p><p><strong>Prérequis :</strong> avoir suivi plusieurs modules du parcours.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>résoudre une panne intermittente ou multi-technique</li><li>chiffrer des travaux de maintenance</li><li>présenter et défendre une solution</li><li>évaluer ses acquis sur l'ensemble du parcours</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Études de cas</h3><ul><li>Cas réels multi-techniques</li><li>Pannes intermittentes et défaillances multiples</li><li>Travail en équipe et restitution</li></ul></li><li><h3>Jour 2 · Chiffrage et bilan</h3><ul><li>Chiffrage de travaux</li><li>Présentation de solutions</li><li>Évaluation finale du parcours</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Les exercices se font sur les installations de votre établissement : relevés, mesures, observation des points d'entretien. Les participants repartent avec des fiches réutilisables.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>2 jours, soit 14 heures</td></tr><tr><th scope=\"row\">Participants</th><td>1 à 6</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise, sur vos installations</td></tr><tr><th scope=\"row\">Tarif</th><td>1 000 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, exercices sur site</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Il clôt le parcours ; un nouvel audit des compétences permet de mesurer les progrès.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-maintenance/methodologie-diagnostic\">Méthode de diagnostic</a></li><li><a href=\"/services/formation-maintenance/analyse-devis-rapports\">Devis et rapports</a></li><li><a href=\"/services/formation-techniciens/audit-competences\">Audit des compétences</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Peut-on combiner plusieurs modules ?</h3><p>Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous.</p><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Synthèse sur cas réels : pannes complexes et chiffrage",
+   "description": "Deux jours de mise en pratique pour clore le parcours : pannes multi-techniques, défaillances intermittentes, chiffrage et présentation de solutions.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Peut-on combiner plusieurs modules ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Synthèse sur cas réels : pannes complexes et chiffrage",
+ "redige": true
 }

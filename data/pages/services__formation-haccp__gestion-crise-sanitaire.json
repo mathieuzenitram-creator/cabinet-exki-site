@@ -1,10 +1,39 @@
 {
  "chemin": "/services/formation-haccp/gestion-crise-sanitaire",
  "famille": "service",
- "h1": "Gestion de Crise Sanitaire",
- "titre": "Formation Gestion de Crise Sanitaire | Cabinet EXKI",
- "description": "Formation gestion de crise sanitaire : procédures d'urgence, rappel produits, communication de crise. 2 jours - 590€.",
+ "h1": "Gérer une crise sanitaire : alerte, rappel, communication",
+ "titre": "Formation gestion de crise sanitaire restauration | Cabinet EXKI",
+ "description": "Deux jours pour se préparer à une crise sanitaire : cellule de crise, retrait et rappel, relations avec les autorités, communication, retour d'expérience.",
  "motsCles": "formation gestion crise sanitaire, rappel produits, communication crise alimentaire",
- "html": "<section><a href=\"/services/formation-haccp\">Retour à la formation HACCP</a><p>2 jours</p><p>590€</p><h1>Gestion de Crise Sanitaire</h1><p>Procédures d'urgence, rappel de produits, communication de crise et plan de continuité d'activité.</p></section><section><div class=\"grille\"><div class=\"carte\"><div class=\"carte\"><h2>Contenu de la formation</h2><h3>Jour 1 : Anticiper et prévenir</h3><ul><li>Identification des risques de crise sanitaire</li><li>Plan de gestion de crise : cellule, procédures, contacts</li><li>Exercices de simulation de rappel produits</li><li>Relations avec les autorités (DDPP, ARS)</li></ul><h3>Jour 2 : Gérer et communiquer</h3><ul><li>Gestion opérationnelle d'une crise</li><li>Communication interne et externe</li><li>Gestion des médias et réseaux sociaux</li><li>Retour d'expérience et amélioration continue</li></ul></div><div class=\"carte\"><h2>Objectifs pédagogiques</h2><ul><li><p>Anticiper les risques de crise sanitaire</p></li><li><p>Mettre en place un plan de gestion de crise</p></li><li><p>Gérer opérationnellement une crise sanitaire</p></li><li><p>Communiquer efficacement en situation de crise</p></li></ul></div></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>590€</p><p>Formation (2 jours)</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>2 jours (14 heures)</p></li><li><p>10 participants max</p></li><li><p>Attestation gestion de crise sanitaire</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-haccp\">Formations HACCP</a> · 2 jours</p><h1>Gérer une crise sanitaire : alerte, rappel, communication</h1><p>Suspicion d'intoxication, rappel fournisseur, article de presse : une crise sanitaire se gère mieux quand on s'y est préparé. Deux jours pour bâtir et tester votre plan.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/service-formation-haccp.webp\" alt=\"Formation hygiène et HACCP en cuisine professionnelle\" width=\"1600\" height=\"900\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Dirigeants, responsables qualité et responsables de sites en restauration commerciale et collective.</p><p><strong>Prérequis :</strong> aucun.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>identifier les situations de crise possibles</li><li>constituer une cellule et une procédure de crise</li><li>conduire un retrait ou un rappel</li><li>communiquer avec les autorités, les clients et les médias</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Anticiper</h3><ul><li>Risques de crise sanitaire</li><li>Plan de gestion de crise</li><li>Simulation de rappel ; relations avec la DDPP et l'ARS</li></ul></li><li><h3>Jour 2 · Gérer et communiquer</h3><ul><li>Gestion opérationnelle</li><li>Communication interne et externe</li><li>Retour d'expérience</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Les exemples et exercices partent de votre établissement : documents existants, organisation de la cuisine, enregistrements. Sur site, une partie de la formation se déroule en cuisine.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>2 jours, soit 14 heures</td></tr><tr><th scope=\"row\">Participants</th><td>12 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Dans votre établissement ou en salle</td></tr><tr><th scope=\"row\">Tarif</th><td>590 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, exercices</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>La traçabilité conditionne la rapidité d'un retrait.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-haccp/tracabilite-alimentaire\">Traçabilité</a></li><li><a href=\"/services/formation-haccp/plan-maitrise-sanitaire\">Plan de maîtrise sanitaire</a></li><li><a href=\"/services/formation-haccp/haccp-restauration-collective\">HACCP en restauration collective</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Gérer une crise sanitaire : alerte, rappel, communication",
+   "description": "Deux jours pour se préparer à une crise sanitaire : cellule de crise, retrait et rappel, relations avec les autorités, communication, retour d'expérience.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Gérer une crise sanitaire : alerte, rappel, communication",
+ "redige": true
 }

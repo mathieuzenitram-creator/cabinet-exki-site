@@ -1,10 +1,39 @@
 {
  "chemin": "/services/formation-haccp/audit-interne-haccp",
  "famille": "service",
- "h1": "Audit Interne HACCP",
- "titre": "Formation Audit Interne HACCP | Cabinet EXKI",
- "description": "Formation audit interne HACCP : méthodologie, préparation, réalisation et suivi des actions correctives. 2 jours - 590€.",
+ "h1": "Conduire un audit interne HACCP",
+ "titre": "Formation audit interne HACCP restauration | Cabinet EXKI",
+ "description": "Deux jours pour préparer, conduire et restituer un audit interne d'hygiène : référentiel, check-lists, observation, constats, plan d'actions.",
  "motsCles": "formation audit interne HACCP, auditeur HACCP, méthodologie audit hygiène",
- "html": "<section><a href=\"/services/formation-haccp\">Retour à la formation HACCP</a><p>2 jours</p><p>590€</p><h1>Audit Interne HACCP</h1><p>Méthodologie d'audit interne HACCP : préparation, réalisation, rédaction du rapport et suivi des actions correctives.</p></section><section><div class=\"grille\"><div class=\"carte\"><div class=\"carte\"><h2>Contenu de la formation</h2><h3>Jour 1 : Méthodologie d'audit</h3><ul><li>Objectifs et types d'audits internes</li><li>Référentiels et normes applicables</li><li>Préparation de l'audit : plan, check-list, planning</li><li>Techniques d'observation et d'entretien</li></ul><h3>Jour 2 : Réalisation et suivi</h3><ul><li>Conduite de l'audit sur le terrain</li><li>Rédaction des constats et non-conformités</li><li>Rapport d'audit et restitution</li><li>Suivi des actions correctives et préventives</li></ul></div><div class=\"carte\"><h2>Objectifs pédagogiques</h2><ul><li><p>Maîtriser la méthodologie de l'audit interne HACCP</p></li><li><p>Préparer et conduire un audit de manière autonome</p></li><li><p>Rédiger des constats objectifs et exploitables</p></li><li><p>Assurer le suivi des actions correctives</p></li></ul></div></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>590€</p><p>Formation (2 jours)</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>2 jours (14 heures)</p></li><li><p>10 participants max</p></li><li><p>Attestation auditeur interne HACCP</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-haccp\">Formations HACCP</a> · 2 jours</p><h1>Conduire un audit interne HACCP</h1><p>Un audit interne régulier évite de découvrir les écarts le jour du contrôle. Deux jours pour savoir le préparer, le mener et en faire un plan d'actions.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/service-formation-haccp.webp\" alt=\"Formation hygiène et HACCP en cuisine professionnelle\" width=\"1600\" height=\"900\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Responsables qualité, chefs de cuisine, responsables de sites multiples.</p><p><strong>Prérequis :</strong> connaître la méthode HACCP.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>préparer un audit : référentiel, check-list, planning</li><li>observer et mener des entretiens</li><li>rédiger des constats et un rapport</li><li>suivre les actions correctives</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Préparer</h3><ul><li>Objectifs et types d'audits</li><li>Référentiels applicables</li><li>Check-list et techniques d'observation</li></ul></li><li><h3>Jour 2 · Réaliser et suivre</h3><ul><li>Audit sur le terrain</li><li>Constats et non-conformités</li><li>Rapport, restitution, suivi</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Les exemples et exercices partent de votre établissement : documents existants, organisation de la cuisine, enregistrements. Sur site, une partie de la formation se déroule en cuisine.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>2 jours, soit 14 heures</td></tr><tr><th scope=\"row\">Participants</th><td>12 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Dans votre établissement ou en salle</td></tr><tr><th scope=\"row\">Tarif</th><td>590 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, exercices</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Les points de contrôle du label qualité EXKI peuvent servir de base à la check-list.</p><ul class=\"colonnes\"><li><a href=\"/label-qualite\">Label qualité</a></li><li><a href=\"/services/formation-haccp/plan-maitrise-sanitaire\">Plan de maîtrise sanitaire</a></li><li><a href=\"/services/formation-haccp/methode-haccp-7-principes\">Méthode HACCP en 7 principes</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Conduire un audit interne HACCP",
+   "description": "Deux jours pour préparer, conduire et restituer un audit interne d'hygiène : référentiel, check-lists, observation, constats, plan d'actions.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Conduire un audit interne HACCP",
+ "redige": true
 }
