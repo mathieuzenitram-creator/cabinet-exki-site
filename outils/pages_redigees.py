@@ -232,7 +232,7 @@ fiche('services__formation-maintenance__froid-climatisation',
                ("Jour 2 · Climatisation et fuites", ["Climatisation réversible : split, multisplit, gainable, pompe à chaleur", "Repérer une fuite : symptômes, outils de détection", "Fluides frigorigènes : ce que dit la réglementation, ce qui revient au frigoriste"])],
     methode="<p>Les participants travaillent sur les installations de leur établissement : relevé des équipements, observation des points d'entretien, rédaction d'une fiche de suivi. Ils repartent avec des fiches de diagnostic réutilisables.</p>",
     modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
-               ("Tarif", "1 000 € HT par participant"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+               ("Tarif", "À partir de 1 000 € HT ; devis selon le nombre de participants"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
     apres="Le module fait partie du parcours maintenance multi-technique en onze modules. Il se combine utilement avec la ventilation et la thermique, qui partagent les mêmes principes.",
     liens=[("/services/formation-maintenance/electricite-appliquee", "Électricité appliquée"), ("/services/formation-maintenance/ventilation-extraction", "Ventilation et extraction"),
            ("/services/formation-maintenance/thermique-chauffage", "Thermique et chauffage"), ("/services/formation-techniciens/module-froid", "Module froid pour techniciens")],
@@ -513,7 +513,7 @@ def M(slug, h1, titre, description, chapeau, objectifs, j1, j2, apres, liens, im
         prerequis=prerequis, objectifs=objectifs, programme=[j1, j2],
         methode="<p>Les exercices se font sur les installations de votre établissement : relevés, mesures, observation des points d'entretien. Les participants repartent avec des fiches réutilisables.</p>",
         modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
-                   ("Tarif", "1 000 € HT par participant"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+                   ("Tarif", "À partir de 1 000 € HT ; devis selon le nombre de participants"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
         apres=apres, liens=liens,
         questions=[("Peut-on combiner plusieurs modules ?", "Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous."), OPCO_Q])
 
@@ -724,6 +724,147 @@ H('formation-formateurs-haccp', "Former vos formateurs internes HACCP",
    ("Jour 3 · Évaluation", ["QCM et évaluations terrain", "Suivi post-formation", "Animation d'une séquence filmée et débriefée"])],
   "Les formateurs internes forment à la culture d'hygiène de l'entreprise ; ils ne délivrent pas d'attestation réglementaire.", [LH_7, LH_AUD, LH_PMS],
   prerequis="bonne maîtrise de la méthode HACCP.")
+
+
+# ------------------------------------------------------------------ Pages parcours
+def carte_mod(u, t, d, info):
+    return f'<a href="{u}"><h3>{t}</h3><p>{d}</p><p class="carte__info">{info}</p></a>'
+
+_q = [("Faut-il suivre tout le parcours ?", "Non. Chaque module se suit seul. Pour une équipe, nous recommandons de commencer par un audit des compétences, puis d'assembler les modules utiles."),
+      ("Les formations ont-elles lieu dans nos locaux ?", "Oui, en intra-entreprise, sur vos équipements ou chez un client qui accepte d'accueillir la session. Les exercices se font sur des appareils en fonctionnement."),
+      ("Les prix sont-ils par participant ?", "Oui, les tarifs indiqués s'entendent hors taxes et par participant. Le devis précise les frais de déplacement éventuels."),
+      ("La formation délivre-t-elle une certification ?", "Elle délivre une attestation de fin de formation. Les qualifications réglementaires (attestation d'aptitude aux fluides, habilitation électrique) relèvent de dispositifs spécifiques, que nos modules préparent sans s'y substituer."),
+      OPCO_Q]
+_fh, _fs = faq(_q)
+PAGES['services__formation-techniciens'] = dict(
+    h1="Formation des techniciens de cuisine professionnelle : froid, cuisson, laverie, buanderie",
+    titre="Formation technicien cuisine professionnelle et froid commercial | Cabinet EXKI",
+    description="Parcours de formation pour techniciens d'installation et de SAV en cuisine professionnelle : froid, cuisson, laverie, buanderie, gaz, électricité, ventilation, traitement de l'eau. Intra-entreprise, finançable OPCO.",
+    ariane="Formation des techniciens", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/formation">Formation</a> · Installateurs et services après-vente</p>
+<h1>Formation des techniciens de cuisine professionnelle : froid, cuisson, laverie, buanderie</h1>
+<p>Les techniciens polyvalents sont rares et longs à former. Nous formons vos équipes sur les familles d'équipements qu'elles rencontrent, avec des formateurs venus du dépannage et de l'installation, et sur des appareils en fonctionnement.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Construire un programme</a> <a href="#modules">Voir les modules</a></p></div>
+<img src="/img/cuisson-inox.webp" alt="Ligne de cuisson inox sous hotte" width="1000" height="750" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Pour qui</h2></div>
+<p>Techniciens SAV qui élargissent leur périmètre, installateurs qui doivent garantir des mises en service conformes, frigoristes qui découvrent les équipements de cuisine, électriciens et plombiers qui rejoignent le métier. Les entreprises de maintenance multi-technique y trouvent aussi de quoi monter en compétences sur la cuisine.</p></section>
+
+<section id="modules"><div class="titre-section"><h2>Les quatre familles d'équipements</h2></div>
+<div class="grille">
+{carte_mod('/services/formation-techniciens/module-froid', 'Froid commercial', 'Groupes logés, chambres froides, groupes à distance, cellules de refroidissement, pousse contrôlée.', '4 jours · 4 000 € HT')}
+{carte_mod('/services/formation-techniciens/module-cuisson', 'Cuisson', 'Fours mixtes et à convection, cuisson horizontale électrique et gaz, friteuses, appareils spécifiques.', '4 jours · 4 000 € HT')}
+{carte_mod('/services/formation-techniciens/module-laverie', 'Laverie', 'Lave-vaisselle frontaux et à capot, batterie et granules, machines à convoyeur.', '3 jours · 3 000 € HT')}
+{carte_mod('/services/formation-techniciens/module-buanderie', 'Buanderie', 'Laveuses, séchoirs, matériel grande capacité, calandres et finition.', '3 jours · 3 000 € HT')}
+</div><p>Chaque journée de ces modules peut être suivie séparément, à 1 000 € HT par participant.</p></section>
+
+<section><div class="titre-section"><h2>Les journées transverses</h2></div>
+<div class="grille">
+{carte_mod('/services/formation-techniciens/securite-gaz', 'Sécurité gaz', 'Contrôles, ventilation, sécurités des appareils, conduite à tenir.', '1 jour · 500 € HT')}
+{carte_mod('/services/formation-techniciens/conformite-electrique', 'Conformité électrique', 'NF C 15-100 en cuisine, protections, mise à la terre.', '1 jour · 500 € HT')}
+{carte_mod('/services/formation-techniciens/ventilation', 'Ventilation et captation', 'Hottes, débits, compensation, désenfumage.', '1 jour · 500 € HT')}
+{carte_mod('/services/formation-techniciens/traitement-eaux', "Traitement de l'eau", 'Dureté, adoucisseurs, osmoseurs, entretien.', '1 jour · 1 000 € HT')}
+{carte_mod('/services/formation-techniciens/securite-incendie', 'Sécurité incendie ERP', 'Règles des cuisines en établissement recevant du public.', '1 jour · 1 000 € HT')}
+{carte_mod('/services/formation-techniciens/legionelles-ecs', 'Légionelles et eau chaude', 'Températures, points critiques, carnet sanitaire.', '1 jour · 1 000 € HT')}
+{carte_mod('/services/formation-techniciens/icpe-environnement', 'ICPE et rejets', 'Installations classées, rejets d’air, odeurs.', '1 jour · 500 € HT')}
+{carte_mod('/services/formation-techniciens/hygiene-haccp', 'Hygiène pour techniciens', 'Intervenir en cuisine sans créer de risque sanitaire.', '2 jours · 500 € HT')}
+</div></section>
+
+<section><div class="titre-section"><h2>Pour les dirigeants</h2></div>
+<div class="grille">
+{carte_mod('/services/formation-techniciens/audit-competences', 'Audit des compétences', 'Évaluer chaque technicien avant de construire le programme.', '1 000 € HT par technicien')}
+{carte_mod('/services/formation-techniciens/chiffrage-maintenance', 'Chiffrer un contrat de maintenance', 'Coûts, marges, présentation de l’offre, suivi.', '1 jour · 1 000 € HT')}
+</div></section>
+
+<section><div class="titre-section"><h2>Notre façon de former</h2></div>
+<p>Les formateurs viennent du métier : ils ont installé, dépanné et entretenu les équipements dont ils parlent. Les journées alternent apports techniques et diagnostic sur appareils en état de marche, avec des pannes réelles recensées avec vous avant la session. Les acquis sont mesurés par des QCM avant et après, et suivis dans notre portail <a href="/services/techacademy">TechAcademy</a>.</p>
+<p>Pour recruter de nouveaux techniciens, voir notre <a href="/services/accompagnement-recrutement">accompagnement au recrutement</a>.</p></section>
+{_fh}
+"""))
+
+_q = [("Faut-il suivre les onze modules ?", "Non. Les modules se suivent à la carte. Les packs par secteur regroupent ceux qui correspondent aux installations les plus courantes de votre type d'établissement."),
+      ("Quelle différence avec la formation des techniciens de cuisine ?", "Ce parcours forme des agents polyvalents à l'entretien et au premier diagnostic de toutes les installations d'un bâtiment. Le parcours techniciens forme des spécialistes du dépannage des équipements de cuisine."),
+      ("Combien de participants ?", "Six au maximum par session, pour que chacun puisse manipuler."), OPCO_Q]
+_fh, _fs = faq(_q)
+PAGES['services__formation-maintenance-generaliste'] = dict(
+    h1="Formation maintenance multi-technique pour les agents des établissements",
+    titre="Formation technicien de maintenance multi-technique : électricité, hydraulique, froid | Cabinet EXKI",
+    description="Onze modules de deux jours pour les agents de maintenance des collectivités, hôpitaux, hôtels et grandes surfaces : électricité, hydraulique, thermique, ventilation, froid, cuisson, mécanique, diagnostic.",
+    ariane="Maintenance multi-technique", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/formation">Formation</a> · Collectivités, santé, hôtels, grandes surfaces</p>
+<h1>Formation maintenance multi-technique pour les agents des établissements</h1>
+<p>Un agent de maintenance passe dans la même journée d'un tableau électrique à une pompe de relevage, puis à un four qui ne chauffe plus. Onze modules de deux jours pour lui donner les bases de chaque installation et une méthode de diagnostic commune.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Construire un programme</a> <a href="#modules">Voir les modules</a></p></div>
+<img src="/img/service-maintenance-training.webp" alt="Agent de maintenance dans un local technique" width="1024" height="576" fetchpriority="high"></section>
+
+<section id="modules"><div class="titre-section"><h2>Les onze modules</h2></div>
+<div class="grille">
+{carte_mod('/services/formation-maintenance/base-technique-transversale', 'Base technique transversale', 'Électricité de base, mesures, schémas, sécurité.', '2 jours')}
+{carte_mod('/services/formation-maintenance/methodologie-diagnostic', 'Méthode de diagnostic', 'Du symptôme à la cause, sans changer de pièces au hasard.', '2 jours')}
+{carte_mod('/services/formation-maintenance/electricite-appliquee', 'Électricité appliquée', 'Moteurs, variateurs, automatismes, dépannage.', '2 jours')}
+{carte_mod('/services/formation-maintenance/hydraulique-pompes', 'Hydraulique et pompes', 'Réseaux, pertes de charge, pompes, surpresseurs.', '2 jours')}
+{carte_mod('/services/formation-maintenance/thermique-chauffage', 'Thermique et chauffage', 'Chaudières, régulation, eau chaude sanitaire.', '2 jours')}
+{carte_mod('/services/formation-maintenance/ventilation-extraction', 'Ventilation et extraction', 'CTA, VMC, hottes de cuisine, filtration.', '2 jours')}
+{carte_mod('/services/formation-maintenance/froid-climatisation', 'Froid et climatisation', 'Entretien de premier niveau, détection de fuites.', '2 jours')}
+{carte_mod('/services/formation-maintenance/materiel-cuisson', 'Matériel de cuisson', 'Fours, plaques, friteuses : entretien et premiers contrôles.', '2 jours')}
+{carte_mod('/services/formation-maintenance/mecanique-transmission', 'Mécanique et transmission', 'Roulements, courroies, réducteurs, alignement.', '2 jours')}
+{carte_mod('/services/formation-maintenance/analyse-devis-rapports', 'Devis et rapports', 'Rapports d’intervention, lecture critique des devis.', '2 jours')}
+{carte_mod('/services/formation-maintenance/synthese-cas-reels', 'Synthèse sur cas réels', 'Pannes complexes, chiffrage, bilan du parcours.', '2 jours')}
+</div><p>À partir de 1 000 € HT par module ; devis selon le nombre de participants (six au maximum).</p></section>
+
+<section><div class="titre-section"><h2>Des parcours par secteur</h2></div>
+<p>Nous assemblons les modules selon les installations de votre établissement. Quelques exemples :</p>
+<ul>
+<li><strong>Hôtels</strong> : électricité, thermique et eau chaude, ventilation, froid et climatisation.</li>
+<li><strong>Collectivités</strong> : base technique, électricité, hydraulique, matériel de cuisson, froid.</li>
+<li><strong>Grandes surfaces</strong> : froid et climatisation, électricité, mécanique, ventilation, diagnostic.</li>
+<li><strong>Cuisines centrales et grande production</strong> : l'ensemble du parcours, avec la synthèse sur cas réels.</li>
+</ul>
+<p>Un suivi à distance après la formation et une remise à niveau sur un équipement précis peuvent compléter le parcours.</p></section>
+
+<section><div class="titre-section"><h2>Notre façon de former</h2></div>
+<p>Chaque module se déroule sur vos installations : les agents apprennent sur les équipements qu'ils entretiennent. Les QCM avant et après mesurent les progrès, et les fiches de diagnostic remises servent ensuite au quotidien.</p></section>
+{_fh}
+"""))
+
+_q = [("La formation HACCP est-elle obligatoire ?", "Le règlement (CE) n° 852/2004 impose que le personnel manipulant des denrées soit formé à l'hygiène en fonction de son activité. En restauration commerciale, au moins une personne de l'établissement doit en outre avoir suivi une formation spécifique de 14 heures."),
+      ("Quel module choisir ?", "Pour écrire ou mettre à jour l'analyse des dangers : la méthode HACCP. Pour l'ensemble des documents demandés lors d'un contrôle : le plan de maîtrise sanitaire. En restauration collective : le module dédié."),
+      ("Les formations ont-elles lieu sur site ?", "Oui, de préférence : une partie de chaque session se passe en cuisine, sur vos propres documents et votre organisation."), OPCO_Q]
+_fh, _fs = faq(_q)
+PAGES['services__formation-haccp'] = dict(
+    h1="Formations HACCP et hygiène pour la restauration commerciale et collective",
+    titre="Formation HACCP restauration : méthode, PMS, allergènes, collective | Cabinet EXKI",
+    description="Formations HACCP en intra-entreprise pour restaurants, hôtels et restauration collective : méthode HACCP, plan de maîtrise sanitaire, allergènes, traçabilité, nettoyage, audit interne, gestion de crise. Finançables OPCO.",
+    ariane="Formations HACCP", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/formation">Formation</a> · Restaurants, hôtels, collectivités</p>
+<h1>Formations HACCP et hygiène pour la restauration commerciale et collective</h1>
+<p>De la méthode HACCP au plan de maîtrise sanitaire, en passant par les allergènes et la traçabilité : des formations courtes, données dans votre établissement, qui partent de votre cuisine et de vos documents.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Demander un programme</a> <a href="#modules">Voir les modules</a></p></div>
+<img src="/img/service-formation-haccp.webp" alt="Formation hygiène et HACCP en cuisine professionnelle" width="1600" height="900" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Ce que dit la réglementation</h2></div>
+<p>Le règlement (CE) n° 852/2004 impose à tout exploitant du secteur alimentaire de mettre en place des procédures fondées sur les principes HACCP et de former son personnel à l'hygiène en fonction de son activité. L'arrêté du 21 décembre 2009 précise les règles applicables à la restauration, dont les températures et les plats témoins en restauration collective. Lors d'un contrôle, les services vétérinaires vérifient surtout que les procédures sont appliquées et enregistrées.</p></section>
+
+<section id="modules"><div class="titre-section"><h2>Les modules</h2></div>
+<div class="grille">
+{carte_mod('/services/formation-haccp/methode-haccp-7-principes', 'Méthode HACCP en 7 principes', 'Construire l’analyse des dangers de votre cuisine.', '3 jours · 690 € HT')}
+{carte_mod('/services/formation-haccp/plan-maitrise-sanitaire', 'Plan de maîtrise sanitaire', 'Écrire et faire vivre le document que demande l’inspecteur.', '2 jours · 520 € HT')}
+{carte_mod('/services/formation-haccp/haccp-restauration-collective', 'HACCP en restauration collective', 'Liaison chaude et froide, plats témoins, transport.', '2 jours · 520 € HT')}
+{carte_mod('/services/formation-haccp/gestion-allergenes', 'Allergènes', 'Les 14 allergènes, information du client, contaminations croisées.', '1 jour · 350 € HT')}
+{carte_mod('/services/formation-haccp/tracabilite-alimentaire', 'Traçabilité', 'Lots, dates, retrait et rappel de produits.', '1 jour · 350 € HT')}
+{carte_mod('/services/formation-haccp/nettoyage-desinfection', 'Nettoyage et désinfection', 'Produits, dosages, plan de nettoyage, contrôles.', '2 jours · 490 € HT')}
+{carte_mod('/services/formation-haccp/audit-interne-haccp', 'Audit interne', 'Préparer, conduire et suivre un audit d’hygiène.', '2 jours · 590 € HT')}
+{carte_mod('/services/formation-haccp/gestion-crise-sanitaire', 'Gestion de crise', 'Alerte, rappel, relations avec les autorités, communication.', '2 jours · 590 € HT')}
+{carte_mod('/services/formation-haccp/formation-formateurs-haccp', 'Formation de formateurs', 'Former vos formateurs internes.', '3 jours · 890 € HT')}
+</div><p>Tarifs hors taxes et par participant, douze participants au maximum par session.</p></section>
+
+<section><div class="titre-section"><h2>Avec l'audit et le label</h2></div>
+<p>La formation donne le plus de résultats quand elle s'appuie sur un état des lieux : notre <a href="/label-qualite">label qualité</a> et ses points de contrôle d'hygiène servent de grille commune à l'audit et à la formation des équipes.</p></section>
+{_fh}
+"""))
 
 
 def main():
