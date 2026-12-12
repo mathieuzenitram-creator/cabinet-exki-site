@@ -10,7 +10,32 @@
 // Pour remettre un contenu réel : retirer sa ligne ci-dessous et relancer le build.
 // ---------------------------------------------------------------------------
 
+// Formations hôtellerie (réception, spa, night audit…) : hors du cœur de métier
+// cuisine et buanderie professionnelles, retirées à la demande de Mathieu (12/2026).
+// L'initiation à la cuisine professionnelle (programme scolaire) est conservée.
+export const pagesHotellerie = [
+  '/services/formation-hotellerie',
+  '/services/formation-hotellerie/bar-mixologie',
+  '/services/formation-hotellerie/catalogue',
+  '/services/formation-hotellerie/conciergerie-services-premium',
+  '/services/formation-hotellerie/evenementiel-banquets',
+  '/services/formation-hotellerie/excellence-service-client',
+  '/services/formation-hotellerie/gouvernance-housekeeping',
+  '/services/formation-hotellerie/hygiene-securite-hoteliere',
+  '/services/formation-hotellerie/management-hotelier',
+  '/services/formation-hotellerie/night-audit',
+  '/services/formation-hotellerie/reception-accueil',
+  '/services/formation-hotellerie/revenue-management',
+  '/services/formation-hotellerie/savoir-etre-elegance',
+  '/services/formation-hotellerie/service-salle-restaurant',
+  '/services/formation-hotellerie/spa-bien-etre',
+  '/services/formation-hotellerie/technologies-hotelieres',
+];
+
+export const cibleRetrait = (chemin) => (pagesHotellerie.includes(chemin) ? '/services/formation' : '/references');
+
 export const pagesRetirees = [
+  ...pagesHotellerie,
   '/references/restaurant-le-gourmet',
   '/references/brasserie-express',
   '/references/hotel-le-palace',

@@ -61,6 +61,86 @@
       "permanent": true
     },
     {
+      "source": "/services/formation-hotellerie",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/bar-mixologie",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/catalogue",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/conciergerie-services-premium",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/evenementiel-banquets",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/excellence-service-client",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/gouvernance-housekeeping",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/management-hotelier",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/night-audit",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/reception-accueil",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/revenue-management",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/savoir-etre-elegance",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/service-salle-restaurant",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/spa-bien-etre",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
+      "source": "/services/formation-hotellerie/technologies-hotelieres",
+      "destination": "/services/formation",
+      "permanent": true
+    },
+    {
       "source": "/references/restaurant-le-gourmet",
       "destination": "/references",
       "permanent": true
@@ -572,12 +652,12 @@
     },
     {
       "source": "/en/services/formation-hotellerie",
-      "destination": "/services/formation-hotellerie",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie",
-      "destination": "/services/formation-hotellerie",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
@@ -1042,152 +1122,152 @@
     },
     {
       "source": "/en/services/formation-hotellerie/catalogue",
-      "destination": "/services/formation-hotellerie/catalogue",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/catalogue",
-      "destination": "/services/formation-hotellerie/catalogue",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/reception-accueil",
-      "destination": "/services/formation-hotellerie/reception-accueil",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/reception-accueil",
-      "destination": "/services/formation-hotellerie/reception-accueil",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/gouvernance-housekeeping",
-      "destination": "/services/formation-hotellerie/gouvernance-housekeeping",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/gouvernance-housekeeping",
-      "destination": "/services/formation-hotellerie/gouvernance-housekeeping",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/service-salle-restaurant",
-      "destination": "/services/formation-hotellerie/service-salle-restaurant",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/service-salle-restaurant",
-      "destination": "/services/formation-hotellerie/service-salle-restaurant",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/bar-mixologie",
-      "destination": "/services/formation-hotellerie/bar-mixologie",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/bar-mixologie",
-      "destination": "/services/formation-hotellerie/bar-mixologie",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/conciergerie-services-premium",
-      "destination": "/services/formation-hotellerie/conciergerie-services-premium",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/conciergerie-services-premium",
-      "destination": "/services/formation-hotellerie/conciergerie-services-premium",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/excellence-service-client",
-      "destination": "/services/formation-hotellerie/excellence-service-client",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/excellence-service-client",
-      "destination": "/services/formation-hotellerie/excellence-service-client",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/spa-bien-etre",
-      "destination": "/services/formation-hotellerie/spa-bien-etre",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/spa-bien-etre",
-      "destination": "/services/formation-hotellerie/spa-bien-etre",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/management-hotelier",
-      "destination": "/services/formation-hotellerie/management-hotelier",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/management-hotelier",
-      "destination": "/services/formation-hotellerie/management-hotelier",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/hygiene-securite-hoteliere",
-      "destination": "/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/hygiene-securite-hoteliere",
-      "destination": "/services/formation-hotellerie/hygiene-securite-hoteliere",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/savoir-etre-elegance",
-      "destination": "/services/formation-hotellerie/savoir-etre-elegance",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/savoir-etre-elegance",
-      "destination": "/services/formation-hotellerie/savoir-etre-elegance",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/night-audit",
-      "destination": "/services/formation-hotellerie/night-audit",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/night-audit",
-      "destination": "/services/formation-hotellerie/night-audit",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/evenementiel-banquets",
-      "destination": "/services/formation-hotellerie/evenementiel-banquets",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/evenementiel-banquets",
-      "destination": "/services/formation-hotellerie/evenementiel-banquets",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/revenue-management",
-      "destination": "/services/formation-hotellerie/revenue-management",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/revenue-management",
-      "destination": "/services/formation-hotellerie/revenue-management",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/en/services/formation-hotellerie/technologies-hotelieres",
-      "destination": "/services/formation-hotellerie/technologies-hotelieres",
+      "destination": "/services/formation",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-hotellerie/technologies-hotelieres",
-      "destination": "/services/formation-hotellerie/technologies-hotelieres",
+      "destination": "/services/formation",
       "permanent": true
     },
     {

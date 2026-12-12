@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { site, segments, agences } from './data/site.mjs';
 import { page, ariane, schemaAriane, organisation, esc, absolue } from './src/layout.mjs';
 import { formulaire } from './src/formulaire.mjs';
-import { pagesRetirees, nettoyages, retirerChiffres } from './data/retraits.mjs';
+import { pagesRetirees, cibleRetrait, nettoyages, retirerChiffres } from './data/retraits.mjs';
 import { segmentDe } from './data/segments.mjs';
 
 const OUT = 'public';
@@ -89,7 +89,7 @@ for (const f of (await readdir('data/pages')).filter((f) => f.endsWith('.json'))
   if (nettoyages[p.chemin]) p.html = nettoyages[p.chemin](p.html);
   p.html = retirerChiffres(p.html);
   p.html = questionsFaq(p.html, p.schemas);
-  for (const r of pagesRetirees) p.html = p.html.replaceAll(`href="${r}"`, 'href="/references"');
+  for (const r of pagesRetirees) p.html = p.html.replaceAll(`href="${r}"`, `href="${cibleRetrait(r)}"`);
   p.h1 = sansEmoji(p.h1);
   toutes.set(p.chemin, p);
 }
@@ -195,14 +195,14 @@ function contenuAccueil(p) {
 </section>
 <nav class="portes" aria-label="Choisissez votre parcours">
   ${porte('installateurs', '/secteurs/installateurs-cuisine', 'Installateurs &amp; bureaux d’études', 'Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.', 'porte-installateurs.webp', 'Vue 3D d’une cuisine professionnelle conçue par le cabinet', 1000, 748)}
-  ${porte('chr', '/secteurs/restauration-commerciale', 'Restaurants &amp; hôtels', 'Audit des équipements, ouverture ou reprise d’établissement, HACCP et métiers de l’hôtellerie.', 'porte-chr.webp', 'Passe chaude d’un restaurant', 1000, 750)}
+  ${porte('chr', '/secteurs/restauration-commerciale', 'Restaurants &amp; hôtels', 'Audit des équipements, ouverture ou reprise d’établissement, conception de cuisine et HACCP.', 'porte-chr.webp', 'Passe chaude d’un restaurant', 1000, 750)}
   ${porte('collectivites', '/secteurs/restauration-collective', 'Collectivités', 'Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements.', 'porte-collectivites.webp', 'Modélisation 3D d’une ligne de self-service conçue par le cabinet', 1200, 691)}
 </nav>
 <section class="bloc-accueil metiers">
   <h2>Trois métiers, un même interlocuteur</h2>
   <ul>
     <li><a href="/services/conseil-audit"><h3>Conseil &amp; audit</h3><p>Audit des équipements, conception 2D/3D, CCTP et marchés publics, suivi de chantier.</p></a></li>
-    <li><a href="/services/formation"><h3>Formation</h3><p>Techniciens de cuisine pro, maintenance, HACCP, hôtellerie. Finançables par votre OPCO.</p></a></li>
+    <li><a href="/services/formation"><h3>Formation</h3><p>Techniciens de cuisine pro, maintenance multi-technique, HACCP. Finançables par votre OPCO.</p></a></li>
     <li><a href="/services/digitalisation"><h3>Digitalisation</h3><p>GMAO, logiciel SAV, présence web pour installateurs et exploitants.</p></a></li>
   </ul>
 </section>
@@ -232,6 +232,22 @@ function contenuAccueil(p) {
 ${suite}`;
 }
 
+// --- Signature des articles ---------------------------------------------------
+const AUTEURS = {
+  'eric portier': { nom: 'Eric Portier', role: 'Président et cofondateur, spécialiste des équipements de cuisine professionnelle', photo: '/img/team-eric.webp' },
+  'christophe saïs': { nom: 'Christophe Saïs', role: 'Directeur technique et cofondateur, ingénieur maintenance', photo: '/img/team-christophe.webp' },
+};
+const MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+function infosArticle(p) {
+  const m = p.html.match(/<\/h1>[\s\S]*?<p>([^<]{3,40})<\/p><p>(\d{1,2}) ([^<\d]+) (\d{4})<\/p>/);
+  if (!m) return null;
+  const mois = MOIS_FR.indexOf(m[3].trim().toLowerCase());
+  return { auteur: AUTEURS[m[1].trim().toLowerCase()], date: mois >= 0 ? `${m[4]}-${String(mois + 1).padStart(2, '0')}-${m[2].padStart(2, '0')}` : null };
+}
+function signature(a) {
+  return `<section class="bloc-signature"><div class="titre-section" aria-hidden="true"></div><aside class="signature" aria-label="Auteur de l’article"><img src="${a.photo}" alt="${a.nom}" width="160" height="160" loading="lazy" decoding="async"><div><p class="signature__intro">Article rédigé par</p><p class="signature__main" aria-hidden="true">${a.nom}</p><p class="signature__nom">${a.nom}</p><p class="signature__role">${a.role}</p><p><a href="/equipe">Découvrir l’équipe du cabinet</a></p></div></aside></section>`;
+}
+
 // --- Pages FR ----------------------------------------------------------------
 for (const p of toutes.values()) {
   if (p.chemin === '/nous-contacter') continue; // gabarit dédié plus bas
@@ -239,7 +255,14 @@ for (const p of toutes.values()) {
   const en = pagesEn.get(p.chemin);
   const alternates = en ? [{ langue: 'fr', chemin: p.chemin }, { langue: 'en', chemin: en.chemin }, { langue: 'x-default', chemin: p.chemin }] : [];
   const html = videos[p.chemin] ? p.html.replace('</section>', blocVideo(p) + '</section>') : p.html;
-  let contenu = p.famille === 'accueil' ? contenuAccueil(p) : `${ariane(m)}\n<div class="corps">${html}</div>`;
+  const info = p.famille === 'article' ? infosArticle(p) : null;
+  if (info?.auteur && !(p.schemas || []).some((s) => s['@type'] === 'Article')) p.schemas = [...(p.schemas || []), { '@context': 'https://schema.org', '@type': 'Article', headline: p.h1, description: p.description }];
+  for (const s of (p.schemas || []).filter((s) => s['@type'] === 'Article' && info)) {
+    if (info.auteur) s.author = { '@type': 'Person', name: info.auteur.nom, url: absolue('/equipe') };
+    if (info.date) s.datePublished = info.date;
+  }
+  const corps = info?.auteur ? html + signature(info.auteur) : html;
+  let contenu = p.famille === 'accueil' ? contenuAccueil(p) : `${ariane(m)}\n<div class="corps">${corps}</div>`;
   if (!['legal'].includes(p.famille)) contenu += '\n' + blocContact();
   const image = p.famille === 'accueil' ? '/img/conception-plan-zones.webp' : premiereImage(p.html);
   const schemas = [organisation(), schemaAriane(m), ...schemasDePage({ ...p, image })];

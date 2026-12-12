@@ -456,3 +456,17 @@ details.faq p { margin: 0 0 1.2rem; color: var(--encre-douce); max-width: var(--
 .corps > section.niveaux { display: block; }
 @media (max-width: 1100px) { .niveaux__liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .niveaux__liste { grid-template-columns: 1fr; } }
+
+/* ---------- Signature des articles ---------- */
+@font-face { font-family: "Signature"; src: url("/fonts/signature.woff2") format("woff2"); font-display: swap; }
+.signature { display: flex; gap: 1.5rem; align-items: center; margin: 0 0 1rem; max-width: 46rem; }
+.corps > .signature { margin-left: auto; margin-right: auto; }
+.signature img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; background: #dfe3e7; }
+.signature p { margin: 0; }
+.signature__intro { font-size: .85rem; color: var(--encre-douce); }
+.signature__main { font-family: "Signature", cursive; font-size: 3.4rem; line-height: 1.15; color: #1e3a5f; margin: .1rem 0 .2rem !important; transform: rotate(-3deg); transform-origin: left center; }
+.signature__nom { font-weight: 600; position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.signature__role { font-size: .92rem; color: var(--encre-douce); margin-bottom: .4rem !important; }
+.signature a { font-size: .9rem; font-weight: 500; }
+@media (max-width: 600px) { .signature { align-items: flex-start; } .signature img { width: 72px; height: 72px; } .signature__main { font-size: 2.1rem; } }
+.cta-article .action { margin-right: 1.25rem; } .cta-article { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 0; }

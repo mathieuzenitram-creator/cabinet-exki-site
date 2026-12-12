@@ -8,7 +8,7 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pages'
 
 def cta(titre, texte, lien, libelle):
     return (f'<h3>{titre}</h3><p>{texte}</p>'
-            f'<a class="action" href="/nous-contacter">Nous contacter</a><a href="{lien}">{libelle}</a>')
+            f'<p class="cta-article"><a class="action" href="/nous-contacter">Nous contacter</a> <a href="{lien}">{libelle}</a></p>')
 
 A = {}
 
@@ -60,7 +60,7 @@ A['audit-energetique-cuisine-economies'] = dict(
 
 # ------------------------------------------------------------------
 A['digitalisation-restauration-roi'] = dict(
-    cat='Digitalisation', auteur='Cabinet EXKI', lecture=6,
+    cat='Digitalisation', auteur='Christophe SAÏS', lecture=6,
     h1="Digitalisation en restauration : comment calculer vous-même le retour sur investissement",
     titre="Digitalisation restauration : calculer le retour sur investissement | Cabinet EXKI",
     description="Méthode pour estimer le retour sur investissement d'une GMAO ou d'un outil de traçabilité en restauration : coûts à compter, gains mesurables, exemple de calcul à adapter.",
@@ -204,7 +204,7 @@ A['formation-technicien-cuisine-competences'] = dict(
 
 # ------------------------------------------------------------------
 A['marches-publics-restauration-collective'] = dict(
-    cat='Marchés publics', auteur='Cabinet EXKI', lecture=8,
+    cat='Marchés publics', auteur='Eric PORTIER', lecture=8,
     h1="Marchés publics de restauration collective : répondre sans se disperser",
     titre="Marchés publics restauration collective : seuils 2026 et méthode de réponse | Cabinet EXKI",
     description="Seuils 2026-2027, choix des consultations, pièces de candidature, mémoire technique : méthode pour les installateurs et mainteneurs de cuisine professionnelle qui répondent aux marchés publics.",
@@ -319,7 +319,7 @@ A['panne-equipement-chr-gestion-urgence'] = dict(
 
 # ------------------------------------------------------------------
 A['ouvrir-restaurant-guide-technique-financier'] = dict(
-    cat='Conseil', auteur='Cabinet EXKI', lecture=8,
+    cat='Conseil', auteur='Eric PORTIER', lecture=8,
     h1="Ouvrir un restaurant : les points techniques à vérifier avant de signer",
     titre="Ouvrir un restaurant : points techniques et démarches à anticiper | Cabinet EXKI",
     description="Local, extraction, puissance électrique, gaz, sécurité incendie, démarches sanitaires : les points techniques à vérifier avant de signer un bail ou d'acheter un fonds de restaurant.",

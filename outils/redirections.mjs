@@ -5,7 +5,7 @@
 // ---------------------------------------------------------------------------
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { site, cheminsApplication } from '../data/site.mjs';
-import { pagesRetirees } from '../data/retraits.mjs';
+import { pagesRetirees, cibleRetrait } from '../data/retraits.mjs';
 
 const fr = new Set();
 for (const f of await readdir('data/pages')) {
@@ -21,7 +21,7 @@ const speciales = { '/configurateur': '/nous-contacter', '/simulateur': '/nous-c
 const r = (source, destination, permanent = true) => redirects.push({ source, destination, permanent });
 
 r('/index.html', '/');
-for (const c of pagesRetirees) r(c, '/references');
+for (const c of pagesRetirees) r(c, cibleRetrait(c));
 r('/configurateur', '/nous-contacter');
 r('/simulateur', '/nous-contacter');
 r('/secteurs', '/secteurs-activites');
@@ -37,7 +37,7 @@ for (const [, loc] of ancien.matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)) {
   if (!m) continue;
   const reste = m[2] || '/';
   if (m[1] === 'en' && en.has(loc)) continue;
-  let cible = pagesRetirees.includes(reste) ? '/references' : speciales[reste] || reste;
+  let cible = pagesRetirees.includes(reste) ? cibleRetrait(reste) : speciales[reste] || reste;
   if (!fr.has(cible) && cible !== '/') cible = '/';
   if (vues.has(loc)) continue; vues.add(loc);
   r(loc, cible);

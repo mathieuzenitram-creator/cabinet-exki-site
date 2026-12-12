@@ -53,7 +53,6 @@ export const piedDePage = [
       ['Techniciens cuisine pro', '/services/formation-techniciens'],
       ['Maintenance généraliste', '/services/formation-maintenance-generaliste'],
       ['HACCP', '/services/formation-haccp'],
-      ['Métiers de l’hôtellerie', '/services/formation-hotellerie'],
       ['TechAcademy', '/services/techacademy'],
     ],
   },
