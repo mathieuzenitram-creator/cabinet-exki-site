@@ -1,10 +1,43 @@
 {
  "chemin": "/services/digitalisation/presence-web",
  "famille": "service",
- "h1": "Être présent sur le WEB",
- "titre": "",
- "description": "",
+ "h1": "Image et présence en ligne pour les installateurs de cuisine professionnelle",
+ "titre": "Site internet, fiche Google et identité visuelle pour installateurs de cuisine pro | Cabinet EXKI",
+ "description": "Pour les installateurs et mainteneurs de cuisine professionnelle : fiche Google et site vitrine, identité visuelle (logo, véhicules, documents), boutique en ligne de pièces détachées.",
  "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
- "html": "<section><a href=\"/services/digitalisation-installateurs\"></a><h1>Être présent sur le WEB</h1><p>Établissez votre présence en ligne avec des outils professionnels pour être visible et accessible par vos clients</p><img src=\"/img/digital-web-presence.webp\" alt=\"Présence web professionnelle\" width=\"800\" height=\"570\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Notre Approche</h3><p>Dans un monde digitalisé, être visible sur internet est essentiel. Nous vous aidons à créer une présence en ligne professionnelle qui reflète votre expertise et attire de nouveaux clients.</p></div><div class=\"carte\"><h3>Prestations Incluses</h3><ul><li><p>État des lieux de votre présence actuelle</p></li><li><p>Création fiche Google Maps professionnelle</p></li><li><p>Optimisation Pages Jaunes et annuaires</p></li><li><p>Création site vitrine moderne</p></li><li><p>Modification site web existant</p></li><li><p>Mise en place boutique en ligne basique</p></li><li><p>Prise de rendez-vous commercial en ligne</p></li><li><p>Prise de rendez-vous SAV en ligne</p></li><li><p>Agenda connecté pour gestion RDV</p></li><li><p>Création campagne publicitaire WEB</p></li><li><p>Suivi campagne et optimisation conversion</p></li></ul></div><div class=\"carte\"><h3>Bénéfices</h3><ul><li><p>Visibilité accrue auprès de nouveaux clients</p></li><li><p>Image professionnelle renforcée</p></li><li><p>Génération de leads qualifiés</p></li><li><p>Gestion simplifiée des rendez-vous</p></li><li><p>Disponibilité 24/7 pour vos clients</p></li><li><p>Mesure précise du retour sur investissement</p></li></ul></div></div><div class=\"carte\"><h2>Tarif du module</h2><p>Solution complète clé en main</p><p>2 550€</p><p>HT</p><div class=\"grille\"><div class=\"carte\"><p>Mise en place complète</p></div><div class=\"carte\"><p>Formation à l'utilisation</p></div><div class=\"carte\"><p>Support 3 mois inclus</p></div><div class=\"carte\"><p>Hébergement 1ère année</p></div></div></div><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Commander ce module</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/digitalisation\">Digitalisation</a> · Installateurs</p><h1>Image et présence en ligne pour les installateurs de cuisine professionnelle</h1><p>Un restaurateur qui cherche un dépanneur commence par Google. Une fiche à jour, un site clair et une image professionnelle sur les véhicules et les devis font souvent la différence. Trois formules, à prendre séparément.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></p></div><img src=\"/img/digital-web-presence.webp\" alt=\"Site internet consulté sur ordinateur et téléphone\" width=\"800\" height=\"570\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Les formules</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Présence web</h3><p class=\"niveaux__prix\">2 550 € HT</p><ul><li>État des lieux de votre présence actuelle</li><li>Fiche Google et annuaires professionnels</li><li>Site vitrine ou refonte du site existant</li><li>Prise de rendez-vous commercial et SAV en ligne</li><li>Formation, trois mois de support, hébergement la première année</li></ul></div><div class=\"carte\"><h3>Identité visuelle</h3><p class=\"niveaux__prix\">3 050 € HT</p><ul><li>Logo et charte graphique</li><li>Devis, factures, cartes de visite</li><li>Habillage des véhicules, textiles</li><li>Fichiers sources fournis</li></ul></div><div class=\"carte\"><h3>Boutique en ligne</h3><p class=\"niveaux__prix\">3 550 € HT</p><ul><li>Catalogue de pièces détachées et consommables</li><li>Paiement sécurisé, gestion des commandes</li><li>Suivi des ventes</li><li>Formation et six mois de support</li></ul></div></div></section><section><div class=\"titre-section\"><h2>Pourquoi passer par nous</h2></div><p>Nous connaissons le métier d'installateur : ce que cherche un restaurateur en panne, ce qu'un gestionnaire de collectivité veut voir avant de consulter une entreprise, les qualifications et références qui rassurent. Le contenu du site est écrit en conséquence, et la fiche Google est pensée pour les recherches locales de dépannage.</p></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Le site m'appartient-il ?</h3><p>Oui : le nom de domaine, le contenu et les fichiers sources vous appartiennent. L'hébergement de la première année est inclus dans la formule présence web.</p><h3 class=\"question\">Faites-vous la publicité en ligne ?</h3><p>Nous pouvons créer et suivre une campagne de liens sponsorisés limitée à votre zone et à vos métiers. Le budget publicitaire, versé à la plateforme, s'ajoute à notre prestation.</p><h3 class=\"question\">Peut-on prendre une seule formule ?</h3><p>Oui, chaque formule est indépendante.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Le site m'appartient-il ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : le nom de domaine, le contenu et les fichiers sources vous appartiennent. L'hébergement de la première année est inclus dans la formule présence web."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faites-vous la publicité en ligne ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nous pouvons créer et suivre une campagne de liens sponsorisés limitée à votre zone et à vos métiers. Le budget publicitaire, versé à la plateforme, s'ajoute à notre prestation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on prendre une seule formule ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, chaque formule est indépendante."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Image et présence en ligne",
+ "redige": true
 }

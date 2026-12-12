@@ -489,3 +489,4 @@ table.modalites th, table.modalites td { text-align: left; vertical-align: top; 
 table.modalites th { width: 32%; font-weight: 500; padding-right: 1.5rem; }
 @media (max-width: 700px) { ol.programme { grid-template-columns: 1fr; } table.modalites th { width: 40%; } }
 .carte__info { margin-top: auto; padding-top: .6rem; font-size: .88rem; font-weight: 500; color: var(--accent, #1e3a5f); }
+.carte ul { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .93rem; } .carte ul li { margin: .25rem 0; }

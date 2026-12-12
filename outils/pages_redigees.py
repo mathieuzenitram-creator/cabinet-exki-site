@@ -980,6 +980,148 @@ PAGES['services__audit-equipements'] = dict(
 """))
 
 
+_q = [("Rédigez-vous aussi le règlement de consultation ?", "Nous rédigeons les pièces techniques (cahier des clauses techniques particulières, bordereau des prix, cadre de mémoire technique) et proposons les critères techniques et leur pondération. Les pièces administratives restent du ressort du service achats ou de votre conseil juridique, avec lesquels nous travaillons."),
+      ("Citez-vous des marques dans le CCTP ?", "Non. Les spécifications sont fonctionnelles et neutres, comme l'exige le Code de la commande publique, pour permettre une mise en concurrence loyale. Une référence à une marque n'est possible qu'exceptionnellement, accompagnée de la mention « ou équivalent »."),
+      ("Accompagnez-vous les entreprises qui répondent ?", "Oui, les installateurs et mainteneurs de cuisine professionnelle : veille, choix des consultations, mémoire technique. Nous n'intervenons jamais pour une entreprise sur un marché dont nous avons rédigé les pièces."),
+      ("Quels établissements accompagnez-vous ?", "Communes et intercommunalités, départements et régions pour les collèges et lycées, hôpitaux, EHPAD publics, établissements pénitentiaires, ainsi que des maîtres d'ouvrage privés qui veulent la même rigueur.")]
+_fh, _fs = faq(_q)
+PAGES['services__marches-publics'] = dict(
+    h1="Marchés publics de cuisine collective : CCTP, consultation et analyse des offres",
+    titre="Assistance à maîtrise d'ouvrage cuisine collective : CCTP, DCE, analyse des offres | Cabinet EXKI",
+    description="Assistance aux collectivités et établissements publics pour leurs marchés d'équipements de cuisine et de laverie : programme, CCTP neutre par lots, bordereau des prix, analyse des offres, suivi d'exécution et réception.",
+    ariane="Marchés publics", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Collectivités et établissements publics</p>
+<h1>Marchés publics de cuisine collective : CCTP, consultation et analyse des offres</h1>
+<p>Un marché d'équipements de cuisine mal préparé donne des offres impossibles à comparer, du matériel qui ne correspond pas aux besoins et, parfois, un contentieux qui retarde l'ouverture. Nous préparons avec vous les pièces techniques, analysons les offres et suivons l'exécution jusqu'à la réception.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre opération</a> <a href="#mission">Voir la mission</a></p></div>
+<img src="/img/porte-collectivites.webp" alt="Modélisation 3D d'une salle de restauration collective" width="1200" height="691" fetchpriority="high"></section>
+
+<section id="mission"><div class="titre-section"><h2>Notre mission, étape par étape</h2></div>
+<ol class="etapes">
+<li><h3>Besoins</h3><p>Visite, audit de l'existant, échanges avec la cuisine et la direction : nombre de repas, mode de liaison, satellites, évolutions prévues, budget.</p></li>
+<li><h3>Pièces techniques</h3><p>CCTP par lots, spécifications fonctionnelles sans marque, bordereau des prix, cadre de mémoire technique, critères techniques et pondération proposés.</p></li>
+<li><h3>Analyse des offres</h3><p>Vérification de la conformité, comparaison ligne à ligne, rapport d'analyse argumenté, questions aux candidats si nécessaire.</p></li>
+<li><h3>Exécution</h3><p>Suivi de la livraison et de l'installation, réception, levée des réserves, mise en service et formation des équipes.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Un CCTP qui protège l'acheteur</h2></div>
+<p>Le CCTP est structuré par lots techniques : cuisson, froid positif et négatif, laverie, ventilation et extraction, mobilier inox. Chaque équipement est décrit par ses fonctions et ses performances (capacité, puissance, matériaux, régulation, nettoyabilité, maintenance), jamais par une référence commerciale. On y précise aussi ce que l'on attend autour du matériel : livraison, raccordement, mise en service, formation, garantie, disponibilité des pièces et conditions de maintenance.</p>
+<p>Le bordereau des prix et le cadre de mémoire technique obligent les candidats à répondre sur la même base. C'est ce qui rend l'analyse des offres objective et défendable.</p></section>
+
+<section><div class="titre-section"><h2>Les seuils à connaître</h2></div>
+<p>En 2026 et 2027, les marchés de fournitures et de services des collectivités et des établissements de santé passent en procédure formalisée à partir de 216 000 € HT (140 000 € HT pour l'État). En dessous, la procédure adaptée laisse à l'acheteur plus de souplesse, avec une publicité obligatoire à partir de 90 000 € HT. Le besoin s'évalue dans sa globalité : on ne découpe pas un marché pour rester sous un seuil.</p>
+<p>Pour le détail, voir notre article sur les <a href="/actualites/marches-publics-restauration-collective">marchés publics de restauration collective</a>.</p></section>
+
+<section><div class="titre-section"><h2>Du côté des entreprises</h2></div>
+<p>Nous accompagnons aussi les installateurs et mainteneurs de cuisine professionnelle qui répondent aux marchés : veille ciblée, choix des consultations, organisation de la candidature, rédaction du mémoire technique. Pour éviter tout conflit d'intérêts, nous n'accompagnons jamais une entreprise sur un marché dont nous avons rédigé les pièces.</p>
+<p>Voir <a href="/secteurs/installateurs-cuisine">installateurs et bureaux d'études</a>.</p></section>
+{_fh}
+"""))
+
+_q = [("Faites-vous la maintenance vous-mêmes ?", "Non. Nous organisons et pilotons votre maintenance : plan préventif, contrat avec votre prestataire, suivi des interventions. Les interventions sont réalisées par votre équipe technique ou votre prestataire."),
+      ("Pouvez-vous nous aider à choisir un prestataire ?", "Oui. Nous rédigeons le cahier des charges du contrat de maintenance, consultons plusieurs prestataires et comparons leurs offres sur la même base : visites, délais d'intervention, pièces, astreintes."),
+      ("Les packs sont-ils à durée déterminée ?", "Le pack Préventif est une mission ponctuelle. Les packs Suivi et Pilotage incluent un accompagnement dans la durée, jusqu'à douze mois pour le pack Pilotage. Le devis précise le périmètre et la fréquence des points de suivi.")]
+_fh, _fs = faq(_q)
+PAGES['services__maintenance-technique'] = dict(
+    h1="Organiser la maintenance de vos équipements de cuisine et de buanderie",
+    titre="Maintenance cuisine professionnelle : plan préventif, contrat, suivi | Cabinet EXKI",
+    description="Nous organisons la maintenance des cuisines et buanderies professionnelles : audit des pratiques, plan de maintenance préventive, formation des équipes, cahier des charges et suivi du contrat de maintenance.",
+    ariane="Maintenance technique", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Restaurants, hôtels, collectivités, blanchisseries</p>
+<h1>Organiser la maintenance de vos équipements de cuisine et de buanderie</h1>
+<p>Beaucoup d'établissements paient un contrat de maintenance sans savoir ce qu'il couvre, et appellent le dépanneur à chaque panne. Nous remettons de l'ordre : un inventaire, un plan préventif, un contrat lisible et un suivi qui permet de décider quand réparer et quand remplacer.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Faire le point sur votre maintenance</a> <a href="#packs">Voir les formules</a></p></div>
+<img src="/img/service-maintenance-training.webp" alt="Agent de maintenance dans un local technique" width="1024" height="576" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Notre démarche</h2></div>
+<ol class="etapes">
+<li><h3>État des lieux</h3><p>Inventaire du parc, contrats en place, factures d'intervention, organisation interne.</p></li>
+<li><h3>Plan préventif</h3><p>Pour chaque équipement : ce qu'on fait, qui le fait, à quelle fréquence, où on le note.</p></li>
+<li><h3>Équipes et prestataire</h3><p>Formation aux gestes d'entretien, cahier des charges du contrat, choix ou renégociation du prestataire.</p></li>
+<li><h3>Suivi</h3><p>Indicateurs simples : pannes, coûts par équipement, visites réalisées. Points réguliers et ajustements.</p></li>
+</ol></section>
+
+<section id="packs"><div class="titre-section"><h2>Les formules</h2></div>
+<div class="grille">
+<div class="carte"><h3>Préventif</h3><p class="niveaux__prix">À partir de 1 500 € HT</p><p>Audit des pratiques, plan de maintenance préventive, formation aux gestes d'entretien, suivi par courriel.</p></div>
+<div class="carte"><h3>Suivi</h3><p class="niveaux__prix">À partir de 3 500 € HT</p><p>Le Préventif, plus un suivi technique régulier, un planning d'interventions et des indicateurs de suivi.</p></div>
+<div class="carte"><h3>Pilotage</h3><p class="niveaux__prix">À partir de 6 500 € HT</p><p>Le Suivi, plus le choix et le pilotage des prestataires, l'optimisation énergétique et un accompagnement sur douze mois.</p></div>
+<div class="carte"><h3>Sur mesure</h3><p class="niveaux__prix">Sur devis</p><p>Groupes multi-sites, cuisines centrales, établissements de santé.</p></div>
+</div></section>
+
+<section><div class="titre-section"><h2>Cuisine et buanderie</h2></div>
+<p>Nous couvrons l'ensemble du parc : cuisson, froid, laverie, extraction, et le matériel de buanderie professionnelle (laveuses-essoreuses, séchoirs, calandres) des hôtels, EHPAD et établissements de santé. Pour un groupe, le suivi peut s'appuyer sur une <a href="/services/digitalisation/gestion-gmao">GMAO</a> paramétrée à partir de l'inventaire.</p>
+<p>Pour aller plus loin : nos articles sur la <a href="/actualites/maintenance-preventive-cuisine-pro">maintenance préventive</a> et la <a href="/actualites/panne-equipement-chr-gestion-urgence">gestion des pannes</a>, et la <a href="/services/formation-maintenance-generaliste">formation des agents de maintenance</a>.</p></section>
+{_fh}
+"""))
+
+_q = [("Vendez-vous un logiciel ?", "Non. Nous partons de votre organisation, puis nous paramétrons l'outil adapté, souvent une solution du marché configurée pour vos équipements et vos sites. L'audit terrain vient toujours en premier."),
+      ("À qui s'adressent ces services ?", "Aux installateurs et mainteneurs de cuisine professionnelle pour leur SAV et leur image, et aux gestionnaires de parcs (groupes de restauration, collectivités) pour le suivi de la maintenance."),
+      ("Que deviennent nos données ?", "Elles vous appartiennent. Nous vérifions avant la mise en place que vous pourrez les exporter si vous changez d'outil.")]
+_fh, _fs = faq(_q)
+PAGES['services__digitalisation'] = dict(
+    h1="Digitalisation de la maintenance et du SAV en cuisine professionnelle",
+    titre="Digitalisation maintenance cuisine professionnelle : GMAO, logiciel SAV | Cabinet EXKI",
+    description="GMAO pour les gestionnaires de parcs de cuisine professionnelle, logiciel SAV pour les installateurs, image et présence en ligne : des outils numériques mis en place après un audit terrain.",
+    ariane="Digitalisation", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Installateurs, groupes de restauration, collectivités</p>
+<h1>Digitalisation de la maintenance et du SAV en cuisine professionnelle</h1>
+<p>Un logiciel ne règle rien s'il ne colle pas au terrain. Nous commençons par observer comment vous travaillez, puis nous mettons en place l'outil qui vous fera gagner du temps : suivi de maintenance, gestion du SAV, présence en ligne.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a> <a href="#offres">Voir les offres</a></p></div>
+<img src="/img/gmao-cuisine-pro-enhanced.webp" alt="Suivi numérique de la maintenance d'équipements de cuisine professionnelle" width="1376" height="768" fetchpriority="high"></section>
+
+<section id="offres"><div class="titre-section"><h2>Trois offres</h2></div>
+<div class="grille">
+<a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Pour les groupes et collectivités : inventaire du parc, plan préventif, suivi des interventions et des coûts, multi-sites. Audit terrain puis outil paramétré.</p><p class="carte__info">Sur devis après audit</p></a>
+<a href="/services/digitalisation/logiciel-sav"><h3>Logiciel SAV</h3><p>Pour les installateurs : demandes clients, planning des techniciens, historique par équipement, pièces, facturation.</p><p class="carte__info">À partir de 3 550 € HT</p></a>
+<a href="/services/digitalisation/presence-web"><h3>Image et présence en ligne</h3><p>Pour les installateurs : fiche Google, site vitrine, prise de rendez-vous, identité visuelle, boutique de pièces détachées.</p><p class="carte__info">À partir de 2 550 € HT</p></a>
+</div></section>
+
+<section><div class="titre-section"><h2>Notre méthode</h2></div>
+<ol class="etapes">
+<li><h3>Audit terrain</h3><p>Un consultant observe vos processus réels, sur site, avec vos équipes.</p></li>
+<li><h3>Choix et paramétrage</h3><p>Outil configuré selon vos équipements, vos sites et vos circuits de décision.</p></li>
+<li><h3>Mise en route</h3><p>Reprise des données, formation, accompagnement des premières semaines.</p></li>
+<li><h3>Suivi</h3><p>Indicateurs, ajustements, vérification que l'outil est réellement utilisé.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Ce qu'il faut savoir avant de se lancer</h2></div>
+<p>La plupart des outils abandonnés le sont pour les mêmes raisons : un inventaire absent au départ, une saisie trop lourde pour les équipes de terrain, personne pour vérifier que les relevés sont faits. Nous traitons ces trois points avant de parler de logiciel. Pour estimer le retour sur investissement à partir de vos propres chiffres, voir notre article sur la <a href="/actualites/digitalisation-restauration-roi">rentabilité de la digitalisation</a>.</p></section>
+{_fh}
+"""))
+
+_q = [("Le site m'appartient-il ?", "Oui : le nom de domaine, le contenu et les fichiers sources vous appartiennent. L'hébergement de la première année est inclus dans la formule présence web."),
+      ("Faites-vous la publicité en ligne ?", "Nous pouvons créer et suivre une campagne de liens sponsorisés limitée à votre zone et à vos métiers. Le budget publicitaire, versé à la plateforme, s'ajoute à notre prestation."),
+      ("Peut-on prendre une seule formule ?", "Oui, chaque formule est indépendante.")]
+_fh, _fs = faq(_q)
+PAGES['services__digitalisation__presence-web'] = dict(
+    h1="Image et présence en ligne pour les installateurs de cuisine professionnelle",
+    titre="Site internet, fiche Google et identité visuelle pour installateurs de cuisine pro | Cabinet EXKI",
+    description="Pour les installateurs et mainteneurs de cuisine professionnelle : fiche Google et site vitrine, identité visuelle (logo, véhicules, documents), boutique en ligne de pièces détachées.",
+    ariane="Image et présence en ligne", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/digitalisation">Digitalisation</a> · Installateurs</p>
+<h1>Image et présence en ligne pour les installateurs de cuisine professionnelle</h1>
+<p>Un restaurateur qui cherche un dépanneur commence par Google. Une fiche à jour, un site clair et une image professionnelle sur les véhicules et les devis font souvent la différence. Trois formules, à prendre séparément.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Demander un devis</a></p></div>
+<img src="/img/digital-web-presence.webp" alt="Site internet consulté sur ordinateur et téléphone" width="800" height="570" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Les formules</h2></div>
+<div class="grille">
+<div class="carte"><h3>Présence web</h3><p class="niveaux__prix">2 550 € HT</p><ul><li>État des lieux de votre présence actuelle</li><li>Fiche Google et annuaires professionnels</li><li>Site vitrine ou refonte du site existant</li><li>Prise de rendez-vous commercial et SAV en ligne</li><li>Formation, trois mois de support, hébergement la première année</li></ul></div>
+<div class="carte"><h3>Identité visuelle</h3><p class="niveaux__prix">3 050 € HT</p><ul><li>Logo et charte graphique</li><li>Devis, factures, cartes de visite</li><li>Habillage des véhicules, textiles</li><li>Fichiers sources fournis</li></ul></div>
+<div class="carte"><h3>Boutique en ligne</h3><p class="niveaux__prix">3 550 € HT</p><ul><li>Catalogue de pièces détachées et consommables</li><li>Paiement sécurisé, gestion des commandes</li><li>Suivi des ventes</li><li>Formation et six mois de support</li></ul></div>
+</div></section>
+
+<section><div class="titre-section"><h2>Pourquoi passer par nous</h2></div>
+<p>Nous connaissons le métier d'installateur : ce que cherche un restaurateur en panne, ce qu'un gestionnaire de collectivité veut voir avant de consulter une entreprise, les qualifications et références qui rassurent. Le contenu du site est écrit en conséquence, et la fiche Google est pensée pour les recherches locales de dépannage.</p></section>
+{_fh}
+"""))
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:
