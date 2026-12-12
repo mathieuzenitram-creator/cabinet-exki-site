@@ -1,10 +1,55 @@
 {
  "chemin": "/services/formation-techniciens/module-froid",
  "famille": "service",
- "h1": "Module FROID",
- "titre": "Module FROID | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation complète sur les systèmes de froid professionnel : groupes logés, groupes à distance, surgélation. 4 jours - 4 000€.",
+ "h1": "Formation froid commercial pour techniciens de cuisine professionnelle",
+ "titre": "Formation froid commercial technicien : groupes logés, chambres froides, cellules | Cabinet EXKI",
+ "description": "Module de 4 jours pour techniciens de cuisine professionnelle : armoires et tables réfrigérées, chambres froides et groupes à distance, cellules de refroidissement, pousse contrôlée. Diagnostic et maintenance sur équipement.",
  "motsCles": "formation froid professionnel, chambre froide, surgélation, formation frigoriste CHR",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>4 jours</p><p>4 000€</p><h1>Module FROID</h1><p>Maîtrise complète des systèmes de froid professionnel : groupes logés, groupes à distance, cellules de refroidissement et équipements de surgélation.</p></section><section><h2>Sous-modules disponibles</h2><div class=\"grille\"><div class=\"carte\"><p>1 000€</p><h3>Froid groupe logé</h3><p>Armoires réfrigérées, meubles frigorifiques à groupe incorporé</p></div><div class=\"carte\"><p>1 000€</p><h3>Froid groupe à distance</h3><p>Chambres froides, centrales frigorifiques, systèmes déportés</p></div><div class=\"carte\"><p>1 000€</p><h3>Refroidissement et Surgélation</h3><p>Cellules de refroidissement rapide, surgélateurs, blast chillers</p></div><div class=\"carte\"><p>1 000€</p><h3>Pousse et Fermentation</h3><p>Armoires de pousse contrôlée, fermenteurs, équipements boulangerie</p></div></div><div class=\"grille\"><div class=\"carte\"><h2>Programme de formation</h2><h3>Jour 1 : Fondamentaux du froid</h3><ul><li>Principes thermodynamiques</li><li>Fluides frigorigènes</li><li>Composants du circuit frigorifique</li></ul><h3>Jour 2 : Groupes logés</h3><ul><li>Armoires réfrigérées</li><li>Tables réfrigérées</li><li>Diagnostic et maintenance</li></ul><h3>Jour 3 : Groupes à distance</h3><ul><li>Chambres froides</li><li>Centrales frigorifiques</li><li>Régulation et automatismes</li></ul><h3>Jour 4 : Refroidissement &amp; Spécificités</h3><ul><li>Cellules de refroidissement</li><li>Surgélation</li><li>Pousse contrôlée</li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>4 000€</p><p>Module complet (4 jours)</p><p>Sous-modules à la carte : 1 000€ chacun</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>4 jours (28 heures)</p></li><li><p>6 participants max</p></li><li><p>Formation pratique</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · Module 4 jours</p><h1>Formation froid commercial pour techniciens de cuisine professionnelle</h1><p>Quatre jours pour diagnostiquer et entretenir tout le froid d'une cuisine professionnelle, de l'armoire à groupe logé à la chambre froide raccordée à une centrale, en passant par les cellules de refroidissement et la pousse contrôlée.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/porte-installateurs.webp\" alt=\"Technicien intervenant en cuisine professionnelle\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Techniciens d'installation et de service après-vente des entreprises de cuisine professionnelle, électrotechniciens ou plombiers qui prennent en charge le froid, frigoristes venant du froid industriel ou de la climatisation qui découvrent les équipements de cuisine.</p><p><strong>Prérequis :</strong> bases d'électricité (lecture de schéma, mesures au multimètre). Les manipulations de fluide frigorigène pendant les exercices sont réservées aux participants titulaires de l'attestation d'aptitude ; les autres travaillent sur le diagnostic, l'électricité et la régulation.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>lire un circuit frigorifique et identifier le rôle de chaque composant</li><li>diagnostiquer un défaut de température : régulation, dégivrage, ventilation, charge, condensation</li><li>entretenir armoires, tables et vitrines à groupe logé</li><li>intervenir sur une chambre froide raccordée à un groupe à distance ou à une centrale</li><li>contrôler le fonctionnement d'une cellule de refroidissement et d'une armoire de pousse</li><li>rédiger un compte rendu d'intervention utile au client et au service</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Les bases du froid</h3><ul><li>Cycle frigorifique, pressions et températures</li><li>Fluides frigorigènes en cuisine professionnelle et obligations réglementaires</li><li>Composants : compresseur, condenseur, détendeur, évaporateur, organes de sécurité</li></ul></li><li><h3>Jour 2 · Froid à groupe logé</h3><ul><li>Armoires, tables, saladettes et vitrines réfrigérées</li><li>Régulateurs électroniques : paramètres, sondes, alarmes</li><li>Pannes fréquentes : condenseur encrassé, ventilateur, joint, dégivrage</li></ul></li><li><h3>Jour 3 · Groupes à distance et chambres froides</h3><ul><li>Chambres froides positives et négatives : panneaux, portes, évaporateurs</li><li>Groupes extérieurs et centrales : raccordement, régulation, automatismes</li><li>Diagnostic d'une chambre qui ne tient pas sa température</li></ul></li><li><h3>Jour 4 · Refroidissement rapide et pousse</h3><ul><li>Cellules de refroidissement et de surgélation : cycles, sondes à cœur</li><li>Armoires de pousse contrôlée et fermenteurs</li><li>Cas pratiques de synthèse et QCM final</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Chaque journée alterne apports techniques et exercices sur des équipements en fonctionnement, dans vos locaux ou sur un site équipé. Les pannes travaillées sont celles que vos techniciens rencontrent : nous les recensons avec vous avant la session. Le module peut aussi être pris par sous-module d'une journée.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>4 jours, soit 28 heures</td></tr><tr><th scope=\"row\">Participants</th><td>6 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise, sur vos équipements ou sur un site équipé</td></tr><tr><th scope=\"row\">Tarif</th><td>4 000 € HT le module complet ; 1 000 € HT par sous-module d'une journée</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, exercices de diagnostic sur équipement</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Ce module ne délivre pas l'attestation d'aptitude à la manipulation des fluides frigorigènes, qui passe par un examen auprès d'un organisme évaluateur certifié. Il se complète avec les modules cuisson et laverie pour former un technicien polyvalent.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-techniciens/module-cuisson\">Module cuisson</a></li><li><a href=\"/services/formation-techniciens/module-laverie\">Module laverie</a></li><li><a href=\"/services/formation-techniciens/module-buanderie\">Module buanderie</a></li><li><a href=\"/services/formation-techniciens/conformite-electrique\">Conformité électrique</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Peut-on suivre une seule journée ?</h3><p>Oui. Les quatre journées peuvent être prises séparément, à 1 000 € HT chacune, par exemple pour un technicien qui maîtrise déjà le groupe logé mais pas les chambres froides.</p><h3 class=\"question\">La formation donne-t-elle l'attestation fluides ?</h3><p>Non. L'attestation d'aptitude s'obtient par un examen auprès d'un organisme évaluateur certifié. Notre module prépare au métier ; il peut précéder ou suivre cet examen.</p><h3 class=\"question\">Faut-il fournir les équipements ?</h3><p>Idéalement, oui : la formation se fait sur vos équipements ou ceux d'un client qui accepte d'accueillir la session. À défaut, nous organisons la session sur un site équipé.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Formation froid commercial pour techniciens de cuisine professionnelle",
+   "description": "Module de 4 jours pour techniciens de cuisine professionnelle : armoires et tables réfrigérées, chambres froides et groupes à distance, cellules de refroidissement, pousse contrôlée. Diagnostic et maintenance sur équipement.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Peut-on suivre une seule journée ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Les quatre journées peuvent être prises séparément, à 1 000 € HT chacune, par exemple pour un technicien qui maîtrise déjà le groupe logé mais pas les chambres froides."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La formation donne-t-elle l'attestation fluides ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. L'attestation d'aptitude s'obtient par un examen auprès d'un organisme évaluateur certifié. Notre module prépare au métier ; il peut précéder ou suivre cet examen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il fournir les équipements ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Idéalement, oui : la formation se fait sur vos équipements ou ceux d'un client qui accepte d'accueillir la session. À défaut, nous organisons la session sur un site équipé."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Formation froid commercial pour techniciens de cuisine professionnelle",
+ "redige": true
 }

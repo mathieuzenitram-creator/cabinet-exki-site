@@ -160,6 +160,111 @@ PAGES['services__formation'] = dict(
 )
 
 
+# ================================================================== Fiches formation
+def fiche(slug, *, retour, retour_lib, contexte, h1, titre, description, chapeau, image, image_alt,
+          pour_qui, prerequis, objectifs, programme, methode, modalites, apres, liens, questions, ariane=None):
+    """Gabarit commun des fiches de formation : mêmes rubriques, contenu propre à chaque module."""
+    fh, fs = faq(questions)
+    lignes = ''.join(f'<tr><th scope="row">{k}</th><td>{v}</td></tr>' for k, v in modalites)
+    jours = ''.join(f'<li><h3>{t}</h3><ul>' + ''.join(f'<li>{x}</li>' for x in pts) + '</ul></li>' for t, pts in programme)
+    cours = {'@context': 'https://schema.org', '@type': 'Course', 'name': h1, 'description': description,
+             'inLanguage': 'fr', 'provider': {'@type': 'Organization', 'name': 'Cabinet EXKI', 'sameAs': 'https://cabinet-exki.com'}}
+    img = (f'<img src="/img/{image[0]}" alt="{image_alt}" width="{image[1]}" height="{image[2]}" fetchpriority="high">' if image else '')
+    PAGES[slug] = dict(h1=h1, titre=titre, description=description, ariane=ariane or h1, schemas=[cours, fs], html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="{retour}">{retour_lib}</a> · {contexte}</p>
+<h1>{h1}</h1><p>{chapeau}</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Demander le programme et un devis</a> <a href="#programme">Voir le programme</a></p></div>{img}</section>
+<section><div class="titre-section"><h2>Pour qui</h2></div><p>{pour_qui}</p><p><strong>Prérequis :</strong> {prerequis}</p></section>
+<section><div class="titre-section"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul>{''.join(f'<li>{o}</li>' for o in objectifs)}</ul></section>
+<section id="programme"><div class="titre-section"><h2>Programme</h2></div><ol class="programme">{jours}</ol></section>
+<section><div class="titre-section"><h2>Méthode</h2></div>{methode}</section>
+<section><div class="titre-section"><h2>Modalités</h2></div><table class="modalites"><tbody>{lignes}</tbody></table>
+<p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section>
+<section><div class="titre-section"><h2>Et ensuite</h2></div><p>{apres}</p><ul class="colonnes">{''.join(f'<li><a href="{u}">{l}</a></li>' for u, l in liens)}</ul></section>
+{fh}
+"""))
+
+
+fiche('services__formation-techniciens__module-froid',
+    retour='/services/formation-techniciens', retour_lib='Formation techniciens', contexte='Module 4 jours',
+    h1="Formation froid commercial pour techniciens de cuisine professionnelle",
+    titre="Formation froid commercial technicien : groupes logés, chambres froides, cellules | Cabinet EXKI",
+    description="Module de 4 jours pour techniciens de cuisine professionnelle : armoires et tables réfrigérées, chambres froides et groupes à distance, cellules de refroidissement, pousse contrôlée. Diagnostic et maintenance sur équipement.",
+    chapeau="Quatre jours pour diagnostiquer et entretenir tout le froid d'une cuisine professionnelle, de l'armoire à groupe logé à la chambre froide raccordée à une centrale, en passant par les cellules de refroidissement et la pousse contrôlée.",
+    image=('porte-installateurs.webp', 1000, 750), image_alt="Technicien intervenant en cuisine professionnelle",
+    pour_qui="Techniciens d'installation et de service après-vente des entreprises de cuisine professionnelle, électrotechniciens ou plombiers qui prennent en charge le froid, frigoristes venant du froid industriel ou de la climatisation qui découvrent les équipements de cuisine.",
+    prerequis="bases d'électricité (lecture de schéma, mesures au multimètre). Les manipulations de fluide frigorigène pendant les exercices sont réservées aux participants titulaires de l'attestation d'aptitude ; les autres travaillent sur le diagnostic, l'électricité et la régulation.",
+    objectifs=["lire un circuit frigorifique et identifier le rôle de chaque composant",
+               "diagnostiquer un défaut de température : régulation, dégivrage, ventilation, charge, condensation",
+               "entretenir armoires, tables et vitrines à groupe logé",
+               "intervenir sur une chambre froide raccordée à un groupe à distance ou à une centrale",
+               "contrôler le fonctionnement d'une cellule de refroidissement et d'une armoire de pousse",
+               "rédiger un compte rendu d'intervention utile au client et au service"],
+    programme=[("Jour 1 · Les bases du froid", ["Cycle frigorifique, pressions et températures", "Fluides frigorigènes en cuisine professionnelle et obligations réglementaires", "Composants : compresseur, condenseur, détendeur, évaporateur, organes de sécurité"]),
+               ("Jour 2 · Froid à groupe logé", ["Armoires, tables, saladettes et vitrines réfrigérées", "Régulateurs électroniques : paramètres, sondes, alarmes", "Pannes fréquentes : condenseur encrassé, ventilateur, joint, dégivrage"]),
+               ("Jour 3 · Groupes à distance et chambres froides", ["Chambres froides positives et négatives : panneaux, portes, évaporateurs", "Groupes extérieurs et centrales : raccordement, régulation, automatismes", "Diagnostic d'une chambre qui ne tient pas sa température"]),
+               ("Jour 4 · Refroidissement rapide et pousse", ["Cellules de refroidissement et de surgélation : cycles, sondes à cœur", "Armoires de pousse contrôlée et fermenteurs", "Cas pratiques de synthèse et QCM final"])],
+    methode="<p>Chaque journée alterne apports techniques et exercices sur des équipements en fonctionnement, dans vos locaux ou sur un site équipé. Les pannes travaillées sont celles que vos techniciens rencontrent : nous les recensons avec vous avant la session. Le module peut aussi être pris par sous-module d'une journée.</p>",
+    modalites=[("Durée", "4 jours, soit 28 heures"), ("Participants", "6 au maximum"), ("Lieu", "Intra-entreprise, sur vos équipements ou sur un site équipé"),
+               ("Tarif", "4 000 € HT le module complet ; 1 000 € HT par sous-module d'une journée"),
+               ("Évaluation", "QCM avant et après, exercices de diagnostic sur équipement"), ("Validation", "Attestation de fin de formation")],
+    apres="Ce module ne délivre pas l'attestation d'aptitude à la manipulation des fluides frigorigènes, qui passe par un examen auprès d'un organisme évaluateur certifié. Il se complète avec les modules cuisson et laverie pour former un technicien polyvalent.",
+    liens=[("/services/formation-techniciens/module-cuisson", "Module cuisson"), ("/services/formation-techniciens/module-laverie", "Module laverie"),
+           ("/services/formation-techniciens/module-buanderie", "Module buanderie"), ("/services/formation-techniciens/conformite-electrique", "Conformité électrique")],
+    questions=[("Peut-on suivre une seule journée ?", "Oui. Les quatre journées peuvent être prises séparément, à 1 000 € HT chacune, par exemple pour un technicien qui maîtrise déjà le groupe logé mais pas les chambres froides."),
+               ("La formation donne-t-elle l'attestation fluides ?", "Non. L'attestation d'aptitude s'obtient par un examen auprès d'un organisme évaluateur certifié. Notre module prépare au métier ; il peut précéder ou suivre cet examen."),
+               ("Faut-il fournir les équipements ?", "Idéalement, oui : la formation se fait sur vos équipements ou ceux d'un client qui accepte d'accueillir la session. À défaut, nous organisons la session sur un site équipé.")])
+
+
+fiche('services__formation-maintenance__froid-climatisation',
+    retour='/services/formation-maintenance-generaliste', retour_lib='Maintenance multi-technique', contexte='Module 9 · 2 jours',
+    h1="Froid et climatisation : la maintenance de premier niveau pour agents techniques",
+    titre="Formation froid et climatisation maintenance premier niveau | Cabinet EXKI",
+    description="Deux jours pour que les agents de maintenance comprennent le cycle frigorifique, entretiennent chambres froides, meubles et climatisations, repèrent une fuite et sachent quand appeler le frigoriste.",
+    chapeau="Un agent de maintenance n'a pas vocation à recharger un circuit frigorifique, mais il doit savoir entretenir, observer et alerter à temps. Ces deux jours lui donnent les repères pour le faire, sur les chambres froides, les meubles frigorifiques et les climatisations.",
+    image=('service-maintenance-training.webp', 1024, 576), image_alt="Agent de maintenance devant des unités de climatisation",
+    pour_qui="Agents et techniciens de maintenance polyvalents des collectivités, établissements de santé, hôtels, grandes surfaces et cuisines centrales, qui ont des équipements frigorifiques et de climatisation dans leur périmètre sans être frigoristes.",
+    prerequis="aucun en froid ; des bases en électricité sont utiles (module électricité appliquée du même parcours).",
+    objectifs=["expliquer le cycle frigorifique et le rôle de chaque composant", "réaliser l'entretien courant d'une chambre froide, d'un meuble frigorifique et d'une climatisation",
+               "repérer les signes d'une fuite ou d'un dysfonctionnement", "connaître les obligations liées aux fluides frigorigènes et les limites de leur intervention",
+               "transmettre au frigoriste un signalement précis"],
+    programme=[("Jour 1 · Le froid en cuisine et en stockage", ["Cycle frigorifique, pressions, températures", "Chambres froides et meubles : évaporateurs, condenseurs, dégivrage", "Entretien courant : nettoyage des condenseurs, joints, écoulements"]),
+               ("Jour 2 · Climatisation et fuites", ["Climatisation réversible : split, multisplit, gainable, pompe à chaleur", "Repérer une fuite : symptômes, outils de détection", "Fluides frigorigènes : ce que dit la réglementation, ce qui revient au frigoriste"])],
+    methode="<p>Les participants travaillent sur les installations de leur établissement : relevé des équipements, observation des points d'entretien, rédaction d'une fiche de suivi. Ils repartent avec des fiches de diagnostic réutilisables.</p>",
+    modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
+               ("Tarif", "1 000 € HT le module"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+    apres="Le module fait partie du parcours maintenance multi-technique en onze modules. Il se combine utilement avec la ventilation et la thermique, qui partagent les mêmes principes.",
+    liens=[("/services/formation-maintenance/electricite-appliquee", "Électricité appliquée"), ("/services/formation-maintenance/ventilation-extraction", "Ventilation et extraction"),
+           ("/services/formation-maintenance/thermique-chauffage", "Thermique et chauffage"), ("/services/formation-techniciens/module-froid", "Module froid pour techniciens")],
+    questions=[("Un agent formé peut-il manipuler les fluides ?", "Non. Toute intervention sur le circuit qui nécessite de manipuler le fluide est réservée aux personnes titulaires de l'attestation d'aptitude, dans une entreprise titulaire de l'attestation de capacité. La formation apprend à entretenir et à signaler."),
+               ("Quelle différence avec le module froid pour techniciens ?", "Le module technicien (4 jours) forme au diagnostic et au dépannage des équipements de cuisine. Celui-ci (2 jours) forme à l'entretien de premier niveau et à la surveillance."),
+               ("Peut-on regrouper plusieurs modules ?", "Oui. Les modules du parcours se combinent selon les installations de votre établissement ; nous construisons le programme avec vous.")])
+
+fiche('services__formation-haccp__hygiene-alimentaire',
+    retour='/services/formation-haccp', retour_lib='Formations HACCP', contexte='2 jours · 14 heures',
+    h1="Hygiène alimentaire en restauration : la formation de base en 14 heures",
+    titre="Formation hygiène alimentaire 14 heures restauration | Cabinet EXKI",
+    description="Deux jours pour comprendre les dangers microbiologiques et appliquer les bonnes pratiques d'hygiène en cuisine : contaminations, températures, marche en avant, réception, stockage, nettoyage.",
+    chapeau="La formation de base pour toute personne qui manipule des denrées en cuisine professionnelle : comprendre d'où viennent les contaminations et appliquer, au poste de travail, les gestes qui les évitent.",
+    image=('service-formation-haccp.webp', 1600, 900), image_alt="Formation à l'hygiène alimentaire en cuisine professionnelle",
+    pour_qui="Cuisiniers, commis, plongeurs, personnel de distribution, créateurs et repreneurs de restaurants. En restauration commerciale, au moins une personne de l'établissement doit avoir suivi une formation en hygiène alimentaire de 14 heures.",
+    prerequis="aucun.",
+    objectifs=["expliquer comment les micro-organismes se développent et contaminent les aliments", "distinguer dangers biologiques, physiques, chimiques et allergènes",
+               "respecter les températures de conservation, de cuisson, de refroidissement et de remise en température", "appliquer la marche en avant et les règles de réception et de stockage",
+               "tenir les enregistrements attendus lors d'un contrôle"],
+    programme=[("Jour 1 · Comprendre les dangers", ["Micro-organismes en cuisine : conditions de développement", "Contaminations physiques, chimiques, biologiques ; allergènes", "Toxi-infections alimentaires collectives : causes et conséquences", "Températures et multiplication bactérienne"]),
+               ("Jour 2 · Les bonnes pratiques au poste", ["Hygiène du personnel : tenue, lavage des mains, état de santé", "Marche en avant, séparation propre et sale", "Réception, stockage, étiquetage, traçabilité", "Nettoyage, déchets, nuisibles ; ce que vérifie l'inspecteur"])],
+    methode="<p>Les exemples viennent de la cuisine des participants : quand la formation a lieu sur site, une partie de la seconde journée se passe en cuisine pour repérer les points à corriger. Les supports peuvent être adaptés aux équipes qui maîtrisent mal l'écrit.</p>",
+    modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "12 au maximum"), ("Lieu", "Dans votre établissement ou en salle"),
+               ("Tarif", "490 € HT"), ("Évaluation", "QCM avant et après"), ("Validation", "Attestation de formation en hygiène alimentaire")],
+    apres="Pour aller plus loin : la méthode HACCP en sept principes, puis le plan de maîtrise sanitaire, pour les responsables qui doivent écrire et faire vivre les procédures.",
+    liens=[("/services/formation-haccp/methode-haccp-7-principes", "Méthode HACCP en 7 principes"), ("/services/formation-haccp/plan-maitrise-sanitaire", "Plan de maîtrise sanitaire"),
+           ("/services/formation-haccp/gestion-allergenes", "Gestion des allergènes"), ("/services/formation-haccp/nettoyage-desinfection", "Nettoyage et désinfection")],
+    questions=[("Cette formation est-elle obligatoire ?", "En restauration commerciale, au moins une personne de l'établissement doit justifier d'une formation en hygiène alimentaire de 14 heures (décret n° 2011-731). En restauration collective, la formation du personnel aux bonnes pratiques est exigée par le règlement (CE) n° 852/2004, sans durée fixée."),
+               ("Qui doit la suivre ?", "Le texte impose une personne formée par établissement ; en pratique, former toute l'équipe de production évite qu'une absence laisse la cuisine sans personne formée et améliore les résultats des contrôles."),
+               ("Peut-elle être financée ?", "Oui, par l'OPCO de l'entreprise. Pour un créateur qui n'a pas encore de salariés, d'autres financements peuvent exister selon le statut : nous vous orientons au moment du devis.")])
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:
