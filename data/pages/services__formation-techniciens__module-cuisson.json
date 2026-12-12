@@ -1,10 +1,55 @@
 {
  "chemin": "/services/formation-techniciens/module-cuisson",
  "famille": "service",
- "h1": "Module CUISSON",
- "titre": "Module CUISSON | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation complète sur les équipements de cuisson professionnelle : verticale, horizontale, électrique et gaz. 4 jours - 4 000€.",
+ "h1": "Formation cuisson pour techniciens : fours, pianos, friteuses, électrique et gaz",
+ "titre": "Formation technicien cuisson professionnelle : four mixte, gaz, électrique | Cabinet EXKI",
+ "description": "Module de 4 jours pour techniciens de cuisine professionnelle : fours mixtes et à convection, cuisson horizontale électrique et gaz, friteuses, sauteuses et marmites. Installation, mise en service, diagnostic.",
  "motsCles": "formation cuisson professionnelle, four professionnel, équipement cuisson, formation technicien CHR",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>4 jours</p><p>4 000€</p><h1>Module CUISSON</h1><p>Formation complète sur les équipements de cuisson professionnelle : fours, plaques, grills, et équipements spécifiques. Maîtrisez l'installation, la mise en service et la maintenance.</p></section><section><h2>Sous-modules disponibles</h2><div class=\"grille\"><div class=\"carte\"><p>1 000€</p><h3>Cuisson verticale électricité</h3><p>Fours à convection, fours mixtes électriques, steamers</p></div><div class=\"carte\"><p>1 000€</p><h3>Cuisson verticale gaz</h3><p>Fours à gaz, fours mixtes gaz, techniques de combustion</p></div><div class=\"carte\"><p>1 000€</p><h3>Cuisson horizontale électricité</h3><p>Plaques, grills, planchas, friteuses électriques</p></div><div class=\"carte\"><p>1 000€</p><h3>Cuisson horizontale gaz</h3><p>Pianos, woks, grills gaz, brûleurs</p></div><div class=\"carte\"><p>1 000€</p><h3>Cuisson spécifique</h3><p>FM, four pression, sauteuse multi-fonction, marmite agitateur, four à braise</p></div></div><div class=\"grille\"><div class=\"carte\"><h2>Programme de formation</h2><h3>Jour 1 : Fondamentaux</h3><ul><li>Principes de transfert thermique</li><li>Technologies de chauffage</li><li>Sécurité électrique et gaz</li></ul><h3>Jour 2 : Équipements verticaux</h3><ul><li>Fours à convection</li><li>Fours mixtes</li><li>Steamers et étuves</li></ul><h3>Jour 3 : Équipements horizontaux</h3><ul><li>Plaques et grills</li><li>Friteuses</li><li>Planchas et woks</li></ul><h3>Jour 4 : Spécificités &amp; Mise en pratique</h3><ul><li>Équipements spéciaux</li><li>Diagnostic de pannes</li><li>Cas pratiques</li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>4 000€</p><p>Module complet (4 jours)</p><p>Sous-modules à la carte : 1 000€ chacun</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>4 jours (28 heures)</p></li><li><p>6 participants max</p></li><li><p>Formation pratique</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · Module 4 jours</p><h1>Formation cuisson pour techniciens : fours, pianos, friteuses, électrique et gaz</h1><p>Les appareils de cuisson concentrent une bonne part des appels en dépannage. Quatre jours pour maîtriser l'installation, la mise en service et le diagnostic des fours, de la cuisson horizontale et des appareils spécifiques, en électrique comme en gaz.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/cuisson-inox.webp\" alt=\"Ligne de cuisson inox avec pianos, plaques et friteuse sous hotte\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Techniciens d'installation et de SAV des entreprises de cuisine professionnelle, électriciens et chauffagistes qui rejoignent le métier.</p><p><strong>Prérequis :</strong> bases d'électricité ; pour les exercices sur appareils gaz, une première expérience des raccordements gaz est souhaitable.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>expliquer les modes de transfert de chaleur et les technologies de chauffe</li><li>installer et mettre en service un four mixte, électrique ou gaz</li><li>régler et contrôler un brûleur et ses sécurités</li><li>diagnostiquer les pannes fréquentes : sondes, thermostats, résistances, générateur de vapeur, allumage</li><li>intervenir sur friteuses, sauteuses, marmites et appareils spécifiques</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Les bases</h3><ul><li>Transfert thermique et technologies de chauffe</li><li>Sécurité électrique et gaz à l'intervention</li><li>Lecture de schémas et de notices constructeurs</li></ul></li><li><h3>Jour 2 · Cuisson verticale</h3><ul><li>Fours à convection et fours mixtes, électriques et gaz</li><li>Générateur de vapeur, détartrage, sondes à cœur</li><li>Steamers et étuves</li></ul></li><li><h3>Jour 3 · Cuisson horizontale</h3><ul><li>Pianos, plaques coup de feu, induction</li><li>Grills, planchas, friteuses</li><li>Brûleurs gaz : réglage, thermocouples, veilleuses</li></ul></li><li><h3>Jour 4 · Appareils spécifiques et synthèse</h3><ul><li>Sauteuses et marmites, fours à pression, appareils multifonctions</li><li>Diagnostic sur pannes réelles</li><li>QCM final</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Les exercices se font sur des appareils en état de marche, avec des pannes provoquées puis recherchées. Le module peut être suivi par sous-module : cuisson verticale électrique, verticale gaz, horizontale électrique, horizontale gaz, appareils spécifiques.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>4 jours, soit 28 heures</td></tr><tr><th scope=\"row\">Participants</th><td>6 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise ou site équipé</td></tr><tr><th scope=\"row\">Tarif</th><td>4 000 € HT par participant pour le module complet ; 1 000 € HT par participant et par sous-module</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, diagnostics sur équipement</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Pour les interventions gaz, le module sécurité gaz complète la formation. Avec les modules froid et laverie, il forme le socle d'un technicien polyvalent.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-techniciens/securite-gaz\">Sécurité gaz</a></li><li><a href=\"/services/formation-techniciens/module-froid\">Module froid</a></li><li><a href=\"/services/formation-techniciens/module-laverie\">Module laverie</a></li><li><a href=\"/services/formation-techniciens/ventilation\">Ventilation et captation</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Peut-on ne suivre que la partie gaz ?</h3><p>Oui : les sous-modules cuisson verticale gaz et cuisson horizontale gaz se suivent séparément, à 1 000 € HT par participant chacun.</p><h3 class=\"question\">Travaillez-vous sur une marque en particulier ?</h3><p>Non. Nous travaillons sur les appareils présents dans votre parc ou chez vos clients, quelle que soit la marque, en nous appuyant sur les notices des fabricants.</p><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Formation cuisson pour techniciens : fours, pianos, friteuses, électrique et gaz",
+   "description": "Module de 4 jours pour techniciens de cuisine professionnelle : fours mixtes et à convection, cuisson horizontale électrique et gaz, friteuses, sauteuses et marmites. Installation, mise en service, diagnostic.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Peut-on ne suivre que la partie gaz ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : les sous-modules cuisson verticale gaz et cuisson horizontale gaz se suivent séparément, à 1 000 € HT par participant chacun."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Travaillez-vous sur une marque en particulier ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Nous travaillons sur les appareils présents dans votre parc ou chez vos clients, quelle que soit la marque, en nous appuyant sur les notices des fabricants."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Formation cuisson pour techniciens : fours, pianos, friteuses, électrique et gaz",
+ "redige": true
 }

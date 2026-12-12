@@ -1,10 +1,39 @@
 {
  "chemin": "/services/formation-techniciens/hygiene-haccp",
  "famille": "service",
- "h1": "Hygiène & HACCP pour Installateurs et Mainteneurs",
- "titre": "Hygiène & HACCP pour Installateurs | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation aux normes d'hygiène et protocoles HACCP pour installateurs et mainteneurs. 2 jours - 500€.",
+ "h1": "Hygiène et HACCP pour les techniciens qui interviennent en cuisine",
+ "titre": "Formation hygiène HACCP pour installateurs et techniciens de maintenance | Cabinet EXKI",
+ "description": "Deux jours pour que les techniciens d'installation et de maintenance interviennent en cuisine sans créer de risque sanitaire : bonnes pratiques, HACCP, traçabilité des interventions.",
  "motsCles": "formation HACCP, hygiène cuisine professionnelle, formation installateur CHR",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>2 jours</p><p>500€</p><h1>Hygiène &amp; HACCP pour Installateurs et Mainteneurs</h1><p>Normes d'hygiène et protocoles HACCP adaptés aux installateurs et mainteneurs d'équipements de cuisine professionnelle.</p></section><section><div class=\"grille\"><div class=\"carte\"><h2>Contenu de la formation</h2><h3>Jour 1 : Fondamentaux hygiène</h3><ul><li>Microbiologie alimentaire</li><li>Réglementation sanitaire</li><li>Bonnes pratiques d'hygiène</li></ul><h3>Jour 2 : HACCP et application pratique</h3><ul><li>Méthode HACCP : les 7 principes</li><li>Application aux interventions techniques</li><li>Documentation et traçabilité</li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>500€</p><p>Formation (2 jours)</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>2 jours (14 heures)</p></li><li><p>10 participants max</p></li><li><p>Attestation HACCP</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · 2 jours</p><h1>Hygiène et HACCP pour les techniciens qui interviennent en cuisine</h1><p>Un technicien qui pose sa caisse à outils sur un plan de travail ou laisse des copeaux dans une chambre froide crée un risque pour son client. Deux jours pour intervenir en cuisine selon les règles d'hygiène.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/service-technician-training-enhanced.webp\" alt=\"Technicien intervenant en cuisine professionnelle\" width=\"1280\" height=\"800\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Techniciens d'installation, de SAV et de maintenance qui interviennent dans des cuisines en activité.</p><p><strong>Prérequis :</strong> aucun.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>comprendre les dangers microbiologiques et la logique HACCP</li><li>appliquer les règles d'hygiène pendant une intervention</li><li>intervenir sur un équipement de froid sans rompre la chaîne du froid</li><li>laisser l'équipement et la zone propres et documenter l'intervention</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Les bases de l'hygiène</h3><ul><li>Micro-organismes et contaminations</li><li>Réglementation sanitaire en restauration</li><li>Bonnes pratiques d'hygiène</li></ul></li><li><h3>Jour 2 · L'intervention technique</h3><ul><li>Les 7 principes HACCP</li><li>Préparer, réaliser et clôturer une intervention en cuisine</li><li>Documentation et traçabilité</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Mises en situation d'intervention dans une cuisine, analyse des risques créés par les gestes techniques.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>2 jours, soit 14 heures</td></tr><tr><th scope=\"row\">Participants</th><td>10 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise</td></tr><tr><th scope=\"row\">Tarif</th><td>500 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Recommandée pour toute nouvelle recrue qui vient d'un autre secteur que la restauration.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-haccp\">Formations HACCP</a></li><li><a href=\"/services/formation-techniciens/module-froid\">Module froid</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Hygiène et HACCP pour les techniciens qui interviennent en cuisine",
+   "description": "Deux jours pour que les techniciens d'installation et de maintenance interviennent en cuisine sans créer de risque sanitaire : bonnes pratiques, HACCP, traçabilité des interventions.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Hygiène et HACCP pour les techniciens qui interviennent en cuisine",
+ "redige": true
 }

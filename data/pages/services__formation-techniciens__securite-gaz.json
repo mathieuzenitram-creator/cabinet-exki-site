@@ -1,10 +1,39 @@
 {
  "chemin": "/services/formation-techniciens/securite-gaz",
  "famille": "service",
- "h1": "Sécurité Gaz et Conformité QUALIGAZ/PG",
- "titre": "Sécurité Gaz et Conformité QUALIGAZ | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation sur la réglementation gaz, les contrôles et les certifications QUALIGAZ. 1 journée - 500€.",
+ "h1": "Sécurité gaz en cuisine professionnelle : règles et contrôles pour les techniciens",
+ "titre": "Formation sécurité gaz cuisine professionnelle pour techniciens | Cabinet EXKI",
+ "description": "Une journée sur les règles applicables aux installations gaz des cuisines professionnelles : raccordements, étanchéité, ventilation, dispositifs de sécurité, mise en service et mise hors service.",
  "motsCles": "formation sécurité gaz, QUALIGAZ, conformité gaz cuisine professionnelle",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>Module d'information</p><p>500€</p><h1>Sécurité Gaz et Conformité QUALIGAZ/PG</h1><p>Réglementation gaz, contrôles et certifications QUALIGAZ. Formation indispensable pour les installations gaz en cuisine professionnelle.</p></section><section><div class=\"grille\"><div class=\"carte\"><h2>Contenu de la formation</h2><ul><li><p>Réglementation gaz applicable (arrêtés ministériels)</p></li><li><p>Certification QUALIGAZ : exigences et procédures</p></li><li><p>Professionnel du Gaz (PG) : qualification et responsabilités</p></li><li><p>Contrôle d'étanchéité et essais réglementaires</p></li><li><p>Ventilation des locaux à risques</p></li><li><p>Dispositifs de sécurité obligatoires</p></li><li><p>Détection de fuites et procédures d'urgence</p></li><li><p>Mise en service et mise hors service</p></li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>500€</p><p>Formation (1 journée)</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>1 jour (7 heures)</p></li><li><p>8 participants max</p></li><li><p>Attestation de formation</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · 1 jour</p><h1>Sécurité gaz en cuisine professionnelle : règles et contrôles pour les techniciens</h1><p>Une intervention sur un appareil gaz engage la responsabilité du technicien et de son entreprise. Une journée pour revoir les règles, les contrôles et les bons réflexes avant, pendant et après l'intervention.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/cuisson-inox.webp\" alt=\"Ligne de cuisson inox avec appareils gaz sous hotte\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Techniciens qui installent, mettent en service ou dépannent des appareils de cuisson gaz dans les restaurants et les collectivités.</p><p><strong>Prérequis :</strong> pratique des appareils de cuisson ; le module cuisson est recommandé.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>situer les textes applicables aux installations gaz dans les établissements recevant du public</li><li>réaliser un contrôle d'étanchéité et les essais avant mise en service</li><li>vérifier la ventilation du local et l'évacuation des produits de combustion</li><li>contrôler les dispositifs de sécurité des appareils</li><li>appliquer la conduite à tenir en cas de fuite</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Matin · Cadre et contrôles</h3><ul><li>Règles applicables aux installations gaz en ERP</li><li>Responsabilités de l'installateur et de l'exploitant</li><li>Contrôle d'étanchéité, essais, mise en service et mise hors service</li></ul></li><li><h3>Après-midi · Sécurité au quotidien</h3><ul><li>Ventilation des locaux et amenée d'air</li><li>Sécurités des appareils : thermocouples, électrovannes, coupure générale</li><li>Détection de fuite et procédure d'urgence</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Démonstrations et exercices de contrôle sur une installation réelle ou un banc d'essai, à partir de cas d'intervention rapportés par les participants.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>1 jour, soit 7 heures</td></tr><tr><th scope=\"row\">Participants</th><td>8 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise ou site équipé</td></tr><tr><th scope=\"row\">Tarif</th><td>500 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Cette journée ne vaut pas qualification professionnelle gaz ; elle prépare les techniciens aux exigences de terrain et aux contrôles.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-techniciens/module-cuisson\">Module cuisson</a></li><li><a href=\"/services/formation-techniciens/ventilation\">Ventilation et captation</a></li><li><a href=\"/services/formation-techniciens/securite-incendie\">Sécurité incendie ERP</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Sécurité gaz en cuisine professionnelle : règles et contrôles pour les techniciens",
+   "description": "Une journée sur les règles applicables aux installations gaz des cuisines professionnelles : raccordements, étanchéité, ventilation, dispositifs de sécurité, mise en service et mise hors service.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Sécurité gaz en cuisine professionnelle : règles et contrôles pour les techniciens",
+ "redige": true
 }

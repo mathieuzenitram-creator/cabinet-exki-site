@@ -1,10 +1,39 @@
 {
  "chemin": "/services/formation-techniciens/conformite-electrique",
  "famille": "service",
- "h1": "Installation et Conformité Électrique",
- "titre": "Installation et Conformité Électrique | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation sur les normes et bonnes pratiques pour les installations électriques en cuisine professionnelle. 1 journée - 500€.",
+ "h1": "Installation électrique en cuisine professionnelle : conformité et contrôles",
+ "titre": "Formation conformité électrique cuisine professionnelle NF C 15-100 | Cabinet EXKI",
+ "description": "Une journée sur l'installation électrique des cuisines professionnelles : NF C 15-100, protections, mise à la terre, indices de protection, contrôle d'une installation existante.",
  "motsCles": "formation conformité électrique cuisine, normes électriques CHR, installation électrique professionnelle",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>Module d'information</p><p>500€</p><h1>Installation et Conformité Électrique</h1><p>Normes et bonnes pratiques pour les installations électriques en cuisine professionnelle. Formation essentielle pour garantir la sécurité des installations.</p></section><section><div class=\"grille\"><div class=\"carte\"><h2>Contenu de la formation</h2><ul><li><p>Normes NF C 15-100 applicables aux cuisines professionnelles</p></li><li><p>Classification des zones et indices de protection IP</p></li><li><p>Dimensionnement des circuits et protections</p></li><li><p>Mise à la terre et liaisons équipotentielles</p></li><li><p>Contrôle des installations existantes</p></li><li><p>Vérifications réglementaires obligatoires</p></li><li><p>Lecture de schémas électriques</p></li><li><p>Cas pratiques et exercices</p></li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>500€</p><p>Formation (1 journée)</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>1 jour (7 heures)</p></li><li><p>8 participants max</p></li><li><p>Attestation de formation</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · 1 jour</p><h1>Installation électrique en cuisine professionnelle : conformité et contrôles</h1><p>Puissances élevées, eau, graisse, chaleur : la cuisine professionnelle met l'installation électrique à rude épreuve. Une journée pour raccorder juste et repérer ce qui ne l'est pas.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/service-technician-training-enhanced.webp\" alt=\"Technicien intervenant en cuisine professionnelle\" width=\"1280\" height=\"800\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Techniciens d'installation et de SAV qui raccordent des équipements de cuisine, chargés d'affaires qui valident les besoins électriques d'un projet.</p><p><strong>Prérequis :</strong> bases d'électricité et habilitation électrique adaptée aux travaux réalisés (norme NF C 18-510).</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>appliquer les règles de la NF C 15-100 à une cuisine professionnelle</li><li>dimensionner circuits et protections d'un équipement</li><li>vérifier mise à la terre et liaisons équipotentielles</li><li>choisir le matériel selon les indices de protection des zones humides</li><li>contrôler une installation existante avant raccordement</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Matin · Règles et dimensionnement</h3><ul><li>NF C 15-100 appliquée aux cuisines</li><li>Protections, sections, sélectivité</li><li>Indices de protection et zones de lavage</li></ul></li><li><h3>Après-midi · Contrôle et cas pratiques</h3><ul><li>Mise à la terre, liaisons équipotentielles</li><li>Lecture de schémas</li><li>Contrôle d'une installation existante, cas pratiques</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Exercices de dimensionnement à partir de projets réels et contrôle d'installation sur site.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>1 jour, soit 7 heures</td></tr><tr><th scope=\"row\">Participants</th><td>8 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise</td></tr><tr><th scope=\"row\">Tarif</th><td>500 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM et cas pratiques</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Cette journée ne remplace pas la formation à l'habilitation électrique, qui reste délivrée par l'employeur après une formation dédiée.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-techniciens/module-cuisson\">Module cuisson</a></li><li><a href=\"/services/formation-techniciens/module-froid\">Module froid</a></li><li><a href=\"/services/formation-maintenance/electricite-appliquee\">Électricité appliquée (maintenance)</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Installation électrique en cuisine professionnelle : conformité et contrôles",
+   "description": "Une journée sur l'installation électrique des cuisines professionnelles : NF C 15-100, protections, mise à la terre, indices de protection, contrôle d'une installation existante.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Installation électrique en cuisine professionnelle : conformité et contrôles",
+ "redige": true
 }

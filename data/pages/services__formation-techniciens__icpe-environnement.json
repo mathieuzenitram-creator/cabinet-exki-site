@@ -1,10 +1,39 @@
 {
  "chemin": "/services/formation-techniciens/icpe-environnement",
  "famille": "service",
- "h1": "ICPE & Gestion Environnementale des Rejets d'Air",
- "titre": "ICPE & Gestion Environnementale | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation sur la réglementation ICPE et la gestion environnementale des rejets d'air. 1 journée - 500€.",
+ "h1": "ICPE et rejets atmosphériques : les obligations des grandes cuisines",
+ "titre": "Formation ICPE et rejets d'air pour cuisines centrales | Cabinet EXKI",
+ "description": "Une journée sur la réglementation des installations classées appliquée aux cuisines centrales et aux unités de production : classement, rejets, odeurs, filtration, contrôles.",
  "motsCles": "formation ICPE, gestion environnementale, rejets air cuisine professionnelle",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>Module d'information</p><p>500€</p><h1>ICPE &amp; Gestion Environnementale des Rejets d'Air</h1><p>Réglementation ICPE et gestion environnementale des rejets atmosphériques. Maîtrisez vos obligations environnementales.</p></section><section><div class=\"grille\"><div class=\"carte\"><h2>Contenu de la formation</h2><ul><li><p>Nomenclature ICPE et seuils de classement</p></li><li><p>Régimes de déclaration, enregistrement, autorisation</p></li><li><p>Rejets atmosphériques : normes et limites</p></li><li><p>Traitement des odeurs et fumées</p></li><li><p>Systèmes de filtration et abattement</p></li><li><p>Mesures et contrôles périodiques</p></li><li><p>Déclaration des émissions polluantes</p></li><li><p>Bonnes pratiques environnementales</p></li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>500€</p><p>Formation (1 journée)</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>1 jour (7 heures)</p></li><li><p>8 participants max</p></li><li><p>Attestation de formation</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · 1 jour</p><h1>ICPE et rejets atmosphériques : les obligations des grandes cuisines</h1><p>Une cuisine centrale ou une unité de production alimentaire peut relever des installations classées pour la protection de l'environnement. Une journée pour savoir si c'est le cas, et ce que cela implique.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/realisation-self.webp\" alt=\"Modélisation 3D d'une salle de restauration collective\" width=\"1200\" height=\"899\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Responsables techniques et chargés d'affaires intervenant sur des cuisines centrales, des unités de production et des laboratoires.</p><p><strong>Prérequis :</strong> aucun.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>situer une activité dans la nomenclature des installations classées</li><li>distinguer déclaration, enregistrement et autorisation</li><li>connaître les exigences sur les rejets d'air et les odeurs</li><li>choisir des solutions de filtration et de traitement</li><li>organiser les contrôles périodiques</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Matin · Le cadre</h3><ul><li>Nomenclature et seuils de classement</li><li>Régimes de déclaration, enregistrement, autorisation</li><li>Obligations de l'exploitant</li></ul></li><li><h3>Après-midi · Rejets et solutions</h3><ul><li>Rejets atmosphériques et nuisances olfactives</li><li>Filtration, abattement, traitement des fumées</li><li>Mesures, contrôles, déclarations</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Études de cas de cuisines centrales et d'unités de production.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>1 jour, soit 7 heures</td></tr><tr><th scope=\"row\">Participants</th><td>8 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise ou en salle</td></tr><tr><th scope=\"row\">Tarif</th><td>500 € HT par participant</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Utile aussi en amont d'un projet de cuisine centrale, en lien avec notre bureau d'études.</p><ul class=\"colonnes\"><li><a href=\"/services/conception-cuisine-professionnelle\">Conception de cuisine</a></li><li><a href=\"/services/formation-techniciens/ventilation\">Ventilation et captation</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "ICPE et rejets atmosphériques : les obligations des grandes cuisines",
+   "description": "Une journée sur la réglementation des installations classées appliquée aux cuisines centrales et aux unités de production : classement, rejets, odeurs, filtration, contrôles.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "ICPE et rejets atmosphériques : les obligations des grandes cuisines",
+ "redige": true
 }

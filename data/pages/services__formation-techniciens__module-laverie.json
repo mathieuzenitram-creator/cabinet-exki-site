@@ -1,10 +1,47 @@
 {
  "chemin": "/services/formation-techniciens/module-laverie",
  "famille": "service",
- "h1": "Module LAVERIE",
- "titre": "Module LAVERIE | Formation Cuisine Pro | Cabinet EXKI",
- "description": "Formation complète sur les équipements de laverie professionnelle : frontales, capot, convoyeurs. 3 jours - 3 000€.",
+ "h1": "Formation laverie pour techniciens : lave-vaisselle frontaux, à capot et à convoyeur",
+ "titre": "Formation technicien lave-vaisselle professionnel et laverie | Cabinet EXKI",
+ "description": "Module de 3 jours pour techniciens : lave-vaisselle frontaux et à capot, laveuses de batterie et à granules, machines à avancement automatique et convoyeur. Lavage, dosage, traitement d'eau, diagnostic.",
  "motsCles": "formation laverie professionnelle, lave-vaisselle professionnel, formation technicien laverie",
- "html": "<section><a href=\"/services/formation-techniciens\">Retour à la formation</a><p>3 jours</p><p>3 000€</p><h1>Module LAVERIE</h1><p>Expertise sur les équipements de laverie professionnelle : machines frontales, à capot, tunnels de lavage et systèmes automatisés.</p></section><section><h2>Sous-modules disponibles</h2><div class=\"grille\"><div class=\"carte\"><p>1 000€</p><h3>Machines frontales et capot</h3><p>Lave-vaisselle à capot, machines frontales professionnelles</p></div><div class=\"carte\"><p>1 000€</p><h3>Batterie et Granules</h3><p>Machines à laver les batteries, équipements pour granules</p></div><div class=\"carte\"><p>1 000€</p><h3>Avancement automatique et convoyeur</h3><p>Tunnels de lavage, systèmes à convoyeur, automatismes</p></div></div><div class=\"grille\"><div class=\"carte\"><h2>Programme de formation</h2><h3>Jour 1 : Fondamentaux et machines frontales</h3><ul><li>Principes de lavage professionnel</li><li>Machines frontales</li><li>Dosage et produits lessiviels</li></ul><h3>Jour 2 : Machines à capot et batteries</h3><ul><li>Lave-vaisselle à capot</li><li>Machines pour batteries</li><li>Maintenance préventive</li></ul><h3>Jour 3 : Systèmes automatisés</h3><ul><li>Tunnels de lavage</li><li>Convoyeurs et automatismes</li><li>Diagnostic et dépannage</li></ul></div><div class=\"carte\"><div class=\"carte\"><h3>Tarification</h3><p>3 000€</p><p>Module complet (3 jours)</p><p>Sous-modules à la carte : 1 000€ chacun</p><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un devis</a></a></div><div class=\"carte\"><h3>Informations pratiques</h3><ul><li><p>3 jours (21 heures)</p></li><li><p>6 participants max</p></li><li><p>Formation pratique</p></li></ul></div><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></div></div></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/formation-techniciens\">Formation techniciens</a> · Module 3 jours</p><h1>Formation laverie pour techniciens : lave-vaisselle frontaux, à capot et à convoyeur</h1><p>Une laverie en panne arrête un service aussi sûrement qu'un four. Trois jours pour comprendre le lavage professionnel, du lave-vaisselle frontal au tunnel à convoyeur, et pour diagnostiquer vite.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander le programme et un devis</a> <a href=\"#programme\">Voir le programme</a></p></div><img src=\"/img/realisation-self.webp\" alt=\"Modélisation 3D d'une salle de self\" width=\"1200\" height=\"899\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Techniciens d'installation et de SAV, techniciens de maintenance des cuisines centrales et des grandes structures de restauration collective.</p><p><strong>Prérequis :</strong> bases d'électricité et d'hydraulique.</p></section><section><div class=\"titre-section\"><h2>Objectifs</h2></div><p>À l'issue de la formation, les participants savent :</p><ul><li>expliquer les paramètres d'un lavage réussi : température, action mécanique, produit, temps</li><li>régler dosage des produits et température de rinçage</li><li>entretenir et dépanner lave-vaisselle frontaux et à capot</li><li>intervenir sur les laveuses de batterie et les machines à granules</li><li>diagnostiquer une machine à avancement automatique ou à convoyeur</li></ul></section><section id=\"programme\"><div class=\"titre-section\"><h2>Programme</h2></div><ol class=\"programme\"><li><h3>Jour 1 · Principes et machines frontales</h3><ul><li>Principes du lavage professionnel</li><li>Machines frontales : cycle, surchauffeur, pompes</li><li>Doseurs et produits lessiviels</li></ul></li><li><h3>Jour 2 · Machines à capot et batterie</h3><ul><li>Lave-vaisselle à capot</li><li>Laveuses de batterie et à granules</li><li>Traitement de l'eau et maintenance préventive</li></ul></li><li><h3>Jour 3 · Machines automatiques</h3><ul><li>Avancement automatique et convoyeurs</li><li>Automatismes, sécurités, capteurs</li><li>Diagnostic et dépannage sur cas réels</li></ul></li></ol></section><section><div class=\"titre-section\"><h2>Méthode</h2></div><p>Les participants démontent, contrôlent et remontent les organes principaux sur machine. Trois sous-modules d'une journée peuvent être suivis séparément : frontales et capot, batterie et granules, avancement automatique et convoyeur.</p></section><section><div class=\"titre-section\"><h2>Modalités</h2></div><table class=\"modalites\"><tbody><tr><th scope=\"row\">Durée</th><td>3 jours, soit 21 heures</td></tr><tr><th scope=\"row\">Participants</th><td>6 au maximum</td></tr><tr><th scope=\"row\">Lieu</th><td>Intra-entreprise ou site équipé</td></tr><tr><th scope=\"row\">Tarif</th><td>3 000 € HT par participant pour le module complet ; 1 000 € HT par participant et par sous-module</td></tr><tr><th scope=\"row\">Évaluation</th><td>QCM avant et après, exercices sur machine</td></tr><tr><th scope=\"row\">Validation</th><td>Attestation de fin de formation</td></tr></tbody></table><p>Formation finançable par l'OPCO de votre entreprise : nous fournissons programme, convention et documents de fin de formation. Pensez à déposer la demande avant la session.</p></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Le module traitement des eaux approfondit l'adoucissement et l'osmose, déterminants pour la durée de vie des laveries.</p><ul class=\"colonnes\"><li><a href=\"/services/formation-techniciens/traitement-eaux\">Traitement des eaux</a></li><li><a href=\"/services/formation-techniciens/module-froid\">Module froid</a></li><li><a href=\"/services/formation-techniciens/module-cuisson\">Module cuisson</a></li><li><a href=\"/services/formation-techniciens/module-buanderie\">Module buanderie</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Les tunnels de lavage sont-ils couverts ?</h3><p>Oui, dans le sous-module avancement automatique et convoyeur, consacré aux machines des cuisines centrales et des grandes collectivités.</p><h3 class=\"question\">La formation est-elle finançable ?</h3><p>Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Course",
+   "name": "Formation laverie pour techniciens : lave-vaisselle frontaux, à capot et à convoyeur",
+   "description": "Module de 3 jours pour techniciens : lave-vaisselle frontaux et à capot, laveuses de batterie et à granules, machines à avancement automatique et convoyeur. Lavage, dosage, traitement d'eau, diagnostic.",
+   "inLanguage": "fr",
+   "provider": {
+    "@type": "Organization",
+    "name": "Cabinet EXKI",
+    "sameAs": "https://cabinet-exki.com"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Les tunnels de lavage sont-ils couverts ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, dans le sous-module avancement automatique et convoyeur, consacré aux machines des cuisines centrales et des grandes collectivités."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La formation est-elle finançable ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, par l'OPCO de votre entreprise. Nous fournissons le programme, la convention et les documents de fin de formation."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Formation laverie pour techniciens : lave-vaisselle frontaux, à capot et à convoyeur",
+ "redige": true
 }
