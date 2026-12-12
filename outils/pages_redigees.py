@@ -867,6 +867,119 @@ PAGES['services__formation-haccp'] = dict(
 """))
 
 
+# ================================================================== Grandes pages services
+_q = [("Travaillez-vous avec notre architecte ?", "Oui, c'est le cas le plus fréquent. Nous concevons la partie cuisine et laverie, et transmettons à l'architecte et aux bureaux d'études fluides les plans, les besoins en réservations et les puissances à prévoir."),
+      ("Quels logiciels utilisez-vous ?", "Les plans d'implantation sont réalisés sous AutoCAD, au format DWG, réutilisable par l'architecte et les entreprises. Les vues 3D servent à valider l'aménagement avec les équipes avant les travaux."),
+      ("Choisissez-vous les équipements ?", "Nous rédigeons les spécifications de chaque équipement à partir de vos besoins de production et nous comparons les offres des fournisseurs. Nous ne vendons pas de matériel : le choix final vous revient."),
+      ("Intervenez-vous aussi pour les marchés publics ?", "Oui. Pour une collectivité, la conception débouche sur le cahier des clauses techniques et l'analyse des offres : voir notre page marchés publics."),
+      ("Combien coûte une étude de conception ?", "Le prix dépend de la taille de la cuisine, du nombre de phases et du suivi demandé. Nous établissons un devis après un premier échange et, si possible, une visite.")]
+_fh, _fs = faq(_q)
+PAGES['services__conception-cuisine-professionnelle'] = dict(
+    h1="Conception de cuisine professionnelle : plans, implantation et suivi",
+    titre="Bureau d'études cuisine professionnelle : conception, plans 2D et 3D | Cabinet EXKI",
+    description="Bureau d'études cuisine professionnelle pour restaurants, hôtels, collectivités et cuisines centrales : programme, plans d'implantation sous AutoCAD, vues 3D, spécifications des équipements, besoins en fluides, suivi jusqu'à la réception.",
+    ariane="Conception de cuisine", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Bureau d'études cuisine et laverie</p>
+<h1>Conception de cuisine professionnelle : plans, implantation et suivi</h1>
+<p>Une cuisine bien conçue se voit à l'usage : des déplacements courts, des flux qui ne se croisent pas, un matériel dimensionné sur la production réelle. Nous concevons cuisines et laveries pour les restaurants, hôtels, collectivités et cuisines centrales, du programme à la réception des travaux.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a> <a href="#deroule">Voir le déroulé</a></p></div>
+<img src="/img/conception-plan-implantation.webp" alt="Plan d'implantation repéré d'un espace de restauration avec corners et buffets" width="1407" height="695" fetchpriority="high"></section>
+
+<section id="deroule"><div class="titre-section"><h2>Le déroulé d'une étude</h2></div>
+<ol class="etapes">
+<li><h3>Programme</h3><p>Carte ou menus, nombre de couverts ou de repas, mode de production et de liaison, organisation des équipes, contraintes du bâtiment et budget.</p></li>
+<li><h3>Implantation</h3><p>Zonage et marche en avant, plans 2D cotés sous AutoCAD, positions des équipements, circulations du personnel, des denrées, de la vaisselle et des déchets.</p></li>
+<li><h3>Validation</h3><p>Vues 3D pour faire valider l'aménagement par les utilisateurs, ajustements, puis plans de réservations et tableau des besoins en fluides.</p></li>
+<li><h3>Consultation et suivi</h3><p>Spécifications des équipements, analyse des offres, réunions de chantier, réception et levée des réserves.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Ce que nous livrons</h2></div>
+<ul>
+<li>Le programme fonctionnel validé avec vous.</li>
+<li>Les plans d'implantation au format DWG, cotés et repérés.</li>
+<li>Des vues 3D de l'aménagement.</li>
+<li>La liste des équipements avec leurs spécifications.</li>
+<li>Le tableau des fluides : puissances électriques, gaz, eau froide et chaude, évacuations, extraction, pour l'architecte et les bureaux d'études.</li>
+<li>Selon la mission : le cahier des charges des équipements, l'analyse des offres, les comptes rendus de chantier et le procès-verbal de réception.</li>
+</ul>
+<figure><img src="/img/conception-projet-3d.webp" alt="Vue 3D d'un espace de restauration avec salle, comptoirs et lignes de service" width="1600" height="1199" loading="lazy" decoding="async"><figcaption>Vue 3D produite pour valider l'aménagement d'un espace de restauration avec ses utilisateurs.</figcaption></figure></section>
+
+<section><div class="titre-section"><h2>Restauration collective</h2></div>
+<p>Cuisines scolaires, hospitalières, d'EHPAD, cuisines centrales et restaurants d'entreprise ont leurs propres contraintes : volumes, liaison chaude ou froide, nombre de satellites, refroidissement rapide, plats témoins, nettoyabilité des locaux et du matériel, budget public. Nous dimensionnons chaque zone (réception, stockage, préparation, cuisson, conditionnement, expédition, laverie) sur la production réelle et ses évolutions prévisibles, en pensant dès le départ à la maintenance.</p>
+<p>Pour les maîtres d'ouvrage publics, l'étude se prolonge par la rédaction des pièces techniques du marché et l'analyse des offres : voir <a href="/services/marches-publics">marchés publics</a>.</p></section>
+
+<section><div class="titre-section"><h2>Restaurants et hôtels</h2></div>
+<p>En restauration commerciale, la surface est rare et chère. L'implantation part de la carte : chaque poste est placé pour limiter les pas, faciliter le coup de feu et garder la cuisine propre. En hôtellerie, il faut articuler cuisine principale, petit-déjeuner, banquets, room service et bar.</p>
+<p>Nous intervenons aussi en salle : corners de cuisson, buffets, comptoirs, avec le même souci des flux et de l'entretien.</p>
+<figure><img src="/img/realisation-corner-cuisson.webp" alt="Rendu 3D d'un corner de cuisson vitré avec rôtissoire et bacs gastronormes" width="1448" height="1086" loading="lazy" decoding="async"><figcaption>Corner de cuisson en salle : rendu réalisé pour valider matériaux et implantation.</figcaption></figure></section>
+
+<section><div class="titre-section"><h2>Les erreurs que la conception évite</h2></div>
+<div class="grille">
+<div class="carte"><h3>Des flux qui se croisent</h3><p>Propre et sale, cru et cuit, livraisons et service : un croisement non prévu se paie à chaque service et lors des contrôles.</p></div>
+<div class="carte"><h3>Un matériel mal dimensionné</h3><p>Trop petit, il bride la production ; trop grand, il coûte à l'achat, en énergie et en maintenance.</p></div>
+<div class="carte"><h3>Des fluides oubliés</h3><p>Puissance électrique, évacuations, extraction : découverts en cours de chantier, ils retardent l'ouverture et font déraper le budget.</p></div>
+<div class="carte"><h3>Une cuisine difficile à entretenir</h3><p>Recoins, matériel collé aux murs, accès impossibles aux groupes froids : la maintenance se prépare dès le plan.</p></div>
+</div></section>
+{_fh}
+"""))
+
+_q = [("Combien de temps dure un audit ?", "Une demi-journée à deux jours sur site selon la taille de la cuisine et le nombre d'équipements, puis une à deux semaines pour l'analyse et le rapport."),
+      ("Faut-il fermer la cuisine pendant l'audit ?", "Non. Nous observons la cuisine en fonctionnement et programmons les vérifications plus poussées (locaux techniques, groupes froids, tableaux électriques) hors service."),
+      ("Vendez-vous le matériel que vous recommandez ?", "Non. Le rapport chiffre les remplacements sur la base de prix de marché ; vous consultez ensuite les fournisseurs de votre choix, avec notre aide si vous le souhaitez."),
+      ("Que coûte un audit ?", "Un premier diagnostic démarre à 490 € HT ; un audit complet avec rapport détaillé à partir de 1 490 € HT. Le devis précise le périmètre après un premier échange."),
+      ("Le rapport sert-il à négocier une reprise ?", "Oui. Pour une reprise de fonds, l'état réel du matériel et le coût des remplacements à prévoir sont des arguments concrets dans la négociation du prix.")]
+_fh, _fs = faq(_q)
+PAGES['services__audit-equipements'] = dict(
+    h1="Audit des équipements de cuisine professionnelle",
+    titre="Audit équipements cuisine professionnelle : état, conformité, plan d'investissement | Cabinet EXKI",
+    description="Audit des équipements de cuisine et de laverie pour restaurants, hôtels et collectivités : inventaire, état, conformité, consommation, maintenance, plan d'investissement chiffré sur trois à cinq ans.",
+    ariane="Audit des équipements", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Conseil et audit</p>
+<h1>Audit des équipements de cuisine professionnelle</h1>
+<p>Pannes à répétition, contrat de maintenance qui coûte cher, matériel vieillissant, reprise d'un établissement, budget de renouvellement à préparer : l'audit vous dit ce qu'il faut réparer, remplacer ou garder, dans quel ordre et pour quel budget.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Programmer un audit</a> <a href="#offres">Voir les situations</a></p></div>
+<img src="/img/cuisson-inox.webp" alt="Ligne de cuisson inox sous hotte" width="1000" height="750" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Ce que nous examinons</h2></div>
+<table class="modalites"><tbody>
+<tr><th scope="row">Inventaire</th><td>Chaque appareil : marque, modèle, numéro de série, année, puissance, emplacement</td></tr>
+<tr><th scope="row">État</th><td>Usure, corrosion, joints, isolation, régulation, historique des pannes</td></tr>
+<tr><th scope="row">Conformité</th><td>Sécurité électrique et gaz, extraction, hygiène des surfaces, fluides frigorigènes</td></tr>
+<tr><th scope="row">Consommation</th><td>Puissances installées, temps de fonctionnement, postes qui dérivent</td></tr>
+<tr><th scope="row">Organisation</th><td>Marche en avant, flux, adéquation du matériel au volume produit</td></tr>
+<tr><th scope="row">Maintenance</th><td>Contrat en place, visites réalisées, délais d'intervention, pièces remplacées</td></tr>
+</tbody></table></section>
+
+<section><div class="titre-section"><h2>Ce que vous recevez</h2></div>
+<ul>
+<li>L'inventaire complet du parc, exploitable dans un tableur ou une GMAO.</li>
+<li>Une fiche par équipement critique, avec photos et constats.</li>
+<li>Les non-conformités classées par urgence.</li>
+<li>Un plan d'investissement sur trois à cinq ans, chiffré année par année.</li>
+<li>Des recommandations sur le contrat de maintenance.</li>
+</ul></section>
+
+<section id="offres"><div class="titre-section"><h2>Selon votre situation</h2></div>
+<div class="grille">
+<a href="/services/audit-equipements/starter-pack"><h3>Ouvrir un restaurant</h3><p>Vérifier un local avant de signer, dimensionner le matériel, accompagner jusqu'à l'ouverture.</p></a>
+<a href="/services/audit-equipements/reprise-restaurant"><h3>Reprendre un établissement</h3><p>État réel du matériel, mises aux normes et remplacements à prévoir, avant la signature.</p></a>
+<a href="/services/audit-equipements/evolution-cuisine"><h3>Faire évoluer une cuisine</h3><p>Nouvelle carte, hausse de production, extension ou mise aux normes, en restaurant comme en collectivité.</p></a>
+<a href="/services/audit-equipements/renouvellement-equipements"><h3>Planifier le renouvellement</h3><p>Audit de vétusté et plan pluriannuel pour les collectivités et les groupes.</p></a>
+<a href="/services/audit-equipements/bilan-energetique"><h3>Bilan énergétique</h3><p>Mesurer les consommations, repérer les dérives, chiffrer les actions.</p></a>
+<a href="/services/audit-equipements/franchise"><h3>Développer une franchise</h3><p>Standardiser le parc d'équipements et le guide d'implantation du réseau.</p></a>
+</div></section>
+
+<section><div class="titre-section"><h2>Réparer ou remplacer</h2></div>
+<p>Le prix d'achat n'est qu'une partie du coût d'un équipement : l'énergie, l'eau, la maintenance et les pannes pèsent souvent davantage sur sa durée de vie. Pour chaque appareil critique, nous comparons le coût de la réparation et des années d'exploitation restantes avec celui d'un appareil neuf, en tenant compte de l'âge, de la disponibilité des pièces, des réparations récentes, de la consommation et de la conformité.</p>
+<p>Pour le détail de la méthode, voir notre <a href="/actualites/audit-equipements-cuisine-professionnelle-guide">guide de l'audit des équipements</a>.</p></section>
+
+<!--niveaux-->
+{_fh}
+"""))
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:
