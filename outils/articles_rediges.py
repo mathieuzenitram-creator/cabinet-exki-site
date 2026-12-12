@@ -60,7 +60,7 @@ A['audit-energetique-cuisine-economies'] = dict(
 
 # ------------------------------------------------------------------
 A['digitalisation-restauration-roi'] = dict(
-    cat='Digitalisation', auteur='Christophe SAÏS', lecture=6,
+    cat='Digitalisation', auteur='Mathieu MARTINEZ', lecture=6,
     h1="Digitalisation en restauration : comment calculer vous-même le retour sur investissement",
     titre="Digitalisation restauration : calculer le retour sur investissement | Cabinet EXKI",
     description="Méthode pour estimer le retour sur investissement d'une GMAO ou d'un outil de traçabilité en restauration : coûts à compter, gains mesurables, exemple de calcul à adapter.",
@@ -356,7 +356,7 @@ A['ouvrir-restaurant-guide-technique-financier'] = dict(
 
 # ------------------------------------------------------------------
 A['gmao-sur-mesure-restauration-multi-sites'] = dict(
-    cat='Digitalisation', auteur='Christophe SAÏS', lecture=7,
+    cat='Digitalisation', auteur='Mathieu MARTINEZ', lecture=7,
     h1="Maintenance cuisine : du mode « pompier » au pilotage",
     titre="GMAO restauration multi-sites : passer du dépannage au pilotage | Cabinet EXKI",
     description="Pourquoi les GMAO génériques échouent souvent en restauration, et comment un audit terrain du parc permet de construire un suivi de maintenance utile pour un groupe multi-sites.",

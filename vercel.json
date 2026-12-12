@@ -141,6 +141,11 @@
       "permanent": true
     },
     {
+      "source": "/services/formation-haccp/hygiene-alimentaire",
+      "destination": "/services/formation-haccp",
+      "permanent": true
+    },
+    {
       "source": "/references/restaurant-le-gourmet",
       "destination": "/references",
       "permanent": true
@@ -1282,12 +1287,12 @@
     },
     {
       "source": "/en/services/formation-haccp/hygiene-alimentaire",
-      "destination": "/services/formation-haccp/hygiene-alimentaire",
+      "destination": "/services/formation-haccp",
       "permanent": true
     },
     {
       "source": "/ru/services/formation-haccp/hygiene-alimentaire",
-      "destination": "/services/formation-haccp/hygiene-alimentaire",
+      "destination": "/services/formation-haccp",
       "permanent": true
     },
     {

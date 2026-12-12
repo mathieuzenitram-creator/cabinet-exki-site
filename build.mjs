@@ -235,6 +235,7 @@ ${suite}`;
 // --- Signature des articles ---------------------------------------------------
 const AUTEURS = {
   'eric portier': { nom: 'Eric Portier', role: 'Président et cofondateur, spécialiste des équipements de cuisine professionnelle', photo: '/img/team-eric.webp' },
+  'mathieu martinez': { nom: 'Mathieu Martinez', role: 'Consultant digitalisation, logiciels de maintenance et marchés publics', photo: '/img/team-mathieu.webp' },
   'christophe saïs': { nom: 'Christophe Saïs', role: 'Directeur technique et cofondateur, ingénieur maintenance', photo: '/img/team-christophe.webp' },
 };
 const MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];

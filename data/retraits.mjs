@@ -32,10 +32,16 @@ export const pagesHotellerie = [
   '/services/formation-hotellerie/technologies-hotelieres',
 ];
 
-export const cibleRetrait = (chemin) => (pagesHotellerie.includes(chemin) ? '/services/formation' : '/references');
+// Formation hygiène alimentaire 14 h : retirée en attendant de confirmer
+// l'enregistrement de l'organisme auprès de la DRAAF (décision du 12/12/2026).
+export const pagesFormationSuspendues = ['/services/formation-haccp/hygiene-alimentaire'];
+
+export const cibleRetrait = (chemin) => (pagesHotellerie.includes(chemin) ? '/services/formation'
+  : pagesFormationSuspendues.includes(chemin) ? '/services/formation-haccp' : '/references');
 
 export const pagesRetirees = [
   ...pagesHotellerie,
+  ...pagesFormationSuspendues,
   '/references/restaurant-le-gourmet',
   '/references/brasserie-express',
   '/references/hotel-le-palace',

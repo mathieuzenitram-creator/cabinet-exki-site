@@ -137,7 +137,7 @@ PAGES['services__formation'] = dict(
 <div class="grille">
 <a href="/services/formation-techniciens"><h3>Techniciens de cuisine professionnelle</h3><p>Pour les installateurs et services après-vente : froid, cuisson, laverie, buanderie, puis sécurité gaz, électricité, ventilation, traitement de l'eau. Modules de 1 à 4 jours.</p></a>
 <a href="/services/formation-maintenance-generaliste"><h3>Maintenance multi-technique</h3><p>Pour les agents techniques des collectivités, hôpitaux, hôtels et grandes surfaces : électricité, hydraulique, thermique, froid, cuisson, méthode de diagnostic. Onze modules de 2 jours.</p></a>
-<a href="/services/formation-haccp"><h3>HACCP et hygiène alimentaire</h3><p>Pour les équipes de cuisine : hygiène de base, méthode HACCP, plan de maîtrise sanitaire, allergènes, traçabilité, jusqu'à la formation de formateurs internes. Modules de 1 à 3 jours.</p></a>
+<a href="/services/formation-haccp"><h3>HACCP et hygiène alimentaire</h3><p>Pour les équipes de cuisine : méthode HACCP, plan de maîtrise sanitaire, allergènes, traçabilité, jusqu'à la formation de formateurs internes. Modules de 1 à 3 jours.</p></a>
 <a href="/services/formation-hotellerie/initiation-cuisine-pro"><h3>Initiation à la cuisine professionnelle</h3><p>Programme de quatre jours pour les élèves de lycée professionnel : poste de travail, hygiène, matériel, premières techniques.</p></a>
 </div></section>
 
@@ -206,12 +206,12 @@ fiche('services__formation-techniciens__module-froid',
                ("Jour 4 · Refroidissement rapide et pousse", ["Cellules de refroidissement et de surgélation : cycles, sondes à cœur", "Armoires de pousse contrôlée et fermenteurs", "Cas pratiques de synthèse et QCM final"])],
     methode="<p>Chaque journée alterne apports techniques et exercices sur des équipements en fonctionnement, dans vos locaux ou sur un site équipé. Les pannes travaillées sont celles que vos techniciens rencontrent : nous les recensons avec vous avant la session. Le module peut aussi être pris par sous-module d'une journée.</p>",
     modalites=[("Durée", "4 jours, soit 28 heures"), ("Participants", "6 au maximum"), ("Lieu", "Intra-entreprise, sur vos équipements ou sur un site équipé"),
-               ("Tarif", "4 000 € HT le module complet ; 1 000 € HT par sous-module d'une journée"),
+               ("Tarif", "4 000 € HT par participant pour le module complet ; 1 000 € HT par participant et par sous-module d'une journée"),
                ("Évaluation", "QCM avant et après, exercices de diagnostic sur équipement"), ("Validation", "Attestation de fin de formation")],
     apres="Ce module ne délivre pas l'attestation d'aptitude à la manipulation des fluides frigorigènes, qui passe par un examen auprès d'un organisme évaluateur certifié. Il se complète avec les modules cuisson et laverie pour former un technicien polyvalent.",
     liens=[("/services/formation-techniciens/module-cuisson", "Module cuisson"), ("/services/formation-techniciens/module-laverie", "Module laverie"),
            ("/services/formation-techniciens/module-buanderie", "Module buanderie"), ("/services/formation-techniciens/conformite-electrique", "Conformité électrique")],
-    questions=[("Peut-on suivre une seule journée ?", "Oui. Les quatre journées peuvent être prises séparément, à 1 000 € HT chacune, par exemple pour un technicien qui maîtrise déjà le groupe logé mais pas les chambres froides."),
+    questions=[("Peut-on suivre une seule journée ?", "Oui. Les quatre journées peuvent être prises séparément, à 1 000 € HT par participant et par journée, par exemple pour un technicien qui maîtrise déjà le groupe logé mais pas les chambres froides."),
                ("La formation donne-t-elle l'attestation fluides ?", "Non. L'attestation d'aptitude s'obtient par un examen auprès d'un organisme évaluateur certifié. Notre module prépare au métier ; il peut précéder ou suivre cet examen."),
                ("Faut-il fournir les équipements ?", "Idéalement, oui : la formation se fait sur vos équipements ou ceux d'un client qui accepte d'accueillir la session. À défaut, nous organisons la session sur un site équipé.")])
 
@@ -232,37 +232,13 @@ fiche('services__formation-maintenance__froid-climatisation',
                ("Jour 2 · Climatisation et fuites", ["Climatisation réversible : split, multisplit, gainable, pompe à chaleur", "Repérer une fuite : symptômes, outils de détection", "Fluides frigorigènes : ce que dit la réglementation, ce qui revient au frigoriste"])],
     methode="<p>Les participants travaillent sur les installations de leur établissement : relevé des équipements, observation des points d'entretien, rédaction d'une fiche de suivi. Ils repartent avec des fiches de diagnostic réutilisables.</p>",
     modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
-               ("Tarif", "1 000 € HT le module"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+               ("Tarif", "1 000 € HT par participant"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
     apres="Le module fait partie du parcours maintenance multi-technique en onze modules. Il se combine utilement avec la ventilation et la thermique, qui partagent les mêmes principes.",
     liens=[("/services/formation-maintenance/electricite-appliquee", "Électricité appliquée"), ("/services/formation-maintenance/ventilation-extraction", "Ventilation et extraction"),
            ("/services/formation-maintenance/thermique-chauffage", "Thermique et chauffage"), ("/services/formation-techniciens/module-froid", "Module froid pour techniciens")],
     questions=[("Un agent formé peut-il manipuler les fluides ?", "Non. Toute intervention sur le circuit qui nécessite de manipuler le fluide est réservée aux personnes titulaires de l'attestation d'aptitude, dans une entreprise titulaire de l'attestation de capacité. La formation apprend à entretenir et à signaler."),
                ("Quelle différence avec le module froid pour techniciens ?", "Le module technicien (4 jours) forme au diagnostic et au dépannage des équipements de cuisine. Celui-ci (2 jours) forme à l'entretien de premier niveau et à la surveillance."),
                ("Peut-on regrouper plusieurs modules ?", "Oui. Les modules du parcours se combinent selon les installations de votre établissement ; nous construisons le programme avec vous.")])
-
-fiche('services__formation-haccp__hygiene-alimentaire',
-    retour='/services/formation-haccp', retour_lib='Formations HACCP', contexte='2 jours · 14 heures',
-    h1="Hygiène alimentaire en restauration : la formation de base en 14 heures",
-    titre="Formation hygiène alimentaire 14 heures restauration | Cabinet EXKI",
-    description="Deux jours pour comprendre les dangers microbiologiques et appliquer les bonnes pratiques d'hygiène en cuisine : contaminations, températures, marche en avant, réception, stockage, nettoyage.",
-    chapeau="La formation de base pour toute personne qui manipule des denrées en cuisine professionnelle : comprendre d'où viennent les contaminations et appliquer, au poste de travail, les gestes qui les évitent.",
-    image=('service-formation-haccp.webp', 1600, 900), image_alt="Formation à l'hygiène alimentaire en cuisine professionnelle",
-    pour_qui="Cuisiniers, commis, plongeurs, personnel de distribution, créateurs et repreneurs de restaurants. En restauration commerciale, au moins une personne de l'établissement doit avoir suivi une formation en hygiène alimentaire de 14 heures.",
-    prerequis="aucun.",
-    objectifs=["expliquer comment les micro-organismes se développent et contaminent les aliments", "distinguer dangers biologiques, physiques, chimiques et allergènes",
-               "respecter les températures de conservation, de cuisson, de refroidissement et de remise en température", "appliquer la marche en avant et les règles de réception et de stockage",
-               "tenir les enregistrements attendus lors d'un contrôle"],
-    programme=[("Jour 1 · Comprendre les dangers", ["Micro-organismes en cuisine : conditions de développement", "Contaminations physiques, chimiques, biologiques ; allergènes", "Toxi-infections alimentaires collectives : causes et conséquences", "Températures et multiplication bactérienne"]),
-               ("Jour 2 · Les bonnes pratiques au poste", ["Hygiène du personnel : tenue, lavage des mains, état de santé", "Marche en avant, séparation propre et sale", "Réception, stockage, étiquetage, traçabilité", "Nettoyage, déchets, nuisibles ; ce que vérifie l'inspecteur"])],
-    methode="<p>Les exemples viennent de la cuisine des participants : quand la formation a lieu sur site, une partie de la seconde journée se passe en cuisine pour repérer les points à corriger. Les supports peuvent être adaptés aux équipes qui maîtrisent mal l'écrit.</p>",
-    modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "12 au maximum"), ("Lieu", "Dans votre établissement ou en salle"),
-               ("Tarif", "490 € HT"), ("Évaluation", "QCM avant et après"), ("Validation", "Attestation de formation en hygiène alimentaire")],
-    apres="Pour aller plus loin : la méthode HACCP en sept principes, puis le plan de maîtrise sanitaire, pour les responsables qui doivent écrire et faire vivre les procédures.",
-    liens=[("/services/formation-haccp/methode-haccp-7-principes", "Méthode HACCP en 7 principes"), ("/services/formation-haccp/plan-maitrise-sanitaire", "Plan de maîtrise sanitaire"),
-           ("/services/formation-haccp/gestion-allergenes", "Gestion des allergènes"), ("/services/formation-haccp/nettoyage-desinfection", "Nettoyage et désinfection")],
-    questions=[("Cette formation est-elle obligatoire ?", "En restauration commerciale, au moins une personne de l'établissement doit justifier d'une formation en hygiène alimentaire de 14 heures (décret n° 2011-731). En restauration collective, la formation du personnel aux bonnes pratiques est exigée par le règlement (CE) n° 852/2004, sans durée fixée."),
-               ("Qui doit la suivre ?", "Le texte impose une personne formée par établissement ; en pratique, former toute l'équipe de production évite qu'une absence laisse la cuisine sans personne formée et améliore les résultats des contrôles."),
-               ("Peut-elle être financée ?", "Oui, par l'OPCO de l'entreprise. Pour un créateur qui n'a pas encore de salariés, d'autres financements peuvent exister selon le statut : nous vous orientons au moment du devis.")])
 
 
 def main():
