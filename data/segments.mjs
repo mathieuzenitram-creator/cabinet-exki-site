@@ -21,7 +21,7 @@ const regles = [
   ]],
   ['installateurs', [
     /^\/secteurs\/(installateurs-cuisine|architectes-bureaux-etude|entreprises-batiment|gms-production|blanchisserie-professionnelle|cabinet-recrutement)/,
-    /^\/services\/(formation-techniciens|formation-maintenance|digitalisation|techacademy|accompagnement-recrutement|suivi-chantier|maintenance-technique)/,
+    /^\/services\/(formation-techniciens|formation-maintenance|digitalisation|techacademy|accompagnement-recrutement|suivi-chantier|maintenance-technique|bureau-etudes-externalise)/,
     /^\/actualites\/(gmao-sur-mesure|formation-technicien)/,
     /^\/en\/services\/digitalisation/,
   ]],

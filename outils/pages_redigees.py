@@ -1392,6 +1392,7 @@ PAGES['services'] = dict(
 {lien_carte('/services/conception-cuisine-professionnelle', 'Conception de cuisine', 'Programme, plans d’implantation, vues 3D, besoins en fluides.')}
 {lien_carte('/services/suivi-chantier', 'Suivi de chantier', 'Raccordements, réglages, réception et levée des réserves.')}
 {lien_carte('/services/marches-publics', 'Marchés publics', 'CCTP neutres, analyse des offres, suivi d’exécution pour les collectivités.')}
+{lien_carte('/services/bureau-etudes-externalise', 'Bureau d’études externalisé', 'Pour les installateurs : plans, bilans de puissance, plans d’exécution, à votre nom.')}
 {lien_carte('/services/maintenance-technique', 'Maintenance', 'Plan préventif, contrat de maintenance, suivi des interventions.')}
 {lien_carte('/services/audit-equipements/starter-pack', 'Ouvrir ou reprendre', 'Vérifier un local ou un fonds avant de signer, jusqu’au premier service.')}
 </div></section>
@@ -1647,12 +1648,69 @@ agence('agences__paca', ville="Sud-Est",
     questions=_qa('Aix-en-Provence'))
 
 
+# ================================================================== Bureau d'études externalisé (installateurs)
+_q = [("Pourquoi externaliser plutôt qu'embaucher un dessinateur ?", "Un dessinateur salarié représente un salaire de 2 000 à 3 000 € par mois, charges en plus, souvent pour un profil peu expérimenté qu'il faut former à la cuisine professionnelle. Avec le Cabinet EXKI, vous travaillez avec des spécialistes expérimentés, à partir de 500 € HT par mois."),
+      ("Les plans sont-ils à notre nom ?", "Oui. Les plans et documents sont livrés avec votre cartouche et vos coordonnées : pour votre client, c'est votre bureau d'études. Nous ne contactons pas vos clients sans votre accord."),
+      ("Quels formats livrez-vous ?", "Les plans au format DWG (AutoCAD) et PDF, les tableaux de puissance et de fluides sous Excel, les vues 3D en images. Vous pouvez reprendre et modifier les fichiers."),
+      ("En combien de temps ?", "Selon la taille du projet, de quelques jours pour un plan d'implantation à deux ou trois semaines pour un dossier d'exécution complet. Pour une réponse à un appel d'offres, nous calons le planning sur la date limite."),
+      ("Comment est-ce facturé ?", "Par un abonnement annuel réglé chaque mois, à partir de 500 € HT par mois selon le volume. Par exemple, 1 000 € HT par mois comprennent au moins cinq plans par mois, avec des demandes illimitées : questions, modifications, avis techniques. Un dossier ponctuel peut aussi être réalisé sur devis.")]
+_fh, _fs = faq(_q)
+PAGES['services__bureau-etudes-externalise'] = dict(
+    h1="Votre bureau d'études externalisé : plans, bilans de puissance, plans d'exécution",
+    titre="Bureau d'études externalisé pour installateurs de cuisine professionnelle | Cabinet EXKI",
+    description="Bureau d'études externalisé pour installateurs de cuisine professionnelle : plans d'implantation, bilans de puissance, plans d'exécution et vues 3D, livrés à votre nom. Abonnement à partir de 500 € HT par mois.",
+    ariane="Bureau d'études externalisé", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/secteurs/installateurs-cuisine">Installateurs et BET</a> · Bureau d'études</p>
+<h1>Votre bureau d'études externalisé : plans, bilans de puissance, plans d'exécution</h1>
+<p>La plupart des installateurs n'ont pas de bureau d'études, ou un seul dessinateur débordé au moment des appels d'offres. Le Cabinet EXKI joue ce rôle pour vous : des spécialistes expérimentés de la cuisine professionnelle, pour moins cher qu'un poste salarié.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Demander un devis</a> <a href="#formules">Voir les formules</a></p></div>
+<img src="/img/conception-plan-implantation.webp" alt="Plan d'implantation repéré d'une cuisine professionnelle" width="1407" height="695" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Pourquoi externaliser</h2></div>
+<div class="grille">
+<div class="carte"><h3>Moins cher qu'un poste salarié</h3><p>Un dessinateur salarié coûte 2 000 à 3 000 € de salaire par mois, charges en plus, souvent sans grande expérience. Notre abonnement démarre à 500 € HT par mois, sans logiciel de CAO à acheter ni formation à financer.</p></div>
+<div class="carte"><h3>Une expertise du métier</h3><p>Nos plans sont faits par des gens qui connaissent la cuisine professionnelle : marche en avant, puissances, extraction, contraintes des fabricants.</p></div>
+<div class="carte"><h3>De la capacité quand il le faut</h3><p>Pic d'appels d'offres, gros chantier, absence d'un collaborateur : vous absorbez la charge sans recruter.</p></div>
+<div class="carte"><h3>Des dossiers qui gagnent</h3><p>Des plans clairs et des pièces techniques solides pèsent dans la note technique d'un appel d'offres et rassurent un maître d'ouvrage.</p></div>
+</div></section>
+
+<section id="prestations"><div class="titre-section"><h2>Ce que nous réalisons pour vous</h2></div>
+<table class="modalites"><tbody>
+<tr><th scope="row">Plans d'implantation</th><td>Plans 2D cotés et repérés, zonage, marche en avant, à partir du relevé ou des plans de l'architecte</td></tr>
+<tr><th scope="row">Bilans de puissance</th><td>Puissances électriques par équipement et par zone, foisonnement, puissance à souscrire, besoins en gaz</td></tr>
+<tr><th scope="row">Tableaux des fluides</th><td>Électricité, gaz, eau froide et chaude, évacuations, extraction et compensation, pour l'électricien, le plombier et le ventiliste</td></tr>
+<tr><th scope="row">Plans d'exécution</th><td>Plans de réservations et d'attentes, plans de raccordement, détails de pose pour le chantier</td></tr>
+<tr><th scope="row">Vues 3D</th><td>Rendus de l'aménagement pour convaincre le client ou valider avec les utilisateurs</td></tr>
+<tr><th scope="row">Pièces d'appel d'offres</th><td>Plans, descriptifs et nomenclatures pour vos réponses aux marchés publics et privés</td></tr>
+</tbody></table></section>
+
+<section id="formules"><div class="titre-section"><h2>Les formules</h2></div>
+<div class="grille">
+<div class="carte"><h3>Abonnement annuel</h3><p class="niveaux__prix">À partir de 500 € HT par mois</p><p>Contrat d'un an réglé mensuellement, dimensionné sur votre volume. Exemple : à 1 000 € HT par mois, au moins cinq plans par mois et des demandes illimitées (questions, modifications, avis techniques).</p></div>
+<div class="carte"><h3>Dossier ponctuel</h3><p class="niveaux__prix">Sur devis</p><p>Un plan d'implantation, un bilan de puissance, un dossier d'exécution ou les pièces d'un appel d'offres, chiffrés au dossier.</p></div>
+</div></section>
+<section><div class="titre-section"><h2>Comment ça marche</h2></div>
+<ol class="etapes">
+<li><h3>Vous nous envoyez le dossier</h3><p>Plans du local, relevé, liste du matériel envisagé, cahier des charges ou règlement de consultation.</p></li>
+<li><h3>Nous chiffrons</h3><p>Devis au dossier et délai, calé sur votre date de remise ou de chantier.</p></li>
+<li><h3>Nous réalisons</h3><p>Échanges avec votre chargé d'affaires pendant l'étude ; une version intermédiaire pour validation.</p></li>
+<li><h3>Vous livrez à votre client</h3><p>Fichiers DWG, PDF et Excel à votre nom, modifiables par vos équipes.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>En toute discrétion</h2></div>
+<p>Les documents portent votre cartouche et vos coordonnées. Pour votre client, c'est votre bureau d'études. Le Cabinet EXKI ne vend pas de matériel et ne démarche pas vos clients : nous travaillons pour vous, pas en concurrence avec vous.</p>
+<p>Pour aller plus loin : <a href="/services/conception-cuisine-professionnelle">notre méthode de conception</a>, <a href="/services/marches-publics">les marchés publics</a> et la <a href="/services/formation-techniciens/chiffrage-maintenance">formation au chiffrage des contrats de maintenance</a>.</p></section>
+{_fh}
+"""))
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:
         d = PAGES[slug]
         f = RACINE / f'{slug}.json'
-        p = json.loads(f.read_text())
+        p = json.loads(f.read_text()) if f.exists() else {'chemin': '/' + slug.replace('__', '/'), 'famille': 'service'}
         for k in ('h1', 'titre', 'description', 'html', 'schemas', 'ariane'):
             if k in d:
                 p[k] = d[k]
