@@ -183,17 +183,16 @@ function contenuAccueil(p) {
 </section>`;
   const suite = [reperes.replace('<section>', '<section class="bloc-accueil reperes-accueil">'), blocArticles, blocFaq, blocCabinet, blocAgences].join('\n');
   const porte = (cls, lien, nom, texte, img, alt, w, h) => `<a class="porte porte--${cls}" href="${lien}">
-    <span class="porte__vous">Vous êtes</span>
     <h2>${nom}</h2>
     <p>${texte}</p>
     <span class="porte__photo"><img src="/img/${img}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async"></span>
-    <span class="porte__lien">Entrer dans le parcours</span>
+    <span class="porte__lien">${{ installateurs: 'Nos services aux installateurs', chr: 'Nos services aux restaurants', collectivites: 'Nos services aux collectivités' }[cls]}</span>
   </a>`;
   return `<section class="ouverture">
   <h1>Conseil, audit et formation pour les cuisines professionnelles</h1>
-  <p class="ouverture__chapeau">Le connecteur de tous les métiers de la cuisine et de la buanderie professionnelles. Nous auditons, concevons et formons, de l’ouverture d’un restaurant au marché public d’une cuisine centrale. Choisissez votre parcours.</p>
+  <p class="ouverture__chapeau">Le connecteur de tous les métiers de la cuisine et de la buanderie professionnelles. Nous auditons, concevons et formons, de l’ouverture d’un restaurant au marché public d’une cuisine centrale.</p>
 </section>
-<nav class="portes" aria-label="Choisissez votre parcours">
+<nav class="portes" aria-label="Nos trois publics">
   ${porte('installateurs', '/secteurs/installateurs-cuisine', 'Installateurs &amp; bureaux d’études', 'Formation des techniciens, réponse aux appels d’offres, GMAO et outils numériques.', 'porte-installateurs.webp', 'Vue 3D d’une cuisine professionnelle conçue par le cabinet', 1000, 748)}
   ${porte('chr', '/secteurs/restauration-commerciale', 'Restaurants &amp; hôtels', 'Audit des équipements, ouverture ou reprise d’établissement, conception de cuisine et HACCP.', 'porte-chr.webp', 'Passe chaude d’un restaurant', 1000, 750)}
   ${porte('collectivites', '/secteurs/restauration-collective', 'Collectivités', 'Cuisines centrales, écoles, EHPAD : CCTP, marchés publics, renouvellement des équipements.', 'porte-collectivites.webp', 'Modélisation 3D d’une ligne de self-service conçue par le cabinet', 1200, 691)}
