@@ -1653,7 +1653,7 @@ _q = [("Pourquoi externaliser plutôt qu'embaucher un dessinateur ?", "Un dessin
       ("Les plans sont-ils à notre nom ?", "Oui. Les plans et documents sont livrés avec votre cartouche et vos coordonnées : pour votre client, c'est votre bureau d'études. Nous ne contactons pas vos clients sans votre accord."),
       ("Quels formats livrez-vous ?", "Les plans au format DWG (AutoCAD) et PDF, les tableaux de puissance et de fluides sous Excel, les vues 3D en images. Vous pouvez reprendre et modifier les fichiers."),
       ("En combien de temps ?", "Selon la taille du projet, de quelques jours pour un plan d'implantation à deux ou trois semaines pour un dossier d'exécution complet. Pour une réponse à un appel d'offres, nous calons le planning sur la date limite."),
-      ("Comment est-ce facturé ?", "Par un abonnement annuel réglé chaque mois, à partir de 500 € HT par mois selon le volume. Par exemple, 1 000 € HT par mois comprennent au moins cinq plans par mois, avec des demandes illimitées : questions, modifications, avis techniques. Un dossier ponctuel peut aussi être réalisé sur devis.")]
+      ("Comment est-ce facturé ?", "Par un abonnement annuel réglé chaque mois, à partir de 500 € HT par mois selon votre volume ; le contenu exact est fixé dans le contrat. Un dossier ponctuel peut aussi être réalisé sur devis.")]
 _fh, _fs = faq(_q)
 PAGES['services__bureau-etudes-externalise'] = dict(
     h1="Votre bureau d'études externalisé : plans, bilans de puissance, plans d'exécution",
@@ -1687,7 +1687,7 @@ PAGES['services__bureau-etudes-externalise'] = dict(
 
 <section id="formules"><div class="titre-section"><h2>Les formules</h2></div>
 <div class="grille">
-<div class="carte"><h3>Abonnement annuel</h3><p class="niveaux__prix">À partir de 500 € HT par mois</p><p>Contrat d'un an réglé mensuellement, dimensionné sur votre volume. Exemple : à 1 000 € HT par mois, au moins cinq plans par mois et des demandes illimitées (questions, modifications, avis techniques).</p></div>
+<div class="carte"><h3>Abonnement annuel</h3><p class="niveaux__prix">À partir de 500 € HT par mois</p><p>Contrat d'un an réglé mensuellement, dimensionné sur votre volume de dossiers. Le nombre de plans et les conditions sont précisés dans le contrat.</p></div>
 <div class="carte"><h3>Dossier ponctuel</h3><p class="niveaux__prix">Sur devis</p><p>Un plan d'implantation, un bilan de puissance, un dossier d'exécution ou les pièces d'un appel d'offres, chiffrés au dossier.</p></div>
 </div></section>
 <section><div class="titre-section"><h2>Comment ça marche</h2></div>
