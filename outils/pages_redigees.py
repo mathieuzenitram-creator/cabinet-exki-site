@@ -1562,12 +1562,12 @@ PAGES['equipe'] = dict(
 PAGES['references'] = dict(
     h1="Projets et missions du cabinet",
     titre="Projets et références : conception, audit et formation en France et à l'international | Cabinet EXKI",
-    description="Exemples de missions du Cabinet EXKI : conception d'espaces de restauration, lycée hôtelier à Cotonou, école culinaire à Almaty, audits et formations en France.",
+    description="Exemples de missions du Cabinet EXKI : conception d'espaces de restauration, cuisines pédagogiques en Afrique de l'Ouest et en Asie centrale, audits et formations en France.",
     ariane="Projets", schemas=[],
     html=compact(f"""
 <section class="ouv-deux"><div><p class="contexte">Le cabinet</p>
 <h1>Projets et missions du cabinet</h1>
-<p>Quelques projets que nous pouvons montrer. La plupart de nos missions en France se font pour des clients qui préfèrent rester discrets : nous les décrivons sans les nommer.</p>
+<p>Nos clients ne sont jamais nommés : nous décrivons les projets, pas les établissements.</p>
 <p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a></p></div>
 <img src="/img/realisation-corner-cuisson.webp" alt="Rendu 3D d'un corner de cuisson en salle" width="1448" height="1086" fetchpriority="high"></section>
 
@@ -1576,11 +1576,11 @@ PAGES['references'] = dict(
 <figure><img src="/img/conception-plan-implantation.webp" alt="Plan d'implantation repéré avec corners de cuisson et buffets" width="1407" height="695" loading="lazy" decoding="async"><figcaption>Plan d'implantation repéré : chaque équipement est numéroté et renvoie à sa fiche de spécifications.</figcaption></figure>
 <figure><img src="/img/realisation-buffet.webp" alt="Rendu 3D d'une ligne de buffet en bois et pierre" width="1254" height="1254" loading="lazy" decoding="async"><figcaption>Ligne de buffet : rendu de validation des matériaux et des hauteurs.</figcaption></figure></section>
 
-<section><div class="titre-section"><h2>Lycée hôtelier, Cotonou (Bénin)</h2></div>
+<section><div class="titre-section"><h2>Lycée hôtelier en Afrique de l'Ouest</h2></div>
 <p>Conception des cuisines pédagogiques et de la restauration d'un lycée hôtelier : programme, implantation, tableau des fluides et cahier des clauses techniques des équipements, avec une attention particulière à la maintenance dans un contexte où les pièces détachées sont difficiles à obtenir.</p></section>
 
-<section><div class="titre-section"><h2>École culinaire, Almaty (Kazakhstan)</h2></div>
-<p>Conception des espaces de production et d'enseignement d'une école culinaire de tradition française. Le projet devait satisfaire à la fois les règles européennes d'hygiène et les normes sanitaires kazakhstanaises, notamment la séparation physique des préparations de viande, de poisson et de légumes. Documents remis en français et en russe.</p></section>
+<section><div class="titre-section"><h2>École culinaire en Asie centrale</h2></div>
+<p>Conception des espaces de production et d'enseignement d'une école culinaire de tradition française. Le projet devait satisfaire à la fois les règles européennes d'hygiène et les normes sanitaires du pays, notamment la séparation physique des préparations de viande, de poisson et de légumes. Documents remis en français et en russe.</p></section>
 
 <section><div class="titre-section"><h2>En France, ce que nous faisons le plus souvent</h2></div>
 <ul>
