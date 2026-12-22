@@ -7,6 +7,12 @@
   const en = form.dataset.langue === 'en';
   const retour = form.querySelector('.formulaire__retour');
   const bouton = form.querySelector('button[type=submit]');
+  // Préremplissage depuis le lien : ?profil=chr|collectivites|installateurs
+  try {
+    const profil = new URLSearchParams(location.search).get('profil');
+    const champ = form.querySelector('[name=profil]');
+    if (champ && profil && [...champ.options].some((o) => o.value === profil)) champ.value = profil;
+  } catch (e) { /* rien */ }
   let jeton = null, demande = null;
   const chercherJeton = () => {
     if (jeton) return Promise.resolve(jeton);

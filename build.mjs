@@ -282,18 +282,22 @@ for (const p of toutes.values()) {
   const ag = agences.map((a) => `<li><a href="${a.chemin}">${esc(a.ville)}</a><br><span>${esc(a.nom)} — ${esc(a.zone)}</span></li>`).join('');
   const contenu = `${ariane(m)}
 <div class="corps"><section class="contact">
-  <h1>Nous contacter</h1>
+  <div class="contact__tete">
+    <h1>Nous contacter</h1>
+    <p>Un audit, une cuisine à concevoir, une formation, un marché à préparer : décrivez-nous votre besoin. Nous revenons vers vous sous un jour ouvré.</p>
+    <p class="contact__direct"><a class="contact__tel" href="tel:${site.telephone.replace(/\s/g, '')}">${site.telephoneAffiche}</a> <a href="mailto:${site.email}">${site.email}</a><span>Du lundi au vendredi, de 9 h à 18 h</span></p>
+  </div>
   <div class="contact__grille">
-    <div>
-      <p>Décrivez votre établissement et votre besoin : nous revenons vers vous sous un jour ouvré, avec un premier avis et, si besoin, une proposition chiffrée.</p>
-      <dl class="coordonnees">
-        <dt>Téléphone</dt><dd><a href="tel:${site.telephone.replace(/\s/g, '')}">${site.telephoneAffiche}</a></dd>
-        <dt>E-mail</dt><dd><a href="mailto:${site.email}">${site.email}</a></dd>
-        <dt>Horaires</dt><dd>Du lundi au vendredi, de 9 h à 18 h</dd>
-        <dt>Siège</dt><dd>${esc(site.adresse.rue)}<br>${site.adresse.cp} ${esc(site.adresse.ville)}</dd>
-      </dl>
+    <div class="contact__infos">
+      <h2>Ce qui se passe ensuite</h2>
+      <ol class="contact__etapes">
+        <li><h3>Sous un jour ouvré</h3><p>Un consultant vous rappelle ou vous répond par e-mail.</p></li>
+        <li><h3>Un premier échange</h3><p>Vingt minutes au téléphone pour comprendre votre établissement, votre besoin et votre délai.</p></li>
+        <li><h3>Une proposition écrite</h3><p>Le périmètre, le déroulé et le prix, sans engagement.</p></li>
+      </ol>
       <h2>Nos agences</h2>
       <ul class="liste-agences">${ag}</ul>
+      <p class="contact__siege">Siège : ${esc(site.adresse.rue)}, ${site.adresse.cp} ${esc(site.adresse.ville)}</p>
     </div>
     ${formulaire('fr')}
   </div>

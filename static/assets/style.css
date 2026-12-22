@@ -209,8 +209,20 @@ blockquote { margin: 1.5rem 0; padding-left: 1.25rem; border-left: 2px solid var
 .relais__actions a:not(.action) { font-weight: 500; }
 
 /* ---------- Contact ---------- */
-.contact__grille { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); margin-top: 1.5rem; }
-@media (max-width: 900px) { .contact__grille { grid-template-columns: 1fr; } }
+.contact__tete { max-width: 46rem; }
+.contact__tete p { font-size: 1.1rem; color: var(--encre-douce); }
+.contact__grille { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); margin-top: 2.5rem; align-items: start; }
+.contact__direct { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.75rem; margin-top: 1.75rem; }
+.contact__direct .contact__tel { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 600; text-decoration: none; color: var(--encre); letter-spacing: -.01em; }
+.contact__direct span { flex-basis: 100%; color: var(--encre-douce); font-size: .92rem; }
+.contact__infos h2 { font-size: 1.3rem; margin-top: 0; }
+.contact__etapes { list-style: none; padding: 0; margin: 0 0 2.75rem; counter-reset: etape; }
+.contact__etapes li { counter-increment: etape; position: relative; padding: .9rem 0 .9rem 2.6rem; border-top: 1px solid var(--filet); margin: 0; }
+.contact__etapes li::before { content: counter(etape); position: absolute; left: 0; top: .85rem; width: 1.7rem; height: 1.7rem; border: 1px solid var(--laiton); border-radius: 50%; display: grid; place-items: center; font-size: .85rem; color: var(--encre); }
+.contact__etapes h3 { font-size: 1rem; margin: 0 0 .2rem; }
+.contact__etapes p { margin: 0; font-size: .95rem; color: var(--encre-douce); }
+.contact__siege { font-size: .9rem; color: var(--encre-douce); margin-top: 1rem; }
+@media (max-width: 900px) { .contact__grille { grid-template-columns: 1fr; } .contact__grille .formulaire { order: -1; } }
 .coordonnees { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 1.5rem; margin: 2rem 0 3rem; }
 .coordonnees dt { color: var(--encre-douce); }
 .coordonnees dd { margin: 0; }
@@ -226,6 +238,7 @@ blockquote { margin: 1.5rem 0; padding-left: 1.25rem; border-left: 2px solid var
 .formulaire input, .formulaire select, .formulaire textarea {
   font: inherit; font-size: 1rem; padding: .7rem .8rem; border: 1px solid #b9c0c7; border-radius: 0; background: var(--blanc); color: var(--encre); width: 100%;
 }
+.formulaire textarea::placeholder { color: var(--encre-douce); opacity: .7; font-size: .92rem; }
 .formulaire input:focus, .formulaire select:focus, .formulaire textarea:focus { outline: 2px solid var(--bleu); outline-offset: 0; border-color: var(--bleu); }
 .formulaire__case { display: flex; gap: .7rem; align-items: flex-start; font-size: .9rem; max-width: none; }
 .formulaire__case input { width: auto; margin-top: .3rem; }

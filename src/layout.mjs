@@ -113,7 +113,7 @@ export function page(p) {
   const alternates = (p.alternates || []).map((a) => `<link rel="alternate" hreflang="${a.langue}" href="${absolue(a.chemin)}">`).join('\n  ');
   const image = p.image ? absolue(p.image) : site.url + '/img/partage.jpg';
   const schemas = (p.schemas || []).map((s) => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n  ');
-  return `<!doctype html>
+  const html = `<!doctype html>
 <html lang="${langue}">
 <head>
   <meta charset="utf-8">
@@ -147,5 +147,6 @@ ${p.contenu}
 ${pied(langue)}
 </body>
 </html>
-`;
+`
+  return p.segment && langue === 'fr' ? html.replace(/href="\/nous-contacter"/g, `href="/nous-contacter?profil=${p.segment}"`) : html;
 }

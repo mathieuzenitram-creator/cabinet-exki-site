@@ -22,9 +22,15 @@ const DESTINATION = process.env.MAIL_DESTINATION || EMAIL;
 const EXPEDITEUR = process.env.MAIL_EXPEDITEUR || 'Cabinet EXKI <site@cabinet-exki.com>';
 
 const SUJETS = [
+  'Audit de cuisine', 'Bureau d’études externalisé', 'Création de marché public', 'Maintenance', 'GMAO ou logiciel SAV',
+  'Kitchen audit', 'Outsourced design office', 'Public tender', 'CMMS or service software',
   'Audit d’équipements', 'Conception de cuisine', 'Formation', 'Marchés publics / CCTP', 'Digitalisation', 'Autre demande',
   'Equipment audit', 'Kitchen design', 'Training', 'Public tenders', 'Digital tools', 'Other',
 ];
+
+const PROFILS = {
+  installateurs: 'Installateur / bureau d’études', chr: 'Restaurant / hôtel / traiteur', collectivites: 'Collectivité / établissement public', autre: 'Autre',
+};
 
 const tropDEnvois = limiteur(10 * 60 * 1000, 5);
 const tropDeJetons = limiteur(10 * 60 * 1000, 30);
@@ -99,6 +105,7 @@ export default async function handler(req, res) {
   const email = nettoyer(corps.email, 160);
   const telephone = nettoyer(corps.telephone, 40);
   const sujet = nettoyer(corps.sujet, 120);
+  const profil = PROFILS[nettoyer(corps.profil, 20)] || '';
   const message = nettoyer(corps.message, 5000);
 
   const manquants = [];
@@ -131,19 +138,19 @@ export default async function handler(req, res) {
   <h1 style="margin:0 0 20px;font-size:20px;font-weight:600">${suspect ? 'Demande à vérifier' : 'Nouvelle demande'} — ${echapper(sujet)}</h1>
   ${suspect ? `<p style="background:#f6eee5;border-left:3px solid #c49a70;padding:10px 14px;font-size:13px">Marquée par le filtre anti-spam : ${echapper(a.motifs.join(' ; '))}. Vérifiez avant de répondre.</p>` : ''}
   <table role="presentation" style="font-size:14px;border-collapse:collapse">
-    ${ligne('Nom', nom)}${ligne('Société', societe)}${ligne('E-mail', email)}${ligne('Téléphone', telephone)}${ligne('Besoin', sujet)}
+    ${ligne('Nom', nom)}${ligne('Société', societe)}${ligne('E-mail', email)}${ligne('Téléphone', telephone)}${ligne('Profil', profil)}${ligne('Besoin', sujet)}
   </table>
   <div style="margin-top:20px;padding:14px 18px;background:#eef0f1;font-size:14px;white-space:pre-wrap">${echapper(message)}</div>
   <p style="margin-top:18px;font-size:12px;color:#8a949e">IP ${echapper(ip)}</p>
 </div>`;
   const texte = [`Nouvelle demande — cabinet-exki.com`, suspect ? `/!\\ À vérifier : ${a.motifs.join(' ; ')}` : null, '',
     `Nom       : ${nom}`, societe ? `Société   : ${societe}` : null, `E-mail    : ${email}`, telephone ? `Téléphone : ${telephone}` : null,
-    `Besoin    : ${sujet}`, '', message].filter((x) => x !== null).join('\n');
+    profil ? `Profil    : ${profil}` : null, `Besoin    : ${sujet}`, '', message].filter((x) => x !== null).join('\n');
 
   try {
     const r = await envoyerResend({
       from: EXPEDITEUR, to: DESTINATION.split(',').map((s) => s.trim()).filter(Boolean), reply_to: email,
-      subject: surUneLigne(`${suspect ? '[Site - à vérifier]' : '[Site]'} ${sujet} — ${nom}${societe ? ` (${societe})` : ''}`),
+      subject: surUneLigne(`${suspect ? '[Site - à vérifier]' : '[Site]'} ${sujet}${profil ? ` (${profil})` : ''} — ${nom}${societe ? ` (${societe})` : ''}`),
       html, text: texte,
     });
     if (!r.ok) {
