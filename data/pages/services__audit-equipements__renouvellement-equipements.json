@@ -1,10 +1,35 @@
 {
  "chemin": "/services/audit-equipements/renouvellement-equipements",
  "famille": "service",
- "h1": "Renouvellement des Équipements",
- "titre": "Renouvellement des Équipements Collectivité | Cabinet EXKI",
- "description": "Accompagnement pour le renouvellement de vos équipements de cuisine collective : audit parc existant, plan de remplacement, consultation fournisseurs.",
+ "h1": "Planifier le renouvellement des équipements de cuisine sur plusieurs années",
+ "titre": "Plan pluriannuel de renouvellement des équipements de cuisine collective | Cabinet EXKI",
+ "description": "Audit de vétusté du parc, priorisation des remplacements, plan pluriannuel d'investissement chiffré et accompagnement des achats pour les collectivités, établissements de santé et groupes de restauration.",
  "motsCles": "renouvellement équipements collectivité, remplacement matériel cuisine, audit équipements restauration collective, plan de renouvellement",
- "html": "<a href=\"/services/audit-equipements\">Retour aux modules</a><p>Module Collectivités</p><h1>Renouvellement des Équipements</h1><p>Planifiez et optimisez le renouvellement de votre parc d'équipements : audit de vétusté, plan pluriannuel, accompagnement à l'achat.</p><img src=\"/img/module-reprise-restaurant.webp\" alt=\"Renouvellement équipements collectivité\" width=\"1200\" height=\"800\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Audit du Parc Existant</h3><ul><li><p>Inventaire complet du matériel</p></li><li><p>Évaluation état et vétusté</p></li><li><p>Analyse des coûts de maintenance</p></li><li><p>Cartographie des risques</p></li></ul></div><div class=\"carte\"><h3>Plan Pluriannuel</h3><ul><li><p>Priorisation des remplacements</p></li><li><p>Budgétisation annuelle</p></li><li><p>Recherche de financements</p></li><li><p>Planning d'intervention</p></li></ul></div><div class=\"carte\"><h3>Accompagnement Achat</h3><ul><li><p>Rédaction cahier des charges</p></li><li><p>Consultation fournisseurs</p></li><li><p>Analyse comparative offres</p></li><li><p>Négociation et suivi livraison</p></li></ul></div></div><section><h3>Choisissez votre niveau d'accompagnement</h3><p>Faites glisser le curseur pour adapter notre intervention à vos besoins</p><p>Découverte</p><p>Accompagné</p><p>Guidé</p><p>Expert</p><p>Sur-mesure</p><div class=\"carte\"><h4>Guidé</h4><div class=\"carte\">Niveau 3/5</div><p>Expertise approfondie et accompagnement projet</p><div class=\"grille\"><div class=\"carte\"><p>Audit multicritères</p></div><div class=\"carte\"><p>Étude comparative fournisseurs</p></div><div class=\"carte\"><p>Plan d'implantation</p></div><div class=\"carte\"><p>Suivi de projet mensuel</p></div><div class=\"carte\"><p>Négociation fournisseurs</p></div><div class=\"carte\"><p>Réception des travaux</p></div></div><p>Investissement</p><p>À partir de 2 990€</p><p>Pour</p><p>Renouvellement Équipements</p></div></section><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un audit</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/audit-equipements\">Audit des équipements</a> · Collectivités et groupes</p><h1>Planifier le renouvellement des équipements de cuisine sur plusieurs années</h1><p>Remplacer un appareil le jour où il tombe en panne coûte toujours plus cher. Un plan de renouvellement sur trois à cinq ans permet d'inscrire les bonnes sommes au budget et d'acheter dans de bonnes conditions.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/porte-collectivites.webp\" alt=\"Modélisation 3D d'une salle de restauration collective\" width=\"1200\" height=\"691\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Collectivités gestionnaires d'une ou plusieurs cuisines, établissements de santé et médico-sociaux, groupes de restauration et sociétés de restauration collective qui préparent leurs budgets d'investissement.</p></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Inventaire</h3><p>Chaque équipement : âge, état, historique de pannes, coût de maintenance, criticité pour le service.</p></li><li><h3>Priorités</h3><p>Classement par risque de panne, coût de maintenance, consommation et conformité.</p></li><li><h3>Plan pluriannuel</h3><p>Remplacements répartis sur trois à cinq ans, chiffrés année par année.</p></li><li><h3>Achats</h3><p>Cahiers des charges, consultation ou marché, analyse des offres, suivi des livraisons.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que vous recevez</h2></div><ul><li>L'inventaire du parc, réutilisable dans une GMAO.</li><li>Une note de vétusté par équipement.</li><li>Le plan pluriannuel d'investissement chiffré.</li><li>Les cahiers des charges des premiers achats.</li></ul><p>À partir de 2 990 € HT pour un site ; devis pour un parc multi-sites.</p></section><section><div class=\"titre-section\"><h2>Points d'attention</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Les appareils critiques d'abord</h3><p>Une cellule de refroidissement ou un lave-vaisselle à convoyeur en panne arrête la production.</p></div><div class=\"carte\"><h3>Le coût sur la durée</h3><p>Énergie, eau et maintenance pèsent souvent plus que le prix d'achat.</p></div><div class=\"carte\"><h3>Les fluides frigorigènes</h3><p>Les restrictions sur certains fluides orientent le calendrier de remplacement du froid.</p></div><div class=\"carte\"><h3>Les règles d'achat</h3><p>Le plan doit tenir compte des seuils et des délais de la commande publique.</p></div></div></section><!--niveaux--><section><div class=\"titre-section\"><h2>Voir aussi</h2></div><ul class=\"colonnes\"><li><a href=\"/services/marches-publics\">Marchés publics</a></li><li><a href=\"/services/digitalisation/gestion-gmao\">GMAO</a></li><li><a href=\"/actualites/cout-total-possession-materiel-cuisine-10-ans\">Le coût total sur dix ans</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Le plan tient-il compte de nos budgets ?</h3><p>Oui. Nous le construisons à partir de vos enveloppes annuelles et proposons des arbitrages quand tout ne peut pas être financé.</p><h3 class=\"question\">Le mettez-vous à jour ?</h3><p>Sur demande, une mise à jour annuelle permet d'intégrer les pannes et les achats de l'année.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Le plan tient-il compte de nos budgets ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Nous le construisons à partir de vos enveloppes annuelles et proposons des arbitrages quand tout ne peut pas être financé."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le mettez-vous à jour ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sur demande, une mise à jour annuelle permet d'intégrer les pannes et les achats de l'année."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Planifier le renouvellement des équipements de cuisine sur plusieurs années",
+ "redige": true
 }

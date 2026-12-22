@@ -1,10 +1,35 @@
 {
  "chemin": "/services/audit-equipements/franchise",
  "famille": "service",
- "h1": "Lancer sa Franchise de restauration",
- "titre": "",
- "description": "",
+ "h1": "Franchise de restauration : standardiser les équipements du concept",
+ "titre": "Franchise restauration : cahier des charges équipements et guide d'implantation | Cabinet EXKI",
+ "description": "Pour les têtes de réseau : parc d'équipements standardisé, cahier des charges technique, guide d'implantation, contrôle des nouvelles ouvertures et maintenance standardisée.",
  "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
- "html": "<section><a href=\"/services/audit-equipements\"></a><h1>Lancer sa Franchise de restauration</h1><p>Conseil stratégique pour développer votre concept en franchise avec équipements standardisés</p><img src=\"/img/module-franchise-new.webp\" alt=\"Franchise restauration\" width=\"1200\" height=\"900\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Standardisation</h3><p>Définition d'un parc d'équipements standardisé garantissant la reproductibilité de votre concept et la qualité constante de vos produits.</p><ul><li><p>Analyse du concept et du positionnement</p></li><li><p>Sélection des équipements clés</p></li><li><p>Standardisation des process de production</p></li><li><p>Définition des critères de performance</p></li></ul></div><div class=\"carte\"><h3>Documentation Franchise</h3><ul><li><p>Cahier des charges technique</p></li><li><p>Guide d'implantation standardisé</p></li><li><p>Procédures d'installation</p></li><li><p>Formation franchisés aux équipements</p></li><li><p>Maintenance préventive standardisée</p></li><li><p>Critères de choix des fournisseurs</p></li><li><p>Contrôle qualité des installations</p></li></ul></div><div class=\"carte\"><h3>Support Réseau</h3><ul><li><p>Accompagnement des franchisés</p></li><li><p>Audit des nouvelles ouvertures</p></li><li><p>Veille technologique continue</p></li><li><p>Optimisation du parc existant</p></li><li><p>Négociation cadre fournisseurs</p></li><li><p>Formation continue</p></li></ul></div></div><section><h3>Choisissez votre niveau d'accompagnement</h3><p>Faites glisser le curseur pour adapter notre intervention à vos besoins</p><p>Découverte</p><p>Accompagné</p><p>Guidé</p><p>Expert</p><p>Sur-mesure</p><div class=\"carte\"><h4>Guidé</h4><div class=\"carte\">Niveau 3/5</div><p>Expertise approfondie et accompagnement projet</p><div class=\"grille\"><div class=\"carte\"><p>Audit multicritères</p></div><div class=\"carte\"><p>Étude comparative fournisseurs</p></div><div class=\"carte\"><p>Plan d'implantation</p></div><div class=\"carte\"><p>Suivi de projet mensuel</p></div><div class=\"carte\"><p>Négociation fournisseurs</p></div><div class=\"carte\"><p>Réception des travaux</p></div></div><p>Investissement</p><p>À partir de 2 990€</p><p>Pour</p><p>Lancer sa Franchise de restauration</p></div></section><a href=\"/nous-contacter\"></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/audit-equipements\">Audit des équipements</a> · Réseaux et franchises</p><h1>Franchise de restauration : standardiser les équipements du concept</h1><p>Un concept qui se duplique doit produire la même chose partout. Cela passe par un parc d'équipements défini, un guide d'implantation clair et un contrôle des ouvertures.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/porte-chr.webp\" alt=\"Passe chaude d'un restaurant\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Têtes de réseau et franchiseurs en restauration rapide, boulangerie, restauration à thème ; concepts qui préparent leurs premières ouvertures en franchise.</p></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Analyse du concept</h3><p>Carte, procédés, cadences, contraintes des locaux types.</p></li><li><h3>Standard d'équipements</h3><p>Liste des équipements clés, spécifications, alternatives acceptées, critères de choix des fournisseurs.</p></li><li><h3>Documentation</h3><p>Cahier des charges technique, guide d'implantation, procédures d'installation et de maintenance.</p></li><li><h3>Réseau</h3><p>Audit des nouvelles ouvertures, accompagnement des franchisés, mise à jour du standard.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que vous recevez</h2></div><ul><li>Le cahier des charges technique du concept.</li><li>Le guide d'implantation avec plans types.</li><li>Le plan de maintenance standard.</li><li>La grille d'audit des ouvertures.</li></ul><p>Sur devis selon la taille du réseau et le nombre d'ouvertures prévues.</p></section><section><div class=\"titre-section\"><h2>Points d'attention</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Des alternatives</h3><p>Imposer une seule référence fragilise le réseau en cas de rupture ou d'évolution du produit.</p></div><div class=\"carte\"><h3>Des locaux différents</h3><p>Le guide doit prévoir plusieurs configurations de surface et de fluides.</p></div><div class=\"carte\"><h3>La maintenance</h3><p>Un parc homogène permet de négocier un contrat de maintenance réseau.</p></div><div class=\"carte\"><h3>La formation</h3><p>Les équipes des franchisés doivent maîtriser les équipements clés dès l'ouverture.</p></div></div></section><!--niveaux--><section><div class=\"titre-section\"><h2>Voir aussi</h2></div><ul class=\"colonnes\"><li><a href=\"/services/conception-cuisine-professionnelle\">Conception de cuisine</a></li><li><a href=\"/services/digitalisation/gestion-gmao\">GMAO multi-sites</a></li><li><a href=\"/services/audit-equipements/starter-pack\">Ouvrir un restaurant</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Négociez-vous avec les fournisseurs ?</h3><p>Nous préparons les cahiers des charges et organisons la consultation ; la tête de réseau choisit et contracte avec les fournisseurs.</p><h3 class=\"question\">Contrôlez-vous les ouvertures ?</h3><p>Oui, avec une grille d'audit commune, sur site avant l'ouverture.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Négociez-vous avec les fournisseurs ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nous préparons les cahiers des charges et organisons la consultation ; la tête de réseau choisit et contracte avec les fournisseurs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Contrôlez-vous les ouvertures ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, avec une grille d'audit commune, sur site avant l'ouverture."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Franchise de restauration : standardiser les équipements du concept",
+ "redige": true
 }

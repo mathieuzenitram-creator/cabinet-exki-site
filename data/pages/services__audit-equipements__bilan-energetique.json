@@ -1,10 +1,35 @@
 {
  "chemin": "/services/audit-equipements/bilan-energetique",
  "famille": "service",
- "h1": "Pack Bilan énergétique des équipements de cuisine",
- "titre": "",
- "description": "",
+ "h1": "Bilan énergétique des équipements de cuisine professionnelle",
+ "titre": "Bilan énergétique cuisine professionnelle : mesures et plan d'action | Cabinet EXKI",
+ "description": "Mesure des consommations des équipements de cuisine (froid, cuisson, laverie, extraction), repérage des dérives, actions sans investissement et investissements chiffrés avec leur retour. À partir de 1 800 € HT.",
  "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
- "html": "<section><h1>Pack Bilan énergétique des équipements de cuisine</h1><p>Audit énergétique complet pour réduire vos coûts et votre empreinte carbone</p><img src=\"/img/secteur-gms-production-new.webp\" alt=\"Bilan énergétique\" width=\"1200\" height=\"800\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Mesures &amp; Diagnostic</h3><p>Analyse précise des consommations énergétiques de vos équipements pour identifier les gisements d'économies et optimiser votre facture énergétique.</p><ul><li><p>Mesure des consommations réelles</p></li><li><p>Analyse des pics de consommation</p></li><li><p>Identification des gaspillages</p></li><li><p>Comparatif avec les standards du secteur</p></li></ul></div><div class=\"carte\"><h3>Recommandations</h3><ul><li><p>Équipements performants recommandés</p></li><li><p>Solutions d'optimisation énergétique</p></li><li><p>Dispositifs de récupération de chaleur</p></li><li><p>Programmation intelligente</p></li><li><p>Isolation et maintenance préventive</p></li><li><p>Formation aux bonnes pratiques</p></li><li><p>Automatisation des équipements</p></li></ul></div><div class=\"carte\"><h3>ROI &amp; Financement</h3><ul><li><p>Calcul du retour sur investissement</p></li><li><p>Économies prévisionnelles détaillées</p></li><li><p>Aides et subventions disponibles</p></li><li><p>Solutions de financement</p></li><li><p>Plan d'action priorisé</p></li><li><p>Suivi des économies réalisées</p></li></ul></div></div><div class=\"carte\"><h2>Tarification</h2><p>À partir de 1 800€</p><p>Investissement rapidement amorti par les économies réalisées</p><div class=\"grille\"><div class=\"carte\"><p>Audit énergétique complet</p></div><div class=\"carte\"><p>Rapport avec mesures précises</p></div><div class=\"carte\"><p>Plan d'action chiffré</p></div><div class=\"carte\"><p>Accompagnement aux aides</p></div></div></div><a href=\"/nous-contacter\"></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/audit-equipements\">Audit des équipements</a> · Énergie</p><h1>Bilan énergétique des équipements de cuisine professionnelle</h1><p>Le froid, la cuisson, la laverie et l'extraction représentent l'essentiel de la facture d'énergie d'une cuisine. Nous mesurons ce que chaque poste consomme réellement et chiffrons les actions, des plus simples aux investissements.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/cuisson-inox.webp\" alt=\"Ligne de cuisson inox sous hotte\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Restaurants, hôtels, cuisines de collectivités et cuisines centrales qui voient leur facture d'énergie augmenter ou préparent un renouvellement d'équipements.</p></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Factures</h3><p>Analyse de douze à vingt-quatre mois de consommations, puissance souscrite, courbe de charge si disponible.</p></li><li><h3>Mesures</h3><p>Relevés sur les principaux postes, temps de fonctionnement, températures, usages réels en service.</p></li><li><h3>Analyse</h3><p>Répartition de la consommation par poste et liste des écarts constatés.</p></li><li><h3>Plan d'action</h3><p>Organisation, maintenance, investissement : chaque action chiffrée avec son économie et sa durée de retour.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que vous recevez</h2></div><ul><li>Le rapport de mesures par poste.</li><li>Le plan d'action chiffré et priorisé.</li><li>La liste des aides à vérifier pour les investissements (certificats d'économies d'énergie, dispositifs régionaux).</li></ul><p>À partir de 1 800 € HT pour une cuisine ; devis pour plusieurs sites.</p></section><section><div class=\"titre-section\"><h2>Points d'attention</h2></div><div class=\"grille\"><div class=\"carte\"><h3>La consommation hors service</h3><p>Ce qui consomme quand personne ne cuisine révèle souvent les premiers gisements.</p></div><div class=\"carte\"><h3>Le froid</h3><p>Condenseurs encrassés et joints usés font tourner les compresseurs plus longtemps.</p></div><div class=\"carte\"><h3>Les horaires d'allumage</h3><p>Un plan d'allumage par appareil ne coûte rien et se voit sur la facture.</p></div><div class=\"carte\"><h3>Les aides</h3><p>Elles s'engagent avant la commande : on les vérifie dans le plan, on ne les promet pas d'avance.</p></div></div></section><section><div class=\"titre-section\"><h2>Voir aussi</h2></div><ul class=\"colonnes\"><li><a href=\"/actualites/audit-energetique-cuisine-economies\">Où partent vos kilowattheures</a></li><li><a href=\"/actualites/economie-energie-restauration-collective\">10 leviers en restauration collective</a></li><li><a href=\"/services/maintenance-technique\">Maintenance</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Combien peut-on économiser ?</h3><p>Cela dépend entièrement de l'état de départ : nous ne promettons pas de pourcentage. Le rapport calcule les économies sur vos propres consommations.</p><h3 class=\"question\">Faut-il installer des compteurs ?</h3><p>Pas nécessairement : des mesures ponctuelles suffisent pour la plupart des postes. Des sous-compteurs peuvent être recommandés pour suivre les résultats.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Combien peut-on économiser ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cela dépend entièrement de l'état de départ : nous ne promettons pas de pourcentage. Le rapport calcule les économies sur vos propres consommations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il installer des compteurs ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pas nécessairement : des mesures ponctuelles suffisent pour la plupart des postes. Des sous-compteurs peuvent être recommandés pour suivre les résultats."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Bilan énergétique des équipements de cuisine professionnelle",
+ "redige": true
 }

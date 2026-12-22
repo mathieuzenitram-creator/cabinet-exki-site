@@ -1,10 +1,35 @@
 {
  "chemin": "/services/audit-equipements/reprise-restaurant",
  "famille": "service",
- "h1": "Pack Reprendre un restaurant existant",
- "titre": "",
- "description": "",
+ "h1": "Reprendre un restaurant : l'état réel du matériel avant de signer",
+ "titre": "Reprise de restaurant : audit du matériel et des installations avant achat | Cabinet EXKI",
+ "description": "Avant de racheter un fonds de restaurant : inventaire et état du matériel, conformité électrique, gaz et extraction, remplacements à prévoir et budget chiffré, utiles pour négocier le prix.",
  "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
- "html": "<section><a href=\"/services/audit-equipements\"></a><h1>Pack Reprendre un restaurant existant</h1><p>Audit et optimisation pour réussir la reprise d'un établissement de restauration</p><img src=\"/img/module-reprise-restaurant-new.webp\" alt=\"Reprise restaurant\" width=\"1200\" height=\"800\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Diagnostic Complet</h3><p>Évaluation approfondie de l'état des équipements existants et identification des opportunités d'amélioration pour optimiser votre investissement.</p><ul><li><p>Audit technique des équipements</p></li><li><p>Évaluation de la conformité</p></li><li><p>État des installations électriques et gaz</p></li><li><p>Analyse de la configuration actuelle</p></li></ul></div><div class=\"carte\"><h3>Plan d'Action</h3><ul><li><p>Plan de remise aux normes prioritaire</p></li><li><p>Recommandations d'optimisation</p></li><li><p>Stratégie de renouvellement progressif</p></li><li><p>Budget prévisionnel détaillé</p></li><li><p>Planning d'intervention</p></li><li><p>Solutions de financement</p></li><li><p>Priorisation des investissements</p></li></ul></div><div class=\"carte\"><h3>Accompagnement</h3><ul><li><p>Conseil sur les équipements à conserver</p></li><li><p>Identification des équipements à renouveler</p></li><li><p>Optimisation de l'agencement</p></li><li><p>Sélection des fournisseurs</p></li><li><p>Négociation avec les installateurs</p></li><li><p>Suivi des travaux</p></li></ul></div></div><section><h3>Choisissez votre niveau d'accompagnement</h3><p>Faites glisser le curseur pour adapter notre intervention à vos besoins</p><p>Découverte</p><p>Accompagné</p><p>Guidé</p><p>Expert</p><p>Sur-mesure</p><div class=\"carte\"><h4>Guidé</h4><div class=\"carte\">Niveau 3/5</div><p>Expertise approfondie et accompagnement projet</p><div class=\"grille\"><div class=\"carte\"><p>Audit multicritères</p></div><div class=\"carte\"><p>Étude comparative fournisseurs</p></div><div class=\"carte\"><p>Plan d'implantation</p></div><div class=\"carte\"><p>Suivi de projet mensuel</p></div><div class=\"carte\"><p>Négociation fournisseurs</p></div><div class=\"carte\"><p>Réception des travaux</p></div></div><p>Investissement</p><p>À partir de 2 990€</p><p>Pour</p><p>Reprendre un restaurant existant</p></div></section><a href=\"/nous-contacter\"><a class=\"action\" href=\"/nous-contacter\">Demander un audit</a></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/audit-equipements\">Audit des équipements</a> · Reprise de fonds</p><h1>Reprendre un restaurant : l'état réel du matériel avant de signer</h1><p>Dans un fonds de commerce, le matériel est souvent valorisé sans que personne l'ait vraiment regardé. Nous vérifions ce qui fonctionne, ce qui est conforme et ce qu'il faudra remplacer, pour que vous négociiez en connaissance de cause.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/porte-chr.webp\" alt=\"Passe chaude d'un restaurant\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Repreneurs de restaurants, brasseries, boulangeries, hôtels-restaurants, et leurs conseils (expert-comptable, avocat, banque) qui ont besoin d'une évaluation technique indépendante avant la signature du compromis.</p></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Visite</h3><p>Inventaire du matériel cédé, essais de fonctionnement, relevé des plaques signalétiques.</p></li><li><h3>Contrôles</h3><p>Installations électriques et gaz, extraction et compensation, froid, évacuations, état des locaux techniques.</p></li><li><h3>Chiffrage</h3><p>Remplacements immédiats, remplacements à trois ans, mises aux normes, avec un budget par poste.</p></li><li><h3>Après la reprise</h3><p>Si vous le souhaitez : réorganisation de la cuisine, consultation des fournisseurs, suivi des travaux.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que vous recevez</h2></div><ul><li>L'inventaire du matériel avec l'âge et l'état de chaque appareil.</li><li>La liste des non-conformités, classées par urgence.</li><li>Le budget des remplacements et des mises aux normes, à court et moyen terme.</li><li>Un avis sur l'organisation de la cuisine au regard de votre future carte.</li></ul><p>Un diagnostic de reprise démarre à 490 € HT ; un audit complet avec rapport détaillé à partir de 1 490 € HT.</p></section><section><div class=\"titre-section\"><h2>Points d'attention</h2></div><div class=\"grille\"><div class=\"carte\"><h3>L'extraction</h3><p>Un conduit non conforme ou sous-dimensionné peut imposer des travaux lourds, voire limiter la carte.</p></div><div class=\"carte\"><h3>Le froid</h3><p>Groupes vieillissants et fluides frigorigènes en fin de vie pèsent vite sur le budget.</p></div><div class=\"carte\"><h3>Le contrat de maintenance</h3><p>Vérifiez ce qui est transféré, et ce que valent les garanties restantes.</p></div><div class=\"carte\"><h3>Les locaux techniques</h3><p>Un local froid mal ventilé ou un tableau électrique saturé se découvrent rarement lors d'une visite rapide.</p></div></div></section><!--niveaux--><section><div class=\"titre-section\"><h2>Voir aussi</h2></div><ul class=\"colonnes\"><li><a href=\"/services/audit-equipements/starter-pack\">Ouvrir un restaurant</a></li><li><a href=\"/services/audit-equipements/evolution-cuisine\">Faire évoluer une cuisine</a></li><li><a href=\"/actualites/ouvrir-restaurant-guide-technique-financier\">Les points techniques avant de signer</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Le rapport peut-il servir dans la négociation ?</h3><p>Oui. Un chiffrage précis des remplacements et des mises aux normes est un argument concret pour discuter le prix du fonds.</p><h3 class=\"question\">En combien de temps ?</h3><p>La visite se fait en une demi-journée à une journée ; le rapport suit sous une semaine, plus vite si votre calendrier de signature l'exige.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Le rapport peut-il servir dans la négociation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Un chiffrage précis des remplacements et des mises aux normes est un argument concret pour discuter le prix du fonds."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "En combien de temps ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La visite se fait en une demi-journée à une journée ; le rapport suit sous une semaine, plus vite si votre calendrier de signature l'exige."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Reprendre un restaurant : l'état réel du matériel avant de signer",
+ "redige": true
 }

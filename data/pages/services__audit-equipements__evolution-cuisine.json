@@ -1,10 +1,35 @@
 {
  "chemin": "/services/audit-equipements/evolution-cuisine",
  "famille": "service",
- "h1": "Faire évoluer sa cuisine",
- "titre": "",
- "description": "",
+ "h1": "Faire évoluer une cuisine existante : nouvelle carte, plus de couverts, mise aux normes",
+ "titre": "Rénovation et extension de cuisine professionnelle existante | Cabinet EXKI",
+ "description": "Nouvelle carte, hausse de production, extension, mise aux normes ou amélioration des conditions de travail : diagnostic de la cuisine existante, scénarios chiffrés et accompagnement des travaux, en restaurant comme en collectivité.",
  "motsCles": "conseil restauration professionnelle, audit équipements cuisine, maintenance technique restaurant, digitalisation restauration, consultant CHR",
- "html": "<section><h1>Faire évoluer sa cuisine</h1><p>Modernisation et extension de votre cuisine professionnelle existante</p><img src=\"/img/module-evolution-cuisine-new.webp\" alt=\"Évolution cuisine\" width=\"1200\" height=\"1200\" loading=\"lazy\" decoding=\"async\"><div class=\"grille\"><div class=\"carte\"><h3>Analyse des Besoins</h3><p>Évaluation de vos besoins évolutifs en fonction de votre développement, nouveaux menus, augmentation de production ou diversification.</p><ul><li><p>Étude de vos nouveaux objectifs</p></li><li><p>Analyse des contraintes actuelles</p></li><li><p>Identification des goulots d'étranglement</p></li><li><p>Évaluation de la capacité existante</p></li></ul></div><div class=\"carte\"><h3>Solutions d'Extension</h3><ul><li><p>Optimisation de l'espace existant</p></li><li><p>Propositions d'agrandissement</p></li><li><p>Réorganisation des flux</p></li><li><p>Intégration nouvelles technologies</p></li><li><p>Solutions modulaires et évolutives</p></li><li><p>Compatibilité avec l'existant</p></li><li><p>Minimisation des interruptions</p></li></ul></div><div class=\"carte\"><h3>Mise en Œuvre</h3><ul><li><p>Plan d'implantation détaillé</p></li><li><p>Phasage des travaux</p></li><li><p>Coordination des interventions</p></li><li><p>Gestion de la continuité d'activité</p></li><li><p>Formation aux nouveaux équipements</p></li><li><p>Support technique post-installation</p></li></ul></div></div><section><h3>Choisissez votre niveau d'accompagnement</h3><p>Faites glisser le curseur pour adapter notre intervention à vos besoins</p><p>Découverte</p><p>Accompagné</p><p>Guidé</p><p>Expert</p><p>Sur-mesure</p><div class=\"carte\"><h4>Guidé</h4><div class=\"carte\">Niveau 3/5</div><p>Expertise approfondie et accompagnement projet</p><div class=\"grille\"><div class=\"carte\"><p>Audit multicritères</p></div><div class=\"carte\"><p>Étude comparative fournisseurs</p></div><div class=\"carte\"><p>Plan d'implantation</p></div><div class=\"carte\"><p>Suivi de projet mensuel</p></div><div class=\"carte\"><p>Négociation fournisseurs</p></div><div class=\"carte\"><p>Réception des travaux</p></div></div><p>Investissement</p><p>À partir de 2 990€</p><p>Pour</p><p>Faire évoluer sa cuisine</p></div></section><a href=\"/nous-contacter\"></a><a class=\"action\" href=\"/nous-contacter\">Être rappelé</a></section>",
- "schemas": []
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/services/audit-equipements\">Audit des équipements</a> · Restaurants et collectivités</p><h1>Faire évoluer une cuisine existante : nouvelle carte, plus de couverts, mise aux normes</h1><p>Une cuisine conçue pour une autre carte ou un autre volume finit par freiner l'équipe. Avant d'acheter du matériel, il faut comprendre où se trouvent les blocages et choisir entre réorganiser, compléter ou transformer.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/realisation-self.webp\" alt=\"Modélisation 3D d'une salle de restauration et de ses lignes de distribution\" width=\"1200\" height=\"899\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Restaurants qui changent de carte ou augmentent leurs couverts, hôtels qui ajoutent un service, cuisines de collectivités dont le nombre de repas, le mode de liaison ou les règles ont changé, établissements qui veulent améliorer les conditions de travail des équipes.</p></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Diagnostic</h3><p>Observation en service, flux, capacité réelle des équipements, conformité, conditions de travail.</p></li><li><h3>Scénarios</h3><p>Deux ou trois options, de la réorganisation sans travaux à la restructuration, chacune chiffrée.</p></li><li><h3>Conception</h3><p>Plan d'implantation du scénario retenu, équipements à remplacer ou ajouter, besoins en fluides.</p></li><li><h3>Travaux</h3><p>Consultation des fournisseurs, phasage pour limiter l'arrêt de l'activité, réception.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que vous recevez</h2></div><ul><li>Le diagnostic de la cuisine existante et de ses goulots d'étranglement.</li><li>Des scénarios d'évolution comparés et chiffrés.</li><li>Le plan d'implantation et la liste des équipements du scénario retenu.</li><li>Le phasage des travaux et le suivi jusqu'à la réception.</li></ul><p>Sur devis selon la taille de la cuisine et l'ampleur du projet ; les niveaux d'accompagnement ci-dessous donnent les points de départ.</p></section><section><div class=\"titre-section\"><h2>Points d'attention</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Garder la cuisine ouverte</h3><p>En collectivité surtout, le phasage des travaux est souvent la vraie contrainte.</p></div><div class=\"carte\"><h3>Ne pas surdimensionner</h3><p>Le matériel se choisit sur la production réelle et ses évolutions prévisibles.</p></div><div class=\"carte\"><h3>Penser aux fluides</h3><p>Un nouvel appareil peut exiger plus de puissance électrique ou d'extraction.</p></div><div class=\"carte\"><h3>Associer les équipes</h3><p>Ceux qui travaillent dans la cuisine voient les blocages que le plan ne montre pas.</p></div></div></section><!--niveaux--><section><div class=\"titre-section\"><h2>Voir aussi</h2></div><ul class=\"colonnes\"><li><a href=\"/services/conception-cuisine-professionnelle\">Conception de cuisine</a></li><li><a href=\"/services/audit-equipements/renouvellement-equipements\">Plan de renouvellement</a></li><li><a href=\"/services/marches-publics\">Marchés publics</a></li></ul></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Faut-il fermer la cuisine ?</h3><p>Pas forcément. Nous cherchons d'abord un phasage qui permette de continuer à produire, éventuellement avec des équipements provisoires.</p><h3 class=\"question\">Et pour une collectivité ?</h3><p>La démarche est la même ; elle débouche sur les pièces techniques du marché si les travaux sont soumis à la commande publique.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Faut-il fermer la cuisine ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pas forcément. Nous cherchons d'abord un phasage qui permette de continuer à produire, éventuellement avec des équipements provisoires."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Et pour une collectivité ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La démarche est la même ; elle débouche sur les pièces techniques du marché si les travaux sont soumis à la commande publique."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Faire évoluer une cuisine existante : nouvelle carte, plus de couverts, mise aux normes",
+ "redige": true
 }

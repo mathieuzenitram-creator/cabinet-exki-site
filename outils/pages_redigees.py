@@ -1207,6 +1207,163 @@ PAGES['services__digitalisation__logiciel-sav'] = dict(
 """))
 
 
+# ================================================================== Sous-offres audit et accompagnement
+def offre(slug, *, contexte, h1, titre, description, chapeau, image, image_alt, pour_qui, etapes, livrables, points, prix, liens, questions, retour=('/services/audit-equipements', 'Audit des équipements'), niveaux=True, ariane=None):
+    fh, fs = faq(questions)
+    et = ''.join(f'<li><h3>{t}</h3><p>{d}</p></li>' for t, d in etapes)
+    pts = ''.join(f'<div class="carte"><h3>{t}</h3><p>{d}</p></div>' for t, d in points)
+    PAGES[slug] = dict(h1=h1, titre=titre, description=description, ariane=ariane or h1, schemas=[fs], html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="{retour[0]}">{retour[1]}</a> · {contexte}</p>
+<h1>{h1}</h1><p>{chapeau}</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a> <a href="#deroule">Voir le déroulé</a></p></div>
+<img src="/img/{image[0]}" alt="{image_alt}" width="{image[1]}" height="{image[2]}" fetchpriority="high"></section>
+<section><div class="titre-section"><h2>Pour qui</h2></div><p>{pour_qui}</p></section>
+<section id="deroule"><div class="titre-section"><h2>Le déroulé</h2></div><ol class="etapes">{et}</ol></section>
+<section><div class="titre-section"><h2>Ce que vous recevez</h2></div><ul>{''.join(f'<li>{l}</li>' for l in livrables)}</ul><p>{prix}</p></section>
+<section><div class="titre-section"><h2>Points d'attention</h2></div><div class="grille">{pts}</div></section>
+{'<!--niveaux-->' if niveaux else ''}
+<section><div class="titre-section"><h2>Voir aussi</h2></div><ul class="colonnes">{''.join(f'<li><a href="{u}">{l}</a></li>' for u, l in liens)}</ul></section>
+{fh}
+"""))
+
+IMG_CHR = ('porte-chr.webp', 1000, 750)
+
+offre('services__audit-equipements__reprise-restaurant', contexte='Reprise de fonds',
+    h1="Reprendre un restaurant : l'état réel du matériel avant de signer",
+    titre="Reprise de restaurant : audit du matériel et des installations avant achat | Cabinet EXKI",
+    description="Avant de racheter un fonds de restaurant : inventaire et état du matériel, conformité électrique, gaz et extraction, remplacements à prévoir et budget chiffré, utiles pour négocier le prix.",
+    chapeau="Dans un fonds de commerce, le matériel est souvent valorisé sans que personne l'ait vraiment regardé. Nous vérifions ce qui fonctionne, ce qui est conforme et ce qu'il faudra remplacer, pour que vous négociiez en connaissance de cause.",
+    image=IMG_CHR, image_alt="Passe chaude d'un restaurant", 
+    pour_qui="Repreneurs de restaurants, brasseries, boulangeries, hôtels-restaurants, et leurs conseils (expert-comptable, avocat, banque) qui ont besoin d'une évaluation technique indépendante avant la signature du compromis.",
+    etapes=[("Visite", "Inventaire du matériel cédé, essais de fonctionnement, relevé des plaques signalétiques."),
+            ("Contrôles", "Installations électriques et gaz, extraction et compensation, froid, évacuations, état des locaux techniques."),
+            ("Chiffrage", "Remplacements immédiats, remplacements à trois ans, mises aux normes, avec un budget par poste."),
+            ("Après la reprise", "Si vous le souhaitez : réorganisation de la cuisine, consultation des fournisseurs, suivi des travaux.")],
+    livrables=["L'inventaire du matériel avec l'âge et l'état de chaque appareil.", "La liste des non-conformités, classées par urgence.",
+               "Le budget des remplacements et des mises aux normes, à court et moyen terme.", "Un avis sur l'organisation de la cuisine au regard de votre future carte."],
+    prix="Un diagnostic de reprise démarre à 490 € HT ; un audit complet avec rapport détaillé à partir de 1 490 € HT.",
+    points=[("L'extraction", "Un conduit non conforme ou sous-dimensionné peut imposer des travaux lourds, voire limiter la carte."),
+            ("Le froid", "Groupes vieillissants et fluides frigorigènes en fin de vie pèsent vite sur le budget."),
+            ("Le contrat de maintenance", "Vérifiez ce qui est transféré, et ce que valent les garanties restantes."),
+            ("Les locaux techniques", "Un local froid mal ventilé ou un tableau électrique saturé se découvrent rarement lors d'une visite rapide.")],
+    liens=[("/services/audit-equipements/starter-pack", "Ouvrir un restaurant"), ("/services/audit-equipements/evolution-cuisine", "Faire évoluer une cuisine"),
+           ("/actualites/ouvrir-restaurant-guide-technique-financier", "Les points techniques avant de signer")],
+    questions=[("Le rapport peut-il servir dans la négociation ?", "Oui. Un chiffrage précis des remplacements et des mises aux normes est un argument concret pour discuter le prix du fonds."),
+               ("En combien de temps ?", "La visite se fait en une demi-journée à une journée ; le rapport suit sous une semaine, plus vite si votre calendrier de signature l'exige.")])
+
+offre('services__audit-equipements__evolution-cuisine', contexte='Restaurants et collectivités',
+    h1="Faire évoluer une cuisine existante : nouvelle carte, plus de couverts, mise aux normes",
+    titre="Rénovation et extension de cuisine professionnelle existante | Cabinet EXKI",
+    description="Nouvelle carte, hausse de production, extension, mise aux normes ou amélioration des conditions de travail : diagnostic de la cuisine existante, scénarios chiffrés et accompagnement des travaux, en restaurant comme en collectivité.",
+    chapeau="Une cuisine conçue pour une autre carte ou un autre volume finit par freiner l'équipe. Avant d'acheter du matériel, il faut comprendre où se trouvent les blocages et choisir entre réorganiser, compléter ou transformer.",
+    image=('realisation-self.webp', 1200, 899), image_alt="Modélisation 3D d'une salle de restauration et de ses lignes de distribution",
+    pour_qui="Restaurants qui changent de carte ou augmentent leurs couverts, hôtels qui ajoutent un service, cuisines de collectivités dont le nombre de repas, le mode de liaison ou les règles ont changé, établissements qui veulent améliorer les conditions de travail des équipes.",
+    etapes=[("Diagnostic", "Observation en service, flux, capacité réelle des équipements, conformité, conditions de travail."),
+            ("Scénarios", "Deux ou trois options, de la réorganisation sans travaux à la restructuration, chacune chiffrée."),
+            ("Conception", "Plan d'implantation du scénario retenu, équipements à remplacer ou ajouter, besoins en fluides."),
+            ("Travaux", "Consultation des fournisseurs, phasage pour limiter l'arrêt de l'activité, réception.")],
+    livrables=["Le diagnostic de la cuisine existante et de ses goulots d'étranglement.", "Des scénarios d'évolution comparés et chiffrés.",
+               "Le plan d'implantation et la liste des équipements du scénario retenu.", "Le phasage des travaux et le suivi jusqu'à la réception."],
+    prix="Sur devis selon la taille de la cuisine et l'ampleur du projet ; les niveaux d'accompagnement ci-dessous donnent les points de départ.",
+    points=[("Garder la cuisine ouverte", "En collectivité surtout, le phasage des travaux est souvent la vraie contrainte."),
+            ("Ne pas surdimensionner", "Le matériel se choisit sur la production réelle et ses évolutions prévisibles."),
+            ("Penser aux fluides", "Un nouvel appareil peut exiger plus de puissance électrique ou d'extraction."),
+            ("Associer les équipes", "Ceux qui travaillent dans la cuisine voient les blocages que le plan ne montre pas.")],
+    liens=[("/services/conception-cuisine-professionnelle", "Conception de cuisine"), ("/services/audit-equipements/renouvellement-equipements", "Plan de renouvellement"),
+           ("/services/marches-publics", "Marchés publics")],
+    questions=[("Faut-il fermer la cuisine ?", "Pas forcément. Nous cherchons d'abord un phasage qui permette de continuer à produire, éventuellement avec des équipements provisoires."),
+               ("Et pour une collectivité ?", "La démarche est la même ; elle débouche sur les pièces techniques du marché si les travaux sont soumis à la commande publique.")])
+
+offre('services__audit-equipements__renouvellement-equipements', contexte='Collectivités et groupes',
+    h1="Planifier le renouvellement des équipements de cuisine sur plusieurs années",
+    titre="Plan pluriannuel de renouvellement des équipements de cuisine collective | Cabinet EXKI",
+    description="Audit de vétusté du parc, priorisation des remplacements, plan pluriannuel d'investissement chiffré et accompagnement des achats pour les collectivités, établissements de santé et groupes de restauration.",
+    chapeau="Remplacer un appareil le jour où il tombe en panne coûte toujours plus cher. Un plan de renouvellement sur trois à cinq ans permet d'inscrire les bonnes sommes au budget et d'acheter dans de bonnes conditions.",
+    image=('porte-collectivites.webp', 1200, 691), image_alt="Modélisation 3D d'une salle de restauration collective",
+    pour_qui="Collectivités gestionnaires d'une ou plusieurs cuisines, établissements de santé et médico-sociaux, groupes de restauration et sociétés de restauration collective qui préparent leurs budgets d'investissement.",
+    etapes=[("Inventaire", "Chaque équipement : âge, état, historique de pannes, coût de maintenance, criticité pour le service."),
+            ("Priorités", "Classement par risque de panne, coût de maintenance, consommation et conformité."),
+            ("Plan pluriannuel", "Remplacements répartis sur trois à cinq ans, chiffrés année par année."),
+            ("Achats", "Cahiers des charges, consultation ou marché, analyse des offres, suivi des livraisons.")],
+    livrables=["L'inventaire du parc, réutilisable dans une GMAO.", "Une note de vétusté par équipement.",
+               "Le plan pluriannuel d'investissement chiffré.", "Les cahiers des charges des premiers achats."],
+    prix="À partir de 2 990 € HT pour un site ; devis pour un parc multi-sites.",
+    points=[("Les appareils critiques d'abord", "Une cellule de refroidissement ou un lave-vaisselle à convoyeur en panne arrête la production."),
+            ("Le coût sur la durée", "Énergie, eau et maintenance pèsent souvent plus que le prix d'achat."),
+            ("Les fluides frigorigènes", "Les restrictions sur certains fluides orientent le calendrier de remplacement du froid."),
+            ("Les règles d'achat", "Le plan doit tenir compte des seuils et des délais de la commande publique.")],
+    liens=[("/services/marches-publics", "Marchés publics"), ("/services/digitalisation/gestion-gmao", "GMAO"),
+           ("/actualites/cout-total-possession-materiel-cuisine-10-ans", "Le coût total sur dix ans")],
+    questions=[("Le plan tient-il compte de nos budgets ?", "Oui. Nous le construisons à partir de vos enveloppes annuelles et proposons des arbitrages quand tout ne peut pas être financé."),
+               ("Le mettez-vous à jour ?", "Sur demande, une mise à jour annuelle permet d'intégrer les pannes et les achats de l'année.")])
+
+offre('services__audit-equipements__bilan-energetique', contexte='Énergie',
+    h1="Bilan énergétique des équipements de cuisine professionnelle",
+    titre="Bilan énergétique cuisine professionnelle : mesures et plan d'action | Cabinet EXKI",
+    description="Mesure des consommations des équipements de cuisine (froid, cuisson, laverie, extraction), repérage des dérives, actions sans investissement et investissements chiffrés avec leur retour. À partir de 1 800 € HT.",
+    chapeau="Le froid, la cuisson, la laverie et l'extraction représentent l'essentiel de la facture d'énergie d'une cuisine. Nous mesurons ce que chaque poste consomme réellement et chiffrons les actions, des plus simples aux investissements.",
+    image=('cuisson-inox.webp', 1000, 750), image_alt="Ligne de cuisson inox sous hotte",
+    pour_qui="Restaurants, hôtels, cuisines de collectivités et cuisines centrales qui voient leur facture d'énergie augmenter ou préparent un renouvellement d'équipements.",
+    etapes=[("Factures", "Analyse de douze à vingt-quatre mois de consommations, puissance souscrite, courbe de charge si disponible."),
+            ("Mesures", "Relevés sur les principaux postes, temps de fonctionnement, températures, usages réels en service."),
+            ("Analyse", "Répartition de la consommation par poste et liste des écarts constatés."),
+            ("Plan d'action", "Organisation, maintenance, investissement : chaque action chiffrée avec son économie et sa durée de retour.")],
+    livrables=["Le rapport de mesures par poste.", "Le plan d'action chiffré et priorisé.", "La liste des aides à vérifier pour les investissements (certificats d'économies d'énergie, dispositifs régionaux)."],
+    prix="À partir de 1 800 € HT pour une cuisine ; devis pour plusieurs sites.",
+    points=[("La consommation hors service", "Ce qui consomme quand personne ne cuisine révèle souvent les premiers gisements."),
+            ("Le froid", "Condenseurs encrassés et joints usés font tourner les compresseurs plus longtemps."),
+            ("Les horaires d'allumage", "Un plan d'allumage par appareil ne coûte rien et se voit sur la facture."),
+            ("Les aides", "Elles s'engagent avant la commande : on les vérifie dans le plan, on ne les promet pas d'avance.")],
+    liens=[("/actualites/audit-energetique-cuisine-economies", "Où partent vos kilowattheures"), ("/actualites/economie-energie-restauration-collective", "10 leviers en restauration collective"),
+           ("/services/maintenance-technique", "Maintenance")],
+    questions=[("Combien peut-on économiser ?", "Cela dépend entièrement de l'état de départ : nous ne promettons pas de pourcentage. Le rapport calcule les économies sur vos propres consommations."),
+               ("Faut-il installer des compteurs ?", "Pas nécessairement : des mesures ponctuelles suffisent pour la plupart des postes. Des sous-compteurs peuvent être recommandés pour suivre les résultats.")], niveaux=False)
+
+offre('services__audit-equipements__franchise', contexte='Réseaux et franchises',
+    h1="Franchise de restauration : standardiser les équipements du concept",
+    titre="Franchise restauration : cahier des charges équipements et guide d'implantation | Cabinet EXKI",
+    description="Pour les têtes de réseau : parc d'équipements standardisé, cahier des charges technique, guide d'implantation, contrôle des nouvelles ouvertures et maintenance standardisée.",
+    chapeau="Un concept qui se duplique doit produire la même chose partout. Cela passe par un parc d'équipements défini, un guide d'implantation clair et un contrôle des ouvertures.",
+    image=IMG_CHR, image_alt="Passe chaude d'un restaurant",
+    pour_qui="Têtes de réseau et franchiseurs en restauration rapide, boulangerie, restauration à thème ; concepts qui préparent leurs premières ouvertures en franchise.",
+    etapes=[("Analyse du concept", "Carte, procédés, cadences, contraintes des locaux types."),
+            ("Standard d'équipements", "Liste des équipements clés, spécifications, alternatives acceptées, critères de choix des fournisseurs."),
+            ("Documentation", "Cahier des charges technique, guide d'implantation, procédures d'installation et de maintenance."),
+            ("Réseau", "Audit des nouvelles ouvertures, accompagnement des franchisés, mise à jour du standard.")],
+    livrables=["Le cahier des charges technique du concept.", "Le guide d'implantation avec plans types.",
+               "Le plan de maintenance standard.", "La grille d'audit des ouvertures."],
+    prix="Sur devis selon la taille du réseau et le nombre d'ouvertures prévues.",
+    points=[("Des alternatives", "Imposer une seule référence fragilise le réseau en cas de rupture ou d'évolution du produit."),
+            ("Des locaux différents", "Le guide doit prévoir plusieurs configurations de surface et de fluides."),
+            ("La maintenance", "Un parc homogène permet de négocier un contrat de maintenance réseau."),
+            ("La formation", "Les équipes des franchisés doivent maîtriser les équipements clés dès l'ouverture.")],
+    liens=[("/services/conception-cuisine-professionnelle", "Conception de cuisine"), ("/services/digitalisation/gestion-gmao", "GMAO multi-sites"),
+           ("/services/audit-equipements/starter-pack", "Ouvrir un restaurant")],
+    questions=[("Négociez-vous avec les fournisseurs ?", "Nous préparons les cahiers des charges et organisons la consultation ; la tête de réseau choisit et contracte avec les fournisseurs."),
+               ("Contrôlez-vous les ouvertures ?", "Oui, avec une grille d'audit commune, sur site avant l'ouverture.")])
+
+offre('services__suivi-chantier', contexte='Installation et réception', retour=('/services/conception-cuisine-professionnelle', 'Conception de cuisine'),
+    h1="Suivi de chantier et réception des équipements de cuisine",
+    titre="Suivi de chantier cuisine professionnelle et réception des équipements | Cabinet EXKI",
+    description="Coordination des intervenants, contrôle des installations et des raccordements, vérification des réglages, réception, levée des réserves et prise en main des équipements par les équipes.",
+    chapeau="Un bon matériel mal installé tombe en panne. Nous suivons le chantier côté cuisine : raccordements, réglages, essais et réception, pour que les équipements tiennent dans le temps.",
+    image=('conception-plan-implantation.webp', 1407, 695), image_alt="Plan d'implantation repéré d'un espace de restauration",
+    pour_qui="Maîtres d'ouvrage publics et privés, restaurateurs et hôteliers qui font installer une cuisine, architectes qui veulent un spécialiste cuisine sur le chantier.",
+    etapes=[("Préparation", "Vérification des réservations et des fluides avant l'arrivée du matériel."),
+            ("Suivi", "Réunions de chantier, coordination entre installateur cuisine, électricien, plombier et ventilation."),
+            ("Contrôles", "Raccordements, évacuations, extraction, réglages, essais en charge."),
+            ("Réception", "Procès-verbal, liste des réserves, suivi de leur levée, formation des équipes.")],
+    livrables=["Les comptes rendus de visite.", "Les fiches de contrôle par équipement.", "Le procès-verbal de réception et la liste des réserves.", "Le dossier des ouvrages exécutés côté cuisine (notices, garanties)."],
+    prix="Sur devis selon la durée du chantier et le nombre de visites.",
+    points=[("Les réservations", "Une évacuation ou une alimentation mal placée se corrige facilement avant la pose, beaucoup plus difficilement après."),
+            ("Les réglages", "Brûleurs, régulations, dosages : un appareil livré n'est pas un appareil réglé."),
+            ("Les garanties", "Elles démarrent souvent à la livraison : la réception doit être faite et tracée."),
+            ("La prise en main", "Une équipe qui ne connaît pas ses appareils les utilise mal et les use plus vite.")],
+    liens=[("/services/conception-cuisine-professionnelle", "Conception de cuisine"), ("/services/marches-publics", "Marchés publics"), ("/services/maintenance-technique", "Maintenance")],
+    questions=[("Intervenez-vous si vous n'avez pas conçu la cuisine ?", "Oui. Nous reprenons les plans existants et vérifions leur cohérence avant le début du suivi."),
+               ("Combien de visites prévoir ?", "Selon l'ampleur du chantier, de quelques visites aux étapes clés jusqu'à une présence hebdomadaire.")], niveaux=False)
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:
