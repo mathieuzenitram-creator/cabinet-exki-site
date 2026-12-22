@@ -186,7 +186,7 @@ function contenuAccueil(p) {
     <h2>${nom}</h2>
     <p>${texte}</p>
     <span class="porte__photo"><img src="/img/${img}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async"></span>
-    <span class="porte__lien">${{ installateurs: 'Nos services aux installateurs', chr: 'Nos services aux restaurants', collectivites: 'Nos services aux collectivités' }[cls]}</span>
+    <span class="porte__fleche" aria-hidden="true"><svg viewBox="0 0 32 16" width="32" height="16"><path d="M0 8h30M23 1l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
   </a>`;
   return `<section class="ouverture">
   <h1>Conseil, audit et formation pour les cuisines professionnelles</h1>
