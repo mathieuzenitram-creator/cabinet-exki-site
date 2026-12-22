@@ -208,13 +208,12 @@ function contenuAccueil(p) {
 <section class="bloc-accueil mission">
   <figure>
     <img src="/img/conception-plan-zones.webp" alt="Plan de zonage d’une cuisine professionnelle : réception, stockage, préparations, cuisson, laverie" width="997" height="715" loading="lazy" decoding="async">
-    <figcaption>Plan de zonage établi par le cabinet — marche en avant, de la réception à la laverie.</figcaption>
+    <figcaption>Plan de zonage établi par le bureau d’études : la marche en avant, de la réception à la laverie.</figcaption>
   </figure>
   <div>
-    <p class="mission__contexte">Mission en cours</p>
-    <h2>Lycée hôtelier de Cotonou, Bénin</h2>
-    <p>Programmation, zonage et CCTP complet des cuisines pédagogiques : vingt-neuf zones, de la réception des marchandises à la laverie.</p>
-    <p><a href="/references">Voir nos références</a></p>
+    <h2>Chaque projet commence par le zonage</h2>
+    <p>Avant de choisir un seul équipement, nous découpons la cuisine en zones et traçons les flux : marchandises, personnel, vaisselle, déchets. C’est ce plan qui évite les croisements entre propre et sale et fixe la place de chaque poste.</p>
+    <p><a href="/services/conception-cuisine-professionnelle">Notre méthode de conception</a></p>
   </div>
 </section>
 <section class="bande bande--inox"><div class="bande__inner realisations">
