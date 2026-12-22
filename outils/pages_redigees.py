@@ -1057,7 +1057,7 @@ PAGES['services__maintenance-technique'] = dict(
 {_fh}
 """))
 
-_q = [("Vendez-vous un logiciel ?", "Non. Nous partons de votre organisation, puis nous paramétrons l'outil adapté, souvent une solution du marché configurée pour vos équipements et vos sites. L'audit terrain vient toujours en premier."),
+_q = [("Le logiciel GMAO est-il loué ?", "Non. Il vous est vendu et vous appartient, sans abonnement mensuel. L'audit terrain vient toujours en premier, pour que l'outil soit paramétré sur votre organisation réelle."),
       ("À qui s'adressent ces services ?", "Aux installateurs et mainteneurs de cuisine professionnelle pour leur SAV et leur image, et aux gestionnaires de parcs (groupes de restauration, collectivités) pour le suivi de la maintenance."),
       ("Que deviennent nos données ?", "Elles vous appartiennent. Nous vérifions avant la mise en place que vous pourrez les exporter si vous changez d'outil.")]
 _fh, _fs = faq(_q)
@@ -1075,7 +1075,7 @@ PAGES['services__digitalisation'] = dict(
 
 <section id="offres"><div class="titre-section"><h2>Trois offres</h2></div>
 <div class="grille">
-<a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Pour les groupes et collectivités : inventaire du parc, plan préventif, suivi des interventions et des coûts, multi-sites. Audit terrain puis outil paramétré.</p><p class="carte__info">À partir de 2 500 € HT</p></a>
+<a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Pour les groupes et collectivités : inventaire du parc, plan préventif, suivi des interventions et des coûts, multi-sites. Audit terrain puis outil paramétré.</p><p class="carte__info">À partir de 2 500 € HT, logiciel vendu, sans abonnement</p></a>
 <a href="/services/digitalisation/logiciel-sav"><h3>Logiciel SAV</h3><p>Pour les installateurs : demandes clients, planning des techniciens, historique par équipement, pièces, facturation.</p><p class="carte__info">À partir de 3 550 € HT</p></a>
 <a href="/services/digitalisation/presence-web"><h3>Image et présence en ligne</h3><p>Pour les installateurs : fiche Google, site vitrine, prise de rendez-vous, identité visuelle, boutique de pièces détachées.</p><p class="carte__info">À partir de 2 550 € HT</p></a>
 </div></section>
@@ -1122,20 +1122,21 @@ PAGES['services__digitalisation__presence-web'] = dict(
 """))
 
 
-_q = [("Combien coûte la GMAO ?", "À partir de 2 500 € HT pour le logiciel paramétré. L'audit terrain, la reprise des données et l'accompagnement au déploiement sont chiffrés selon le nombre de sites et d'équipements."),
+_q = [("Combien coûte la GMAO ?", "À partir de 2 500 € HT. Le logiciel vous est vendu : il n'y a pas d'abonnement mensuel, et il vous appartient. L'audit terrain, la reprise des données et l'accompagnement au déploiement sont chiffrés selon le nombre de sites et d'équipements."),
+      ("Est-ce un abonnement ?", "Non. Contrairement aux logiciels en location, dont l'éditeur reste propriétaire et qui se paient chaque mois, la GMAO est achetée une fois et devient votre propriété, avec vos données."),
       ("À partir de combien de sites est-ce utile ?", "Dès qu'il y a plusieurs sites ou un parc important sur un seul site, par exemple une cuisine centrale. Pour un restaurant seul, un plan de maintenance tenu sur un tableur suffit souvent : nous vous le dirons."),
       ("Nos prestataires de maintenance pourront-ils l'utiliser ?", "Oui, c'est même recommandé : un accès limité leur permet de déposer leurs comptes rendus directement sur l'équipement concerné."),
-      ("Nos données nous appartiennent-elles ?", "Oui. Nous vérifions avant la mise en place qu'elles peuvent être exportées si vous changez d'outil.")]
+      ("Nos données nous appartiennent-elles ?", "Oui, comme le logiciel lui-même. Elles restent exportables à tout moment.")]
 _fh, _fs = faq(_q)
 PAGES['services__digitalisation__gestion-gmao'] = dict(
     h1="GMAO pour la restauration multi-sites : audit terrain, puis outil paramétré",
     titre="GMAO restauration et cuisine professionnelle multi-sites | Cabinet EXKI",
-    description="GMAO pour groupes de restauration, collectivités et cuisines centrales : inventaire terrain du parc, paramétrage par site et par équipement, déploiement et suivi. À partir de 2 500 € HT.",
+    description="GMAO pour groupes de restauration, collectivités et cuisines centrales : logiciel vendu et non loué, inventaire terrain du parc, paramétrage par site, déploiement. À partir de 2 500 € HT, sans abonnement.",
     ariane="GMAO", schemas=[_fs],
     html=compact(f"""
 <section class="ouv-deux"><div><p class="contexte"><a href="/services/digitalisation">Digitalisation</a> · Groupes, collectivités, cuisines centrales</p>
 <h1>GMAO pour la restauration multi-sites : audit terrain, puis outil paramétré</h1>
-<p>Quand on gère plusieurs cuisines, la maintenance se perd vite entre les sites, les prestataires et les factures. Une GMAO remet tout au même endroit, à condition de partir d'un inventaire fiable et d'un outil que les équipes utilisent vraiment.</p>
+<p>Quand on gère plusieurs cuisines, la maintenance se perd vite entre les sites, les prestataires et les factures. Une GMAO remet tout au même endroit, à condition de partir d'un inventaire fiable et d'un outil que les équipes utilisent vraiment. Le logiciel est vendu, pas loué : il vous appartient, sans abonnement.</p>
 <p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre parc</a> <a href="#methode">Voir la méthode</a></p></div>
 <img src="/img/gmao-cuisine-pro-enhanced.webp" alt="Suivi numérique de la maintenance d'équipements de cuisine professionnelle" width="1376" height="768" fetchpriority="high"></section>
 
