@@ -1057,7 +1057,7 @@ PAGES['services__maintenance-technique'] = dict(
 {_fh}
 """))
 
-_q = [("Le logiciel GMAO est-il loué ?", "Non. Il vous est vendu et vous appartient, sans abonnement mensuel. L'audit terrain vient toujours en premier, pour que l'outil soit paramétré sur votre organisation réelle."),
+_q = [("Les logiciels sont-ils loués ?", "Non. La GMAO comme le logiciel SAV vous sont vendus et vous appartiennent, sans abonnement mensuel. L'audit terrain vient toujours en premier, pour que l'outil soit paramétré sur votre organisation réelle."),
       ("À qui s'adressent ces services ?", "Aux installateurs et mainteneurs de cuisine professionnelle pour leur SAV et leur image, et aux gestionnaires de parcs (groupes de restauration, collectivités) pour le suivi de la maintenance."),
       ("Que deviennent nos données ?", "Elles vous appartiennent. Nous vérifions avant la mise en place que vous pourrez les exporter si vous changez d'outil.")]
 _fh, _fs = faq(_q)
@@ -1076,7 +1076,7 @@ PAGES['services__digitalisation'] = dict(
 <section id="offres"><div class="titre-section"><h2>Trois offres</h2></div>
 <div class="grille">
 <a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Pour les groupes et collectivités : inventaire du parc, plan préventif, suivi des interventions et des coûts, multi-sites. Audit terrain puis outil paramétré.</p><p class="carte__info">À partir de 2 500 € HT, logiciel vendu, sans abonnement</p></a>
-<a href="/services/digitalisation/logiciel-sav"><h3>Logiciel SAV</h3><p>Pour les installateurs : demandes clients, planning des techniciens, historique par équipement, pièces, facturation.</p><p class="carte__info">À partir de 3 550 € HT</p></a>
+<a href="/services/digitalisation/logiciel-sav"><h3>Logiciel SAV</h3><p>Pour les installateurs : demandes clients, planning des techniciens, historique par équipement, pièces, facturation.</p><p class="carte__info">À partir de 3 550 € HT, logiciel vendu, sans abonnement</p></a>
 <a href="/services/digitalisation/presence-web"><h3>Image et présence en ligne</h3><p>Pour les installateurs : fiche Google, site vitrine, prise de rendez-vous, identité visuelle, boutique de pièces détachées.</p><p class="carte__info">À partir de 2 550 € HT</p></a>
 </div></section>
 
@@ -1172,17 +1172,18 @@ PAGES['services__digitalisation__gestion-gmao'] = dict(
 
 _q = [("Quel logiciel installez-vous ?", "Nous choisissons et paramétrons une solution adaptée à la taille de votre entreprise et à vos habitudes de travail, après avoir observé votre organisation. Nous ne sommes liés à aucun éditeur."),
       ("Les techniciens doivent-ils saisir beaucoup ?", "Le moins possible : depuis un téléphone, l'intervention se clôture en quelques champs, avec photos et signature du client."),
-      ("Que comprend le prix ?", "3 550 € HT : paramétrage, reprise de votre base clients et équipements, formation des équipes et six mois de support.")]
+      ("Que comprend le prix ?", "3 550 € HT : le logiciel, son paramétrage, la reprise de votre base clients et équipements, la formation des équipes et six mois de support."),
+      ("Est-ce un abonnement ?", "Non. Le logiciel SAV vous est vendu et vous appartient, avec vos données, sans abonnement mensuel.")]
 _fh, _fs = faq(_q)
 PAGES['services__digitalisation__logiciel-sav'] = dict(
     h1="Logiciel SAV pour installateurs de cuisine professionnelle",
     titre="Logiciel SAV installateur cuisine professionnelle : interventions, planning, facturation | Cabinet EXKI",
-    description="Mise en place d'un logiciel SAV pour les installateurs et mainteneurs de cuisine professionnelle : demandes clients, planning des techniciens, historique par équipement, pièces, facturation. 3 550 € HT.",
+    description="Logiciel SAV vendu, sans abonnement, pour les installateurs et mainteneurs de cuisine professionnelle : demandes clients, planning des techniciens, historique par équipement, pièces, facturation. 3 550 € HT.",
     ariane="Logiciel SAV", schemas=[_fs],
     html=compact(f"""
 <section class="ouv-deux"><div><p class="contexte"><a href="/services/digitalisation">Digitalisation</a> · Installateurs et mainteneurs</p>
 <h1>Logiciel SAV pour installateurs de cuisine professionnelle</h1>
-<p>Appels notés sur un carnet, planning sur un tableau blanc, bons d'intervention ressaisis au bureau, factures qui partent avec deux semaines de retard : un logiciel SAV bien paramétré fait gagner des heures chaque semaine et accélère l'encaissement.</p>
+<p>Appels notés sur un carnet, planning sur un tableau blanc, bons d'intervention ressaisis au bureau, factures qui partent avec deux semaines de retard : un logiciel SAV bien paramétré fait gagner des heures chaque semaine et accélère l'encaissement. Le logiciel est vendu, pas loué : il vous appartient, sans abonnement.</p>
 <p class="ouv-actions"><a class="action" href="/nous-contacter">Demander une démonstration</a></p></div>
 <img src="/img/terrain-plaque-signaletique.webp" alt="Plaque signalétique d'un équipement professionnel photographiée en intervention" width="960" height="1280" fetchpriority="high"></section>
 
@@ -1407,7 +1408,7 @@ PAGES['services'] = dict(
 <section><div class="titre-section"><h2>3. Outils numériques</h2></div>
 <div class="grille">
 {lien_carte('/services/digitalisation/gestion-gmao', 'GMAO', 'Pour les parcs multi-sites ; logiciel vendu, sans abonnement.')}
-{lien_carte('/services/digitalisation/logiciel-sav', 'Logiciel SAV', 'Pour les installateurs : demandes, planning, interventions, facturation.')}
+{lien_carte('/services/digitalisation/logiciel-sav', 'Logiciel SAV', 'Pour les installateurs : demandes, planning, interventions, facturation ; logiciel vendu, sans abonnement.')}
 {lien_carte('/services/digitalisation/presence-web', 'Image et présence en ligne', 'Fiche Google, site, identité visuelle pour les installateurs.')}
 </div></section>
 
