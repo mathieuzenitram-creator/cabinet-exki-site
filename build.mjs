@@ -255,7 +255,10 @@ for (const p of toutes.values()) {
   const m = miettes(p.chemin, p.ariane || p.h1);
   const en = pagesEn.get(p.chemin);
   const alternates = en ? [{ langue: 'fr', chemin: p.chemin }, { langue: 'en', chemin: en.chemin }, { langue: 'x-default', chemin: p.chemin }] : [];
-  const html = videos[p.chemin] ? p.html.replace('</section>', blocVideo(p) + '</section>') : p.html;
+  const vide = '<section><h2>Vidéo pédagogique</h2></section>';
+  const html = p.html.includes(vide)
+    ? p.html.replace(vide, videos[p.chemin] ? `<section><h2>Vidéo pédagogique</h2>${blocVideo(p)}</section>` : '')
+    : videos[p.chemin] ? p.html.replace('</section>', blocVideo(p) + '</section>') : p.html;
   const info = p.famille === 'article' ? infosArticle(p) : null;
   if (info?.auteur && !(p.schemas || []).some((s) => s['@type'] === 'Article')) p.schemas = [...(p.schemas || []), { '@context': 'https://schema.org', '@type': 'Article', headline: p.h1, description: p.description }];
   for (const s of (p.schemas || []).filter((s) => s['@type'] === 'Article' && info)) {

@@ -60,7 +60,7 @@ export const piedDePage = [
     titre: 'Le cabinet',
     liens: [
       ['L’équipe', '/equipe'],
-      ['Références', '/references'],
+      ['Projets', '/references'],
       ['Actualités', '/actualites'],
       ['Toutes nos prestations', '/services'],
       ['Nous contacter', '/nous-contacter'],
