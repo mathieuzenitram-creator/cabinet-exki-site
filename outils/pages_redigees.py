@@ -1649,16 +1649,16 @@ agence('agences__paca', ville="Sud-Est",
 
 
 # ================================================================== Bureau d'études externalisé (installateurs)
-_q = [("Pourquoi externaliser plutôt qu'embaucher un dessinateur ?", "Un dessinateur salarié représente un salaire de 2 000 à 3 000 € par mois, charges en plus, souvent pour un profil peu expérimenté qu'il faut former à la cuisine professionnelle. Avec le Cabinet EXKI, vous travaillez avec des spécialistes expérimentés, à partir de 500 € HT par mois."),
+_q = [("Pourquoi externaliser plutôt qu'embaucher un dessinateur ?", "Un dessinateur salarié représente un salaire de 2 000 à 3 000 € par mois, charges en plus, souvent pour un profil peu expérimenté qu'il faut former à la cuisine professionnelle. Avec le Cabinet EXKI, vous travaillez avec des spécialistes expérimentés, à partir de 1 000 € HT par mois."),
       ("Les plans sont-ils à notre nom ?", "Oui. Les plans et documents sont livrés avec votre cartouche et vos coordonnées : pour votre client, c'est votre bureau d'études. Nous ne contactons pas vos clients sans votre accord."),
       ("Quels formats livrez-vous ?", "Les plans au format DWG (AutoCAD) et PDF, les tableaux de puissance et de fluides sous Excel, les vues 3D en images. Vous pouvez reprendre et modifier les fichiers."),
       ("En combien de temps ?", "Selon la taille du projet, de quelques jours pour un plan d'implantation à deux ou trois semaines pour un dossier d'exécution complet. Pour une réponse à un appel d'offres, nous calons le planning sur la date limite."),
-      ("Comment est-ce facturé ?", "Par un abonnement annuel réglé chaque mois, à partir de 500 € HT par mois selon votre volume ; le contenu exact est fixé dans le contrat. Un dossier ponctuel peut aussi être réalisé sur devis.")]
+      ("Comment est-ce facturé ?", "Par un abonnement annuel réglé chaque mois, à partir de 1 000 € HT par mois selon votre volume ; le contenu exact est fixé dans le contrat. Un dossier ponctuel peut aussi être réalisé sur devis.")]
 _fh, _fs = faq(_q)
 PAGES['services__bureau-etudes-externalise'] = dict(
     h1="Votre bureau d'études externalisé : plans, bilans de puissance, plans d'exécution",
     titre="Bureau d'études externalisé pour installateurs de cuisine professionnelle | Cabinet EXKI",
-    description="Bureau d'études externalisé pour installateurs de cuisine professionnelle : plans d'implantation, bilans de puissance, plans d'exécution et vues 3D, livrés à votre nom. Abonnement à partir de 500 € HT par mois.",
+    description="Bureau d'études externalisé pour installateurs de cuisine professionnelle : plans d'implantation, bilans de puissance, plans d'exécution et vues 3D, livrés à votre nom. Abonnement à partir de 1 000 € HT par mois.",
     ariane="Bureau d'études externalisé", schemas=[_fs],
     html=compact(f"""
 <section class="ouv-deux"><div><p class="contexte"><a href="/secteurs/installateurs-cuisine">Installateurs et BET</a> · Bureau d'études</p>
@@ -1669,7 +1669,7 @@ PAGES['services__bureau-etudes-externalise'] = dict(
 
 <section><div class="titre-section"><h2>Pourquoi externaliser</h2></div>
 <div class="grille">
-<div class="carte"><h3>Moins cher qu'un poste salarié</h3><p>Un dessinateur salarié coûte 2 000 à 3 000 € de salaire par mois, charges en plus, souvent sans grande expérience. Notre abonnement démarre à 500 € HT par mois, sans logiciel de CAO à acheter ni formation à financer.</p></div>
+<div class="carte"><h3>Moins cher qu'un poste salarié</h3><p>Un dessinateur salarié coûte 2 000 à 3 000 € de salaire par mois, charges en plus, souvent sans grande expérience. Notre abonnement démarre à 1 000 € HT par mois, sans logiciel de CAO à acheter ni formation à financer.</p></div>
 <div class="carte"><h3>Une expertise du métier</h3><p>Nos plans sont faits par des gens qui connaissent la cuisine professionnelle : marche en avant, puissances, extraction, contraintes des fabricants.</p></div>
 <div class="carte"><h3>De la capacité quand il le faut</h3><p>Pic d'appels d'offres, gros chantier, absence d'un collaborateur : vous absorbez la charge sans recruter.</p></div>
 <div class="carte"><h3>Des dossiers qui gagnent</h3><p>Des plans clairs et des pièces techniques solides pèsent dans la note technique d'un appel d'offres et rassurent un maître d'ouvrage.</p></div>
@@ -1687,7 +1687,7 @@ PAGES['services__bureau-etudes-externalise'] = dict(
 
 <section id="formules"><div class="titre-section"><h2>Les formules</h2></div>
 <div class="grille">
-<div class="carte"><h3>Abonnement annuel</h3><p class="niveaux__prix">À partir de 500 € HT par mois</p><p>Contrat d'un an réglé mensuellement, dimensionné sur votre volume de dossiers. Le nombre de plans et les conditions sont précisés dans le contrat.</p></div>
+<div class="carte"><h3>Abonnement annuel</h3><p class="niveaux__prix">À partir de 1 000 € HT par mois</p><p>Contrat d'un an réglé mensuellement, dimensionné sur votre volume de dossiers. Le nombre de plans et les conditions sont précisés dans le contrat.</p></div>
 <div class="carte"><h3>Dossier ponctuel</h3><p class="niveaux__prix">Sur devis</p><p>Un plan d'implantation, un bilan de puissance, un dossier d'exécution ou les pièces d'un appel d'offres, chiffrés au dossier.</p></div>
 </div></section>
 <section><div class="titre-section"><h2>Comment ça marche</h2></div>
