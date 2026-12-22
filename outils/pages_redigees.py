@@ -894,6 +894,11 @@ PAGES['services__conception-cuisine-professionnelle'] = dict(
 <li><h3>Consultation et suivi</h3><p>Spécifications des équipements, analyse des offres, réunions de chantier, réception et levée des réserves.</p></li>
 </ol></section>
 
+<section><div class="titre-section"><h2>Votre projet</h2></div>
+<div class="grille">
+<a href="/services/conception-cuisine-professionnelle/restaurants"><h3>Restaurants et hôtels</h3><p>Une cuisine dessinée à partir de la carte et du coup de feu.</p></a>
+<a href="/services/conception-cuisine-professionnelle/cuisine-centrale"><h3>Collectivités et cuisines centrales</h3><p>Programme, liaison chaude ou froide, marché public.</p></a>
+</div></section>
 <section><div class="titre-section"><h2>Ce que nous livrons</h2></div>
 <ul>
 <li>Le programme fonctionnel validé avec vous.</li>
@@ -907,7 +912,7 @@ PAGES['services__conception-cuisine-professionnelle'] = dict(
 
 <section><div class="titre-section"><h2>Restauration collective</h2></div>
 <p>Cuisines scolaires, hospitalières, d'EHPAD, cuisines centrales et restaurants d'entreprise ont leurs propres contraintes : volumes, liaison chaude ou froide, nombre de satellites, refroidissement rapide, plats témoins, nettoyabilité des locaux et du matériel, budget public. Nous dimensionnons chaque zone (réception, stockage, préparation, cuisson, conditionnement, expédition, laverie) sur la production réelle et ses évolutions prévisibles, en pensant dès le départ à la maintenance.</p>
-<p>Pour les maîtres d'ouvrage publics, l'étude se prolonge par la rédaction des pièces techniques du marché et l'analyse des offres : voir <a href="/services/marches-publics">marchés publics</a>.</p></section>
+<p>Pour les maîtres d'ouvrage publics, l'étude se prolonge par la rédaction des pièces techniques du marché et l'analyse des offres. Voir <a href="/services/conception-cuisine-professionnelle/cuisine-centrale">conception de cuisine centrale et collective</a> et <a href="/services/marches-publics">marchés publics</a>.</p></section>
 
 <section><div class="titre-section"><h2>Restaurants et hôtels</h2></div>
 <p>En restauration commerciale, la surface est rare et chère. L'implantation part de la carte : chaque poste est placé pour limiter les pas, faciliter le coup de feu et garder la cuisine propre. En hôtellerie, il faut articuler cuisine principale, petit-déjeuner, banquets, room service et bar.</p>
@@ -1797,6 +1802,109 @@ PAGES['services__audit-equipements__collectivites'] = dict(
 <a href="/services/marches-publics"><h3>Marchés publics</h3><p>CCTP neutres, analyse des offres, suivi d'exécution pour les remplacements.</p></a>
 <a href="/services/audit-equipements/evolution-cuisine"><h3>Faire évoluer la cuisine</h3><p>Hausse du nombre de repas, liaison froide, mise aux normes.</p></a>
 <a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Suivre la maintenance de toutes vos cuisines à partir de l'inventaire.</p></a>
+</div></section>
+{_fh}
+"""))
+
+
+# ================================================================== Conception cuisine centrale / collectivités
+_q = [("Liaison chaude ou liaison froide ?", "Cela dépend du nombre de satellites, des distances, des horaires de livraison et des effectifs. La liaison froide découple production et service mais impose cellules de refroidissement, conditionnement et remise en température ; nous comparons les deux scénarios dans le programme."),
+      ("Intervenez-vous avant l'architecte ?", "Idéalement oui : le programme fonctionnel fixe les surfaces, les flux et les besoins en fluides, que l'architecte intègre ensuite. Nous travaillons aussi avec une maîtrise d'œuvre déjà désignée."),
+      ("Rédigez-vous le marché des équipements ?", "Oui. L'étude se prolonge par le CCTP, le bordereau de prix, l'analyse des offres et le suivi jusqu'à la réception."),
+      ("Gardez-vous une cuisine en fonctionnement pendant les travaux ?", "C'est souvent la contrainte principale. Nous phasons les travaux ou prévoyons une solution provisoire pour que les repas continuent d'être servis.")]
+_fh, _fs = faq(_q)
+PAGES['services__conception-cuisine-professionnelle__cuisine-centrale'] = dict(
+    h1="Conception de cuisine centrale et de cuisine collective",
+    titre="Conception cuisine centrale et cuisine collective : programme, plans, marché | Cabinet EXKI",
+    description="Conception de cuisines centrales, scolaires, hospitalières et d'EHPAD : programme fonctionnel, liaison chaude ou froide, zonage et marche en avant, plans, tableau des fluides, CCTP et suivi jusqu'à la réception.",
+    ariane="Cuisine centrale et collective", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/secteurs/restauration-collective">Collectivités</a> · Conception</p>
+<h1>Conception de cuisine centrale et de cuisine collective</h1>
+<p>Construire, agrandir ou restructurer une cuisine qui produit des centaines ou des milliers de repas par jour : nous fixons le programme, dessinons l'implantation, chiffrons les équipements et préparons le marché, pour que la cuisine fonctionne dès le premier service et pour les vingt ans qui suivent.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a> <a href="#deroule">Voir le déroulé</a></p></div>
+<img src="/img/conception-plan-zones.webp" alt="Plan de zonage d'une cuisine collective avec marche en avant" width="997" height="715" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Les projets que nous accompagnons</h2></div>
+<div class="grille">
+<div class="carte"><h3>Cuisine centrale</h3><p>Création ou extension d'une unité de production qui livre écoles, crèches, foyers ou portage à domicile.</p></div>
+<div class="carte"><h3>Cuisine scolaire sur place</h3><p>Restructuration d'une cuisine de groupe scolaire, de collège ou de lycée, souvent pendant l'année scolaire.</p></div>
+<div class="carte"><h3>Santé et EHPAD</h3><p>Textures modifiées, régimes, horaires décalés, distribution en chambre ou en salle à manger.</p></div>
+<div class="carte"><h3>Restaurant administratif ou d'entreprise</h3><p>Self, distribution en îlots, laverie, gestion des pics de fréquentation.</p></div>
+</div></section>
+
+<section id="deroule"><div class="titre-section"><h2>Le déroulé</h2></div>
+<ol class="etapes">
+<li><h3>Programme fonctionnel</h3><p>Nombre de repas aujourd'hui et demain, mode de liaison, satellites, effectifs, horaires, contraintes du site, budget. Comparaison des scénarios si besoin.</p></li>
+<li><h3>Zonage et implantation</h3><p>Réception, stockages, légumerie, préparations, cuisson, refroidissement, conditionnement, expédition, laverie, déchets : chaque zone dimensionnée et placée dans la marche en avant.</p></li>
+<li><h3>Équipements et fluides</h3><p>Liste et spécifications du matériel, tableau des fluides (électricité, gaz, eau, évacuations, extraction, froid) pour l'architecte et les bureaux d'études.</p></li>
+<li><h3>Marché et chantier</h3><p>CCTP et bordereau de prix, analyse des offres, réunions de chantier, essais, réception et levée des réserves.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Ce que la conception doit régler</h2></div>
+<ul class="colonnes">
+<li>Le refroidissement rapide et les volumes de cellules</li><li>Le conditionnement et l'allotissement par satellite</li><li>Les plats témoins et la traçabilité</li>
+<li>Les allergènes et les régimes</li><li>La séparation du propre et du sale</li><li>Les quais et les horaires de livraison</li>
+<li>La nettoyabilité des sols, murs et matériels</li><li>Les postes de travail et la pénibilité</li><li>L'accès au matériel pour la maintenance</li>
+</ul>
+<figure><img src="/img/conception-3d-vue-ensemble.webp" alt="Vue 3D d'ensemble d'une cuisine de production" width="1020" height="763" loading="lazy" decoding="async"><figcaption>Vue 3D d'ensemble utilisée pour faire valider l'implantation par les équipes de cuisine.</figcaption></figure></section>
+
+<section><div class="titre-section"><h2>À lire aussi</h2></div>
+<div class="grille">
+<a href="/services/audit-equipements/collectivites"><h3>Audit des cuisines</h3><p>Partir de l'état réel du parc existant avant de concevoir.</p></a>
+<a href="/services/marches-publics"><h3>Accompagnement pour la création de marché</h3><p>CCTP neutres, analyse des offres, suivi d'exécution.</p></a>
+<a href="/actualites/conception-cuisine-centrale-erreurs"><h3>Les erreurs de conception d'une cuisine centrale</h3><p>Ce que nous voyons le plus souvent sur les projets.</p></a>
+</div></section>
+{_fh}
+"""))
+
+
+# ================================================================== Conception restaurants et hôtels
+_q = [("Combien coûte une étude de conception ?", "Le devis dépend de la surface, du nombre de zones et de la mission (plans seuls ou suivi jusqu'à l'ouverture). Il est établi après une visite ou l'envoi des plans du local."),
+      ("Pouvez-vous partir d'un local existant ?", "Oui, c'est le cas le plus fréquent : nous relevons le local, ses arrivées et ses évacuations, puis implantons la cuisine dans ces contraintes."),
+      ("Vendez-vous le matériel ?", "Non. Nous spécifions le matériel et vous l'achetez auprès du fournisseur de votre choix ; nous pouvons analyser les devis."),
+      ("Travaillez-vous avec mon architecte ?", "Oui. Nous lui fournissons les plans d'implantation et le tableau des fluides pour qu'il les intègre au projet.")]
+_fh, _fs = faq(_q)
+PAGES['services__conception-cuisine-professionnelle__restaurants'] = dict(
+    h1="Conception de cuisine pour restaurants et hôtels",
+    titre="Conception cuisine restaurant et hôtel : implantation, plans 2D et 3D | Cabinet EXKI",
+    description="Conception de la cuisine d'un restaurant, d'une brasserie ou d'un hôtel : implantation à partir de la carte, plans 2D et 3D, choix du matériel, tableau des fluides, suivi des travaux jusqu'au premier service.",
+    ariane="Conception restaurants et hôtels", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/secteurs/restauration-commerciale">Restaurants et hôtels</a> · Conception</p>
+<h1>Conception de cuisine pour restaurants et hôtels</h1>
+<p>En restauration commerciale, chaque mètre carré coûte et chaque pas compte au coup de feu. Nous dessinons votre cuisine à partir de votre carte et de votre façon de travailler, choisissons le matériel juste nécessaire et suivons les travaux jusqu'au premier service.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a> <a href="#deroule">Voir le déroulé</a></p></div>
+<img src="/img/realisation-corner-cuisson.webp" alt="Rendu 3D d'un corner de cuisson vitré avec rôtissoire" width="1448" height="1086" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Les projets que nous accompagnons</h2></div>
+<div class="grille">
+<div class="carte"><h3>Ouverture</h3><p>Un local nu ou une ancienne boutique à transformer en restaurant.</p></div>
+<div class="carte"><h3>Nouvelle carte, nouveau concept</h3><p>La cuisine doit suivre : nouveaux postes, autres appareils, autre organisation.</p></div>
+<div class="carte"><h3>Hôtel</h3><p>Cuisine principale, petit-déjeuner, banquets, room service et bar à articuler.</p></div>
+<div class="carte"><h3>Cuisine en salle</h3><p>Corners de cuisson, buffets, comptoirs et cuisines ouvertes, visibles des clients.</p></div>
+</div></section>
+
+<section id="deroule"><div class="titre-section"><h2>Le déroulé</h2></div>
+<ol class="etapes">
+<li><h3>La carte et le service</h3><p>Plats, couverts, rythme du service, nombre de cuisiniers : tout part de là.</p></li>
+<li><h3>Implantation</h3><p>Postes placés pour limiter les déplacements, marche en avant, plonge et réserves ; plans 2D cotés.</p></li>
+<li><h3>Validation en 3D</h3><p>Le chef voit sa cuisine avant les travaux et la corrige tant qu'elle n'existe que sur plan.</p></li>
+<li><h3>Matériel et travaux</h3><p>Liste du matériel, tableau des fluides, analyse des devis, suivi du chantier et réception.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Ce que la conception doit régler</h2></div>
+<ul class="colonnes">
+<li>La place de chaque poste au coup de feu</li><li>La capacité du froid et des réserves</li><li>La puissance électrique disponible</li>
+<li>L'extraction et la compensation</li><li>La plonge et le retour de vaisselle</li><li>Les livraisons et les déchets</li>
+<li>Les règles d'hygiène et le contrôle sanitaire</li><li>L'entretien et l'accès au matériel</li><li>Le budget, appareil par appareil</li>
+</ul></section>
+
+<section><div class="titre-section"><h2>À lire aussi</h2></div>
+<div class="grille">
+<a href="/services/audit-equipements/restaurants"><h3>Audit de cuisine</h3><p>Faire le point sur le matériel existant avant de concevoir.</p></a>
+<a href="/services/audit-equipements/starter-pack"><h3>Ouvrir un restaurant</h3><p>L'accompagnement complet jusqu'au premier service.</p></a>
+<a href="/services/audit-equipements/evolution-cuisine"><h3>Faire évoluer la cuisine</h3><p>Plus de couverts, nouvelle carte, mise aux normes.</p></a>
 </div></section>
 {_fh}
 """))

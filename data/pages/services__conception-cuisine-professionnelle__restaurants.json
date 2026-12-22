@@ -1,0 +1,50 @@
+{
+ "chemin": "/services/conception-cuisine-professionnelle/restaurants",
+ "famille": "service",
+ "h1": "Conception de cuisine pour restaurants et hôtels",
+ "titre": "Conception cuisine restaurant et hôtel : implantation, plans 2D et 3D | Cabinet EXKI",
+ "description": "Conception de la cuisine d'un restaurant, d'une brasserie ou d'un hôtel : implantation à partir de la carte, plans 2D et 3D, choix du matériel, tableau des fluides, suivi des travaux jusqu'au premier service.",
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/secteurs/restauration-commerciale\">Restaurants et hôtels</a> · Conception</p><h1>Conception de cuisine pour restaurants et hôtels</h1><p>En restauration commerciale, chaque mètre carré coûte et chaque pas compte au coup de feu. Nous dessinons votre cuisine à partir de votre carte et de votre façon de travailler, choisissons le matériel juste nécessaire et suivons les travaux jusqu'au premier service.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/realisation-corner-cuisson.webp\" alt=\"Rendu 3D d'un corner de cuisson vitré avec rôtissoire\" width=\"1448\" height=\"1086\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Les projets que nous accompagnons</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Ouverture</h3><p>Un local nu ou une ancienne boutique à transformer en restaurant.</p></div><div class=\"carte\"><h3>Nouvelle carte, nouveau concept</h3><p>La cuisine doit suivre : nouveaux postes, autres appareils, autre organisation.</p></div><div class=\"carte\"><h3>Hôtel</h3><p>Cuisine principale, petit-déjeuner, banquets, room service et bar à articuler.</p></div><div class=\"carte\"><h3>Cuisine en salle</h3><p>Corners de cuisson, buffets, comptoirs et cuisines ouvertes, visibles des clients.</p></div></div></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>La carte et le service</h3><p>Plats, couverts, rythme du service, nombre de cuisiniers : tout part de là.</p></li><li><h3>Implantation</h3><p>Postes placés pour limiter les déplacements, marche en avant, plonge et réserves ; plans 2D cotés.</p></li><li><h3>Validation en 3D</h3><p>Le chef voit sa cuisine avant les travaux et la corrige tant qu'elle n'existe que sur plan.</p></li><li><h3>Matériel et travaux</h3><p>Liste du matériel, tableau des fluides, analyse des devis, suivi du chantier et réception.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que la conception doit régler</h2></div><ul class=\"colonnes\"><li>La place de chaque poste au coup de feu</li><li>La capacité du froid et des réserves</li><li>La puissance électrique disponible</li><li>L'extraction et la compensation</li><li>La plonge et le retour de vaisselle</li><li>Les livraisons et les déchets</li><li>Les règles d'hygiène et le contrôle sanitaire</li><li>L'entretien et l'accès au matériel</li><li>Le budget, appareil par appareil</li></ul></section><section><div class=\"titre-section\"><h2>À lire aussi</h2></div><div class=\"grille\"><a href=\"/services/audit-equipements/restaurants\"><h3>Audit de cuisine</h3><p>Faire le point sur le matériel existant avant de concevoir.</p></a><a href=\"/services/audit-equipements/starter-pack\"><h3>Ouvrir un restaurant</h3><p>L'accompagnement complet jusqu'au premier service.</p></a><a href=\"/services/audit-equipements/evolution-cuisine\"><h3>Faire évoluer la cuisine</h3><p>Plus de couverts, nouvelle carte, mise aux normes.</p></a></div></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Combien coûte une étude de conception ?</h3><p>Le devis dépend de la surface, du nombre de zones et de la mission (plans seuls ou suivi jusqu'à l'ouverture). Il est établi après une visite ou l'envoi des plans du local.</p><h3 class=\"question\">Pouvez-vous partir d'un local existant ?</h3><p>Oui, c'est le cas le plus fréquent : nous relevons le local, ses arrivées et ses évacuations, puis implantons la cuisine dans ces contraintes.</p><h3 class=\"question\">Vendez-vous le matériel ?</h3><p>Non. Nous spécifions le matériel et vous l'achetez auprès du fournisseur de votre choix ; nous pouvons analyser les devis.</p><h3 class=\"question\">Travaillez-vous avec mon architecte ?</h3><p>Oui. Nous lui fournissons les plans d'implantation et le tableau des fluides pour qu'il les intègre au projet.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Combien coûte une étude de conception ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le devis dépend de la surface, du nombre de zones et de la mission (plans seuls ou suivi jusqu'à l'ouverture). Il est établi après une visite ou l'envoi des plans du local."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pouvez-vous partir d'un local existant ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, c'est le cas le plus fréquent : nous relevons le local, ses arrivées et ses évacuations, puis implantons la cuisine dans ces contraintes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vendez-vous le matériel ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Nous spécifions le matériel et vous l'achetez auprès du fournisseur de votre choix ; nous pouvons analyser les devis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Travaillez-vous avec mon architecte ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Nous lui fournissons les plans d'implantation et le tableau des fluides pour qu'il les intègre au projet."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Conception restaurants et hôtels",
+ "redige": true
+}

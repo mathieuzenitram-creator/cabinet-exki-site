@@ -14,7 +14,7 @@ export const segments = {
 
 const regles = [
   ['collectivites', [
-    /^\/secteurs\/restauration-collective/, /^\/services\/marches-publics/, /^\/label-qualite/,
+    /^\/secteurs\/restauration-collective/, /^\/services\/marches-publics/, /^\/services\/conception-cuisine-professionnelle\/cuisine-centrale/, /^\/label-qualite/,
     /^\/services\/audit-equipements\/(collectivites|cctp-collectivites|evolution-cuisine-collectivite|renouvellement-equipements|conception-marche-public)/,
     /^\/services\/formation-haccp\/haccp-restauration-collective/,
     /^\/actualites\/.*(collective|marches-publics|cuisine-centrale)/,
@@ -26,7 +26,7 @@ const regles = [
     /^\/en\/services\/digitalisation/,
   ]],
   ['chr', [
-    /^\/secteurs\/restauration-commerciale/,
+    /^\/secteurs\/restauration-commerciale/, /^\/services\/conception-cuisine-professionnelle\/restaurants/,
     /^\/services\/audit-equipements\/(restaurants|starter-pack|reprise-restaurant|evolution-cuisine|franchise|suivi-ouverture|bilan-energetique)$/,
     /^\/services\/(formation-hotellerie|formation-haccp|conception-cuisine-professionnelle)/,
     /^\/actualites\/(ouvrir-restaurant|panne-equipement-chr|maintenance-preventive-cuisine-pro|normes-haccp|quest-ce-que-le-haccp|audit-energetique|digitalisation-restauration-roi|cout-total)/,

@@ -1,0 +1,50 @@
+{
+ "chemin": "/services/conception-cuisine-professionnelle/cuisine-centrale",
+ "famille": "service",
+ "h1": "Conception de cuisine centrale et de cuisine collective",
+ "titre": "Conception cuisine centrale et cuisine collective : programme, plans, marché | Cabinet EXKI",
+ "description": "Conception de cuisines centrales, scolaires, hospitalières et d'EHPAD : programme fonctionnel, liaison chaude ou froide, zonage et marche en avant, plans, tableau des fluides, CCTP et suivi jusqu'à la réception.",
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/secteurs/restauration-collective\">Collectivités</a> · Conception</p><h1>Conception de cuisine centrale et de cuisine collective</h1><p>Construire, agrandir ou restructurer une cuisine qui produit des centaines ou des milliers de repas par jour : nous fixons le programme, dessinons l'implantation, chiffrons les équipements et préparons le marché, pour que la cuisine fonctionne dès le premier service et pour les vingt ans qui suivent.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de votre projet</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/conception-plan-zones.webp\" alt=\"Plan de zonage d'une cuisine collective avec marche en avant\" width=\"997\" height=\"715\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Les projets que nous accompagnons</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Cuisine centrale</h3><p>Création ou extension d'une unité de production qui livre écoles, crèches, foyers ou portage à domicile.</p></div><div class=\"carte\"><h3>Cuisine scolaire sur place</h3><p>Restructuration d'une cuisine de groupe scolaire, de collège ou de lycée, souvent pendant l'année scolaire.</p></div><div class=\"carte\"><h3>Santé et EHPAD</h3><p>Textures modifiées, régimes, horaires décalés, distribution en chambre ou en salle à manger.</p></div><div class=\"carte\"><h3>Restaurant administratif ou d'entreprise</h3><p>Self, distribution en îlots, laverie, gestion des pics de fréquentation.</p></div></div></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Programme fonctionnel</h3><p>Nombre de repas aujourd'hui et demain, mode de liaison, satellites, effectifs, horaires, contraintes du site, budget. Comparaison des scénarios si besoin.</p></li><li><h3>Zonage et implantation</h3><p>Réception, stockages, légumerie, préparations, cuisson, refroidissement, conditionnement, expédition, laverie, déchets : chaque zone dimensionnée et placée dans la marche en avant.</p></li><li><h3>Équipements et fluides</h3><p>Liste et spécifications du matériel, tableau des fluides (électricité, gaz, eau, évacuations, extraction, froid) pour l'architecte et les bureaux d'études.</p></li><li><h3>Marché et chantier</h3><p>CCTP et bordereau de prix, analyse des offres, réunions de chantier, essais, réception et levée des réserves.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que la conception doit régler</h2></div><ul class=\"colonnes\"><li>Le refroidissement rapide et les volumes de cellules</li><li>Le conditionnement et l'allotissement par satellite</li><li>Les plats témoins et la traçabilité</li><li>Les allergènes et les régimes</li><li>La séparation du propre et du sale</li><li>Les quais et les horaires de livraison</li><li>La nettoyabilité des sols, murs et matériels</li><li>Les postes de travail et la pénibilité</li><li>L'accès au matériel pour la maintenance</li></ul><figure><img src=\"/img/conception-3d-vue-ensemble.webp\" alt=\"Vue 3D d'ensemble d'une cuisine de production\" width=\"1020\" height=\"763\" loading=\"lazy\" decoding=\"async\"><figcaption>Vue 3D d'ensemble utilisée pour faire valider l'implantation par les équipes de cuisine.</figcaption></figure></section><section><div class=\"titre-section\"><h2>À lire aussi</h2></div><div class=\"grille\"><a href=\"/services/audit-equipements/collectivites\"><h3>Audit des cuisines</h3><p>Partir de l'état réel du parc existant avant de concevoir.</p></a><a href=\"/services/marches-publics\"><h3>Accompagnement pour la création de marché</h3><p>CCTP neutres, analyse des offres, suivi d'exécution.</p></a><a href=\"/actualites/conception-cuisine-centrale-erreurs\"><h3>Les erreurs de conception d'une cuisine centrale</h3><p>Ce que nous voyons le plus souvent sur les projets.</p></a></div></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Liaison chaude ou liaison froide ?</h3><p>Cela dépend du nombre de satellites, des distances, des horaires de livraison et des effectifs. La liaison froide découple production et service mais impose cellules de refroidissement, conditionnement et remise en température ; nous comparons les deux scénarios dans le programme.</p><h3 class=\"question\">Intervenez-vous avant l'architecte ?</h3><p>Idéalement oui : le programme fonctionnel fixe les surfaces, les flux et les besoins en fluides, que l'architecte intègre ensuite. Nous travaillons aussi avec une maîtrise d'œuvre déjà désignée.</p><h3 class=\"question\">Rédigez-vous le marché des équipements ?</h3><p>Oui. L'étude se prolonge par le CCTP, le bordereau de prix, l'analyse des offres et le suivi jusqu'à la réception.</p><h3 class=\"question\">Gardez-vous une cuisine en fonctionnement pendant les travaux ?</h3><p>C'est souvent la contrainte principale. Nous phasons les travaux ou prévoyons une solution provisoire pour que les repas continuent d'être servis.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Liaison chaude ou liaison froide ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cela dépend du nombre de satellites, des distances, des horaires de livraison et des effectifs. La liaison froide découple production et service mais impose cellules de refroidissement, conditionnement et remise en température ; nous comparons les deux scénarios dans le programme."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Intervenez-vous avant l'architecte ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Idéalement oui : le programme fonctionnel fixe les surfaces, les flux et les besoins en fluides, que l'architecte intègre ensuite. Nous travaillons aussi avec une maîtrise d'œuvre déjà désignée."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Rédigez-vous le marché des équipements ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. L'étude se prolonge par le CCTP, le bordereau de prix, l'analyse des offres et le suivi jusqu'à la réception."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gardez-vous une cuisine en fonctionnement pendant les travaux ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "C'est souvent la contrainte principale. Nous phasons les travaux ou prévoyons une solution provisoire pour que les repas continuent d'être servis."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Cuisine centrale et collective",
+ "redige": true
+}
