@@ -232,7 +232,7 @@ fiche('services__formation-maintenance__froid-climatisation',
                ("Jour 2 · Climatisation et fuites", ["Climatisation réversible : split, multisplit, gainable, pompe à chaleur", "Repérer une fuite : symptômes, outils de détection", "Fluides frigorigènes : ce que dit la réglementation, ce qui revient au frigoriste"])],
     methode="<p>Les participants travaillent sur les installations de leur établissement : relevé des équipements, observation des points d'entretien, rédaction d'une fiche de suivi. Ils repartent avec des fiches de diagnostic réutilisables.</p>",
     modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
-               ("Tarif", "À partir de 1 000 € HT ; devis selon le nombre de participants"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+               ("Tarif", "1 000 € HT par participant"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
     apres="Le module fait partie du parcours maintenance multi-technique en onze modules. Il se combine utilement avec la ventilation et la thermique, qui partagent les mêmes principes.",
     liens=[("/services/formation-maintenance/electricite-appliquee", "Électricité appliquée"), ("/services/formation-maintenance/ventilation-extraction", "Ventilation et extraction"),
            ("/services/formation-maintenance/thermique-chauffage", "Thermique et chauffage"), ("/services/formation-techniciens/module-froid", "Module froid pour techniciens")],
@@ -513,7 +513,7 @@ def M(slug, h1, titre, description, chapeau, objectifs, j1, j2, apres, liens, im
         prerequis=prerequis, objectifs=objectifs, programme=[j1, j2],
         methode="<p>Les exercices se font sur les installations de votre établissement : relevés, mesures, observation des points d'entretien. Les participants repartent avec des fiches réutilisables.</p>",
         modalites=[("Durée", "2 jours, soit 14 heures"), ("Participants", "1 à 6"), ("Lieu", "Intra-entreprise, sur vos installations"),
-                   ("Tarif", "À partir de 1 000 € HT ; devis selon le nombre de participants"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
+                   ("Tarif", "1 000 € HT par participant"), ("Évaluation", "QCM avant et après, exercices sur site"), ("Validation", "Attestation de fin de formation")],
         apres=apres, liens=liens,
         questions=[("Peut-on combiner plusieurs modules ?", "Oui. Les onze modules du parcours se combinent selon vos installations ; nous construisons le programme avec vous."), OPCO_Q])
 
@@ -785,7 +785,7 @@ PAGES['services__formation-techniciens'] = dict(
 
 _q = [("Faut-il suivre les onze modules ?", "Non. Les modules se suivent à la carte. Les packs par secteur regroupent ceux qui correspondent aux installations les plus courantes de votre type d'établissement."),
       ("Quelle différence avec la formation des techniciens de cuisine ?", "Ce parcours forme des agents polyvalents à l'entretien et au premier diagnostic de toutes les installations d'un bâtiment. Le parcours techniciens forme des spécialistes du dépannage des équipements de cuisine."),
-      ("Combien de participants ?", "Six au maximum par session, pour que chacun puisse manipuler."), OPCO_Q]
+      ("Combien de participants ?", "Six au maximum par session, pour que chacun puisse manipuler. Le tarif est de 1 000 € HT par participant et par module."), OPCO_Q]
 _fh, _fs = faq(_q)
 PAGES['services__formation-maintenance-generaliste'] = dict(
     h1="Formation maintenance multi-technique pour les agents des établissements",
@@ -812,7 +812,7 @@ PAGES['services__formation-maintenance-generaliste'] = dict(
 {carte_mod('/services/formation-maintenance/mecanique-transmission', 'Mécanique et transmission', 'Roulements, courroies, réducteurs, alignement.', '2 jours')}
 {carte_mod('/services/formation-maintenance/analyse-devis-rapports', 'Devis et rapports', 'Rapports d’intervention, lecture critique des devis.', '2 jours')}
 {carte_mod('/services/formation-maintenance/synthese-cas-reels', 'Synthèse sur cas réels', 'Pannes complexes, chiffrage, bilan du parcours.', '2 jours')}
-</div><p>À partir de 1 000 € HT par module ; devis selon le nombre de participants (six au maximum).</p></section>
+</div><p>1 000 € HT par participant et par module, six participants au maximum par session.</p></section>
 
 <section><div class="titre-section"><h2>Des parcours par secteur</h2></div>
 <p>Nous assemblons les modules selon les installations de votre établissement. Quelques exemples :</p>
@@ -1075,7 +1075,7 @@ PAGES['services__digitalisation'] = dict(
 
 <section id="offres"><div class="titre-section"><h2>Trois offres</h2></div>
 <div class="grille">
-<a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Pour les groupes et collectivités : inventaire du parc, plan préventif, suivi des interventions et des coûts, multi-sites. Audit terrain puis outil paramétré.</p><p class="carte__info">Sur devis après audit</p></a>
+<a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Pour les groupes et collectivités : inventaire du parc, plan préventif, suivi des interventions et des coûts, multi-sites. Audit terrain puis outil paramétré.</p><p class="carte__info">À partir de 2 500 € HT</p></a>
 <a href="/services/digitalisation/logiciel-sav"><h3>Logiciel SAV</h3><p>Pour les installateurs : demandes clients, planning des techniciens, historique par équipement, pièces, facturation.</p><p class="carte__info">À partir de 3 550 € HT</p></a>
 <a href="/services/digitalisation/presence-web"><h3>Image et présence en ligne</h3><p>Pour les installateurs : fiche Google, site vitrine, prise de rendez-vous, identité visuelle, boutique de pièces détachées.</p><p class="carte__info">À partir de 2 550 € HT</p></a>
 </div></section>
@@ -1118,6 +1118,90 @@ PAGES['services__digitalisation__presence-web'] = dict(
 
 <section><div class="titre-section"><h2>Pourquoi passer par nous</h2></div>
 <p>Nous connaissons le métier d'installateur : ce que cherche un restaurateur en panne, ce qu'un gestionnaire de collectivité veut voir avant de consulter une entreprise, les qualifications et références qui rassurent. Le contenu du site est écrit en conséquence, et la fiche Google est pensée pour les recherches locales de dépannage.</p></section>
+{_fh}
+"""))
+
+
+_q = [("Combien coûte la GMAO ?", "À partir de 2 500 € HT pour le logiciel paramétré. L'audit terrain, la reprise des données et l'accompagnement au déploiement sont chiffrés selon le nombre de sites et d'équipements."),
+      ("À partir de combien de sites est-ce utile ?", "Dès qu'il y a plusieurs sites ou un parc important sur un seul site, par exemple une cuisine centrale. Pour un restaurant seul, un plan de maintenance tenu sur un tableur suffit souvent : nous vous le dirons."),
+      ("Nos prestataires de maintenance pourront-ils l'utiliser ?", "Oui, c'est même recommandé : un accès limité leur permet de déposer leurs comptes rendus directement sur l'équipement concerné."),
+      ("Nos données nous appartiennent-elles ?", "Oui. Nous vérifions avant la mise en place qu'elles peuvent être exportées si vous changez d'outil.")]
+_fh, _fs = faq(_q)
+PAGES['services__digitalisation__gestion-gmao'] = dict(
+    h1="GMAO pour la restauration multi-sites : audit terrain, puis outil paramétré",
+    titre="GMAO restauration et cuisine professionnelle multi-sites | Cabinet EXKI",
+    description="GMAO pour groupes de restauration, collectivités et cuisines centrales : inventaire terrain du parc, paramétrage par site et par équipement, déploiement et suivi. À partir de 2 500 € HT.",
+    ariane="GMAO", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/digitalisation">Digitalisation</a> · Groupes, collectivités, cuisines centrales</p>
+<h1>GMAO pour la restauration multi-sites : audit terrain, puis outil paramétré</h1>
+<p>Quand on gère plusieurs cuisines, la maintenance se perd vite entre les sites, les prestataires et les factures. Une GMAO remet tout au même endroit, à condition de partir d'un inventaire fiable et d'un outil que les équipes utilisent vraiment.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre parc</a> <a href="#methode">Voir la méthode</a></p></div>
+<img src="/img/gmao-cuisine-pro-enhanced.webp" alt="Suivi numérique de la maintenance d'équipements de cuisine professionnelle" width="1376" height="768" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Les signes qu'il est temps</h2></div>
+<ul>
+<li>Personne ne sait précisément combien d'équipements compte chaque site.</li>
+<li>Les contrats de maintenance ne couvrent pas les mêmes choses d'un établissement à l'autre.</li>
+<li>Les factures de dépannage arrivent au siège sans qu'on sache sur quel appareil elles portent.</li>
+<li>Les décisions de remplacement se prennent dans l'urgence, après la panne.</li>
+</ul></section>
+
+<section id="methode"><div class="titre-section"><h2>Notre méthode</h2></div>
+<ol class="etapes">
+<li><h3>Inventaire terrain</h3><p>Passage sur chaque site : relevé de chaque équipement, photo de la plaque signalétique, état, criticité pour le service, intervenants.</p></li>
+<li><h3>Paramétrage</h3><p>Arborescence par site et par zone, familles d'équipements, plans préventifs, circuits de demande et de validation.</p></li>
+<li><h3>Déploiement</h3><p>Site par site, avec un référent formé dans chaque établissement et un accès pour les prestataires.</p></li>
+<li><h3>Pilotage</h3><p>Point trimestriel sur quelques indicateurs : pannes par site, coût par équipement, visites préventives réalisées.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Ce que la GMAO permet</h2></div>
+<div class="grille">
+<div class="carte"><h3>Comparer les sites</h3><p>Coût de maintenance d'un même type d'appareil d'un établissement à l'autre, prestataires compris.</p></div>
+<div class="carte"><h3>Anticiper les remplacements</h3><p>Repérer les appareils qui cumulent les interventions et les inscrire au budget suivant plutôt qu'en urgence.</p></div>
+<div class="carte"><h3>Contrôler les contrats</h3><p>Vérifier que les visites préventives prévues ont eu lieu et que les délais d'intervention sont tenus.</p></div>
+<div class="carte"><h3>Prouver l'entretien</h3><p>Historique complet par équipement pour les assureurs, les contrôles et les audits.</p></div>
+</div></section>
+
+<section><div class="titre-section"><h2>Pour qui</h2></div>
+<p>Chaînes de restaurants et franchises, groupes hôteliers, sociétés de restauration collective, cuisines centrales, collectivités gestionnaires de plusieurs cuisines. Pour un installateur qui veut suivre le parc de ses clients, voir plutôt notre <a href="/services/digitalisation/logiciel-sav">logiciel SAV</a>.</p>
+<p>Pour aller plus loin : <a href="/actualites/gmao-sur-mesure-restauration-multi-sites">du mode « pompier » au pilotage</a> et <a href="/actualites/digitalisation-restauration-roi">calculer le retour sur investissement</a>.</p></section>
+{_fh}
+"""))
+
+_q = [("Quel logiciel installez-vous ?", "Nous choisissons et paramétrons une solution adaptée à la taille de votre entreprise et à vos habitudes de travail, après avoir observé votre organisation. Nous ne sommes liés à aucun éditeur."),
+      ("Les techniciens doivent-ils saisir beaucoup ?", "Le moins possible : depuis un téléphone, l'intervention se clôture en quelques champs, avec photos et signature du client."),
+      ("Que comprend le prix ?", "3 550 € HT : paramétrage, reprise de votre base clients et équipements, formation des équipes et six mois de support.")]
+_fh, _fs = faq(_q)
+PAGES['services__digitalisation__logiciel-sav'] = dict(
+    h1="Logiciel SAV pour installateurs de cuisine professionnelle",
+    titre="Logiciel SAV installateur cuisine professionnelle : interventions, planning, facturation | Cabinet EXKI",
+    description="Mise en place d'un logiciel SAV pour les installateurs et mainteneurs de cuisine professionnelle : demandes clients, planning des techniciens, historique par équipement, pièces, facturation. 3 550 € HT.",
+    ariane="Logiciel SAV", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/digitalisation">Digitalisation</a> · Installateurs et mainteneurs</p>
+<h1>Logiciel SAV pour installateurs de cuisine professionnelle</h1>
+<p>Appels notés sur un carnet, planning sur un tableau blanc, bons d'intervention ressaisis au bureau, factures qui partent avec deux semaines de retard : un logiciel SAV bien paramétré fait gagner des heures chaque semaine et accélère l'encaissement.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Demander une démonstration</a></p></div>
+<img src="/img/terrain-plaque-signaletique.webp" alt="Plaque signalétique d'un équipement professionnel photographiée en intervention" width="960" height="1280" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Ce que le logiciel gère</h2></div>
+<ul class="colonnes">
+<li>Demandes clients et urgences</li><li>Planning des techniciens</li><li>Base clients et équipements installés</li>
+<li>Historique des interventions par appareil</li><li>Pièces détachées et stock véhicule</li><li>Bons d'intervention signés sur mobile</li>
+<li>Contrats de maintenance et visites préventives</li><li>Facturation et relances</li><li>Indicateurs : délais, taux de retour, rentabilité</li>
+</ul></section>
+
+<section><div class="titre-section"><h2>La mise en place</h2></div>
+<ol class="etapes">
+<li><h3>Observation</h3><p>Une journée avec le bureau et les techniciens pour comprendre le circuit réel d'une demande.</p></li>
+<li><h3>Paramétrage</h3><p>Types d'intervention, tarifs, modèles de bons et de factures, contrats.</p></li>
+<li><h3>Reprise</h3><p>Import de vos clients, de leurs équipements et des contrats en cours.</p></li>
+<li><h3>Formation et suivi</h3><p>Formation du bureau et des techniciens, six mois de support.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Le bon réflexe dès l'installation</h2></div>
+<p>Chaque équipement installé ou dépanné est enregistré avec sa plaque signalétique : modèle, numéro de série, date. Au bout d'un an, vous savez quels appareils et quels clients génèrent le plus d'appels, ce qui sert à proposer des contrats de maintenance justes. Pour les chiffrer, voir notre formation <a href="/services/formation-techniciens/chiffrage-maintenance">chiffrer un contrat de maintenance</a>.</p></section>
 {_fh}
 """))
 
