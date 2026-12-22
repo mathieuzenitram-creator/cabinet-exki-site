@@ -1364,6 +1364,160 @@ offre('services__suivi-chantier', contexte='Installation et réception', retour=
                ("Combien de visites prévoir ?", "Selon l'ampleur du chantier, de quelques visites aux étapes clés jusqu'à une présence hebdomadaire.")], niveaux=False)
 
 
+# ================================================================== Page Services (synthèse de l'offre)
+def lien_carte(u, t, d):
+    return f'<a href="{u}"><h3>{t}</h3><p>{d}</p></a>'
+
+_q = [("Le cabinet vend-il du matériel ?", "Non. Nous conseillons, concevons, formons et outillons ; le matériel s'achète auprès des fournisseurs et installateurs de votre choix."),
+      ("Où intervenez-vous ?", "Dans toute la France depuis nos agences de Rouen, Bergerac et Aix-en-Provence, et à l'international sur des projets de conception et de formation."),
+      ("Par où commencer ?", "Par un échange gratuit : vous décrivez votre situation, nous vous disons quelle prestation y répond, ou si vous n'en avez pas besoin.")]
+_fh, _fs = faq(_q)
+PAGES['services'] = dict(
+    h1="Ce que fait le Cabinet EXKI",
+    titre="Prestations : conseil, conception, formation et digitalisation en cuisine professionnelle | Cabinet EXKI",
+    description="Toutes les prestations du Cabinet EXKI : audit et conception de cuisines et buanderies professionnelles, marchés publics, maintenance, formation des techniciens et des équipes, outils numériques, label qualité.",
+    ariane="Toutes nos prestations", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Toutes nos prestations</p>
+<h1>Ce que fait le Cabinet EXKI</h1>
+<p>Le cabinet relie les métiers de la cuisine et de la buanderie professionnelles : exploitants, collectivités, installateurs, bureaux d'études. Nous intervenons sur quatre volets, toujours à partir du terrain.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Décrire votre situation</a></p></div>
+<img src="/img/realisation-corner-cuisson.webp" alt="Rendu 3D d'un corner de cuisson en salle" width="1448" height="1086" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>1. Conseil et conception</h2></div>
+<p>Comprendre une cuisine existante, en concevoir une nouvelle, faire les bons achats.</p>
+<div class="grille">
+{lien_carte('/services/audit-equipements', 'Audit des équipements', 'État, conformité, consommation et plan d’investissement chiffré.')}
+{lien_carte('/services/conception-cuisine-professionnelle', 'Conception de cuisine', 'Programme, plans d’implantation, vues 3D, besoins en fluides.')}
+{lien_carte('/services/suivi-chantier', 'Suivi de chantier', 'Raccordements, réglages, réception et levée des réserves.')}
+{lien_carte('/services/marches-publics', 'Marchés publics', 'CCTP neutres, analyse des offres, suivi d’exécution pour les collectivités.')}
+{lien_carte('/services/maintenance-technique', 'Maintenance', 'Plan préventif, contrat de maintenance, suivi des interventions.')}
+{lien_carte('/services/audit-equipements/starter-pack', 'Ouvrir ou reprendre', 'Vérifier un local ou un fonds avant de signer, jusqu’au premier service.')}
+</div></section>
+
+<section><div class="titre-section"><h2>2. Formation</h2></div>
+<p>Des formations données sur vos équipements, par des gens du métier, finançables par votre OPCO.</p>
+<div class="grille">
+{lien_carte('/services/formation-techniciens', 'Techniciens de cuisine professionnelle', 'Froid, cuisson, laverie, buanderie et journées transverses.')}
+{lien_carte('/services/formation-maintenance-generaliste', 'Maintenance multi-technique', 'Onze modules pour les agents techniques des établissements.')}
+{lien_carte('/services/formation-haccp', 'HACCP et hygiène', 'Méthode HACCP, plan de maîtrise sanitaire, allergènes, collectivités.')}
+{lien_carte('/services/accompagnement-recrutement', 'Recruter des techniciens', 'Définir le profil, évaluer les candidats, former les nouvelles recrues.')}
+</div></section>
+
+<section><div class="titre-section"><h2>3. Outils numériques</h2></div>
+<div class="grille">
+{lien_carte('/services/digitalisation/gestion-gmao', 'GMAO', 'Pour les parcs multi-sites ; logiciel vendu, sans abonnement.')}
+{lien_carte('/services/digitalisation/logiciel-sav', 'Logiciel SAV', 'Pour les installateurs : demandes, planning, interventions, facturation.')}
+{lien_carte('/services/digitalisation/presence-web', 'Image et présence en ligne', 'Fiche Google, site, identité visuelle pour les installateurs.')}
+</div></section>
+
+<section><div class="titre-section"><h2>4. Label qualité</h2></div>
+<p>Une grille de points de contrôle d'hygiène et d'équipement, utilisée pour auditer une cuisine et former ses équipes. <a href="/label-qualite">Découvrir le label</a>.</p></section>
+
+<section><div class="titre-section"><h2>Pour qui</h2></div>
+<ul class="colonnes">
+<li><a href="/secteurs/restauration-commerciale">Restaurants et hôtels</a></li>
+<li><a href="/secteurs/restauration-collective">Collectivités et restauration collective</a></li>
+<li><a href="/secteurs/installateurs-cuisine">Installateurs et bureaux d'études</a></li>
+<li><a href="/secteurs/architectes-bureaux-etude">Architectes et entreprises du bâtiment</a></li>
+<li><a href="/secteurs/blanchisserie-professionnelle">Blanchisseries et buanderies</a></li>
+<li><a href="/secteurs/gms-production">Grande distribution et production</a></li>
+</ul></section>
+{_fh}
+"""))
+
+# ================================================================== Recrutement (fusion cabinet de recrutement)
+_q = [("Combien de temps pour former un électricien ou un plombier ?", "Cela dépend du profil et des équipements de votre parc. Un parcours type associe le module de la famille la plus fréquente chez vous (froid ou cuisson) et les journées gaz et électricité, puis un suivi en situation."),
+      ("Travaillez-vous avec les cabinets de recrutement ?", "Oui. Nous les aidons à rédiger le profil technique, nous participons aux entretiens et nous évaluons les finalistes par QCM et mise en situation."),
+      ("Garantissez-vous le recrutement ?", "Non : le choix vous revient. Nous vous donnons une évaluation technique objective de chaque candidat et un plan de formation pour celui que vous retenez.")]
+_fh, _fs = faq(_q)
+PAGES['services__accompagnement-recrutement'] = dict(
+    h1="Recruter des techniciens de cuisine professionnelle",
+    titre="Recrutement technicien cuisine professionnelle : profil, évaluation, formation | Cabinet EXKI",
+    description="Pour les installateurs et les cabinets de recrutement : définition du profil, évaluation technique des candidats (QCM, mise en situation), et formation des recrues venues de l'électricité ou de la plomberie.",
+    ariane="Recrutement", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/services/formation">Formation</a> · Installateurs et cabinets de recrutement</p>
+<h1>Recruter des techniciens de cuisine professionnelle</h1>
+<p>Les techniciens déjà formés à la cuisine professionnelle sont rares et très sollicités. Deux voies : bien évaluer les candidats expérimentés, ou recruter un bon électricien, plombier ou frigoriste et le former au métier.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre recrutement</a></p></div>
+<img src="/img/service-technician-training-enhanced.webp" alt="Technicien intervenant sur un four de cuisine professionnelle" width="1280" height="800" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Évaluer les candidats</h2></div>
+<ol class="etapes">
+<li><h3>Profil</h3><p>Fiche de poste technique : familles d'équipements, habilitations, autonomie attendue.</p></li>
+<li><h3>Présélection</h3><p>Lecture technique des candidatures avec vous ou avec votre cabinet de recrutement.</p></li>
+<li><h3>Entretien</h3><p>Un consultant du cabinet participe à l'entretien pour évaluer le niveau technique.</p></li>
+<li><h3>Évaluation</h3><p>QCM par famille d'équipements et mise en situation sur appareil, avec un rapport par candidat.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Former une recrue venue d'un autre métier</h2></div>
+<p>Un électricien, un plombier-chauffagiste ou un frigoriste possède déjà une bonne partie des bases. Nous construisons son parcours à partir d'un <a href="/services/formation-techniciens/audit-competences">audit de ses compétences</a> et des équipements de votre parc : modules froid, cuisson, laverie ou buanderie, journées gaz et électricité, hygiène pour les interventions en cuisine. Ses progrès sont suivis dans <a href="/services/techacademy">TechAcademy</a>.</p></section>
+
+<section><div class="titre-section"><h2>Pour les cabinets de recrutement</h2></div>
+<p>Pour les postes de technicien, responsable SAV, chargé de chantier ou responsable technique en cuisine professionnelle, nous apportons l'œil technique qui manque souvent à l'entretien : définition du profil, participation aux entretiens, évaluation des finalistes et suivi d'intégration.</p></section>
+{_fh}
+"""))
+
+# ================================================================== Secteurs annexes
+def secteur(slug, *, h1, titre, description, chapeau, image, image_alt, enjeux, cartes, texte, questions, ariane):
+    fh, fs = faq(questions)
+    PAGES[slug] = dict(h1=h1, titre=titre, description=description, ariane=ariane, schemas=[fs], html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Secteurs</p><h1>{h1}</h1><p>{chapeau}</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a></p></div>
+<img src="/img/{image[0]}" alt="{image_alt}" width="{image[1]}" height="{image[2]}" fetchpriority="high"></section>
+<section><div class="titre-section"><h2>Les enjeux</h2></div><ul>{''.join(f'<li>{e}</li>' for e in enjeux)}</ul></section>
+<section><div class="titre-section"><h2>Ce que nous faisons pour vous</h2></div><div class="grille">{''.join(lien_carte(*c) for c in cartes)}</div></section>
+<section><div class="titre-section"><h2>Notre façon de travailler</h2></div>{texte}</section>
+{fh}
+"""))
+
+secteur('secteurs__architectes-bureaux-etude', ariane="Architectes et entreprises du bâtiment",
+    h1="Architectes, maîtres d'œuvre et entreprises du bâtiment : le spécialiste cuisine de votre projet",
+    titre="Bureau d'études cuisine professionnelle pour architectes et entreprises du bâtiment | Cabinet EXKI",
+    description="Pour les architectes, maîtres d'œuvre, économistes et entreprises générales : conception de la partie cuisine et laverie, besoins en fluides, CCTP du lot cuisine, suivi de chantier et réception.",
+    chapeau="Une cuisine professionnelle est un lot à part, avec ses propres règles. Nous prenons en charge la partie cuisine et laverie de votre projet et vous transmettons ce dont les autres lots ont besoin.",
+    image=('conception-plan-implantation.webp', 1407, 695), image_alt="Plan d'implantation repéré d'un espace de restauration",
+    enjeux=["Intégrer tôt les contraintes de la cuisine : extraction, puissances, évacuations, charges au sol.", "Décrire le lot cuisine sans marque, de façon que les offres soient comparables.",
+            "Coordonner l'installateur cuisine avec l'électricien, le plombier et le ventiliste.", "Réceptionner des équipements réglés, avec une équipe formée."],
+    cartes=[("/services/conception-cuisine-professionnelle", "Conception du lot cuisine", "Programme, plans d'implantation DWG, vues 3D, tableau des fluides."),
+            ("/services/marches-publics", "Pièces du marché", "CCTP du lot cuisine, bordereau des prix, analyse des offres."),
+            ("/services/suivi-chantier", "Suivi de chantier", "Réservations, raccordements, réglages, réception.")],
+    texte="<p>Nous travaillons en sous-traitance de l'architecte ou du maître d'œuvre, ou directement pour le maître d'ouvrage, selon l'organisation de l'opération. Les plans sont livrés au format DWG pour être intégrés aux vôtres, et le tableau des fluides sert de base aux bureaux d'études électricité, plomberie et ventilation.</p>",
+    questions=[("Intervenez-vous dès l'esquisse ?", "C'est le plus efficace : les contraintes de la cuisine (extraction, surfaces, accès) pèsent sur le parti architectural."),
+               ("Travaillez-vous avec les entreprises générales ?", "Oui, pour l'interface entre le lot cuisine et les autres corps d'état, le suivi de l'installation et la réception.")])
+
+secteur('secteurs__blanchisserie-professionnelle', ariane="Blanchisserie et buanderie",
+    h1="Blanchisseries et buanderies professionnelles",
+    titre="Buanderie professionnelle : audit, renouvellement, maintenance et formation | Cabinet EXKI",
+    description="Pour les hôtels, EHPAD, établissements de santé et blanchisseries : audit du parc de laveuses, séchoirs et calandres, plan de renouvellement, organisation de la maintenance et formation des techniciens.",
+    chapeau="Laveuses, séchoirs et calandres tournent souvent sans arrêt, et une panne désorganise tout l'établissement. Nous appliquons à la buanderie la même démarche qu'à la cuisine : état des lieux, plan, maintenance et formation.",
+    image=('secteur-blanchisserie-pro.webp', 1024, 640), image_alt="Laveuses-essoreuses alignées dans une buanderie professionnelle",
+    enjeux=["Dimensionner le parc sur le volume de linge réel et ses pointes.", "Organiser le circuit du linge sale et du linge propre, en particulier en établissement de santé.",
+            "Maîtriser les consommations d'eau, d'énergie et de produits.", "Anticiper le renouvellement des machines les plus sollicitées."],
+    cartes=[("/services/audit-equipements", "Audit du parc", "État, consommation, capacité, plan de renouvellement chiffré."),
+            ("/services/maintenance-technique", "Maintenance", "Plan préventif et contrat avec le prestataire."),
+            ("/services/formation-techniciens/module-buanderie", "Formation buanderie", "Trois jours pour les techniciens : laveuses, séchoirs, calandres.")],
+    texte="<p>Hôtellerie, EHPAD, hôpitaux, cliniques et blanchisseries : nous intervenons sur le matériel de toutes capacités, des laveuses de 10 kg aux calandres de grande largeur, avec la même indépendance vis-à-vis des marques que pour la cuisine.</p>",
+    questions=[("Concevez-vous des buanderies ?", "Oui : implantation, circuits du linge, besoins en eau, énergie et évacuations, en même temps que la cuisine ou séparément."),
+               ("Formez-vous les agents de lingerie ?", "Nos formations visent surtout les techniciens. Pour l'utilisation quotidienne des machines, nous pouvons organiser une prise en main lors de la réception.")])
+
+secteur('secteurs__gms-production', ariane="Grande distribution et production",
+    h1="Grande distribution et production alimentaire : laboratoires et rayons traditionnels",
+    titre="Laboratoires GMS et production alimentaire : conception, maintenance, formation | Cabinet EXKI",
+    description="Pour les magasins de la grande distribution et les ateliers de production : conception et audit des laboratoires de boucherie, boulangerie, traiteur et poissonnerie, froid, maintenance et formation des équipes techniques.",
+    chapeau="Laboratoires de boucherie, de boulangerie ou de traiteur, chambres froides et meubles de vente : en magasin, le froid et la production travaillent sans pause. Nous aidons à concevoir, entretenir et faire durer ces installations.",
+    image=('porte-installateurs.webp', 1000, 750), image_alt="Plan d'une installation de production alimentaire",
+    enjeux=["Des laboratoires conformes et pratiques, intégrés aux contraintes du magasin.", "Un froid fiable : chambres, cellules, meubles de vente.",
+            "Une maintenance qui évite les pertes de marchandises.", "Des équipes techniques capables de faire le premier diagnostic."],
+    cartes=[("/services/conception-cuisine-professionnelle", "Conception de laboratoires", "Implantation, flux, équipements, besoins en fluides."),
+            ("/services/maintenance-technique", "Maintenance", "Plan préventif, contrat, suivi des interventions."),
+            ("/services/formation-maintenance-generaliste", "Formation des agents techniques", "Froid, électricité, mécanique, méthode de diagnostic.")],
+    texte="<p>Nous intervenons pour des magasins indépendants comme pour des enseignes, sur un laboratoire ou sur un parc de plusieurs sites, en lien avec les services techniques et les responsables qualité.</p>",
+    questions=[("Intervenez-vous sur le froid commercial des rayons ?", "Oui, pour l'audit, l'organisation de la maintenance et la formation ; les interventions sur les circuits frigorifiques restent réalisées par des frigoristes habilités."),
+               ("Et pour un atelier de production hors magasin ?", "Oui : traiteurs, ateliers de transformation et cuisines centrales relèvent de la même démarche.")])
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:
