@@ -1518,6 +1518,134 @@ secteur('secteurs__gms-production', ariane="Grande distribution et production",
                ("Et pour un atelier de production hors magasin ?", "Oui : traiteurs, ateliers de transformation et cuisines centrales relèvent de la même démarche.")])
 
 
+# ================================================================== Le cabinet
+def membre(img, nom, role, texte):
+    return f'<li><img src="/img/{img}" alt="{nom}" width="400" height="400" loading="lazy" decoding="async"><h3>{nom}</h3><p class="equipe__role">{role}</p><p>{texte}</p></li>'
+
+PAGES['equipe'] = dict(
+    h1="L'équipe du Cabinet EXKI",
+    titre="L'équipe : consultants et formateurs en cuisine professionnelle | Cabinet EXKI",
+    description="Les consultants et formateurs du Cabinet EXKI : équipements de cuisine et de buanderie professionnelles, maintenance, digitalisation, marchés publics et hygiène alimentaire.",
+    ariane="L'équipe", schemas=[],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Le cabinet</p>
+<h1>L'équipe du Cabinet EXKI</h1>
+<p>Un cabinet de praticiens : chacun vient d'un métier de la cuisine professionnelle, de l'installation, de la maintenance, de la formation ou de l'hygiène. C'est ce qui permet au cabinet de faire le lien entre exploitants, collectivités, installateurs et bureaux d'études.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Nous contacter</a></p></div>
+<img src="/img/realisation-buffet.webp" alt="Rendu 3D d'une ligne de buffet conçue par le cabinet" width="1254" height="1254" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Les associés</h2></div>
+<ul class="equipe">
+{membre('team-eric.webp', 'Eric Portier', 'Président, cofondateur', "Plus de trente-cinq ans dans les équipements de cuisine professionnelle. Conception, audit, marchés publics et projets internationaux.")}
+{membre('team-christophe.webp', 'Christophe Saïs', 'Directeur technique, cofondateur', "Ingénieur maintenance. Formation des techniciens, organisation de la maintenance, méthodes de diagnostic.")}
+</ul></section>
+
+<section><div class="titre-section"><h2>Les consultants</h2></div>
+<ul class="equipe">
+{membre('team-mathieu.webp', 'Mathieu Martinez', 'Consultant digitalisation et marchés publics', "GMAO et logiciels SAV, développement des installateurs, réponses aux appels d'offres.")}
+{membre('team-laurent.webp', 'Laurent Lemetteil', 'Consultant hygiène et HACCP', "Audits d'hygiène, plans de maîtrise sanitaire, formation des équipes de cuisine.")}
+</ul></section>
+
+<section><div class="titre-section"><h2>Ce qui nous guide</h2></div>
+<div class="grille">
+<div class="carte"><h3>Le terrain d'abord</h3><p>Pas de recommandation sans être venu voir la cuisine, le local technique ou l'équipe au travail.</p></div>
+<div class="carte"><h3>Aucun matériel à vendre</h3><p>Nos conseils partent de votre besoin, pas d'une gamme à placer.</p></div>
+<div class="carte"><h3>Des livrables utilisables</h3><p>Plans au bon format, inventaires réutilisables, rapports que l'on peut transmettre tels quels.</p></div>
+</div></section>
+
+<section><div class="titre-section"><h2>Nos implantations</h2></div>
+<p>Le siège est en Normandie, à Mesnières-en-Bray (Seine-Maritime), avec des agences à Bergerac et Aix-en-Provence. Voir <a href="/agences/normandie">Normandie et Nord</a>, <a href="/agences/nouvelle-aquitaine">Sud-Ouest</a> et <a href="/agences/paca">Sud-Est</a>.</p>
+<p>Pour proposer une candidature, écrivez-nous depuis la page <a href="/nous-contacter">contact</a>.</p></section>
+"""))
+
+PAGES['references'] = dict(
+    h1="Projets et missions du cabinet",
+    titre="Projets et références : conception, audit et formation en France et à l'international | Cabinet EXKI",
+    description="Exemples de missions du Cabinet EXKI : conception d'espaces de restauration, lycée hôtelier à Cotonou, école culinaire à Almaty, audits et formations en France.",
+    ariane="Projets", schemas=[],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Le cabinet</p>
+<h1>Projets et missions du cabinet</h1>
+<p>Quelques projets que nous pouvons montrer. La plupart de nos missions en France se font pour des clients qui préfèrent rester discrets : nous les décrivons sans les nommer.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de votre projet</a></p></div>
+<img src="/img/realisation-corner-cuisson.webp" alt="Rendu 3D d'un corner de cuisson en salle" width="1448" height="1086" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Espace de restauration avec corners et buffets</h2></div>
+<p>Conception d'un espace de restauration en salle : corner de cuisson vitré, lignes de buffet chaudes et froides, comptoirs. Le cabinet a réalisé le plan d'implantation repéré, les vues 3D de validation et les spécifications des équipements.</p>
+<figure><img src="/img/conception-plan-implantation.webp" alt="Plan d'implantation repéré avec corners de cuisson et buffets" width="1407" height="695" loading="lazy" decoding="async"><figcaption>Plan d'implantation repéré : chaque équipement est numéroté et renvoie à sa fiche de spécifications.</figcaption></figure>
+<figure><img src="/img/realisation-buffet.webp" alt="Rendu 3D d'une ligne de buffet en bois et pierre" width="1254" height="1254" loading="lazy" decoding="async"><figcaption>Ligne de buffet : rendu de validation des matériaux et des hauteurs.</figcaption></figure></section>
+
+<section><div class="titre-section"><h2>Lycée hôtelier, Cotonou (Bénin)</h2></div>
+<p>Conception des cuisines pédagogiques et de la restauration d'un lycée hôtelier : programme, implantation, tableau des fluides et cahier des clauses techniques des équipements, avec une attention particulière à la maintenance dans un contexte où les pièces détachées sont difficiles à obtenir.</p></section>
+
+<section><div class="titre-section"><h2>École culinaire, Almaty (Kazakhstan)</h2></div>
+<p>Conception des espaces de production et d'enseignement d'une école culinaire de tradition française. Le projet devait satisfaire à la fois les règles européennes d'hygiène et les normes sanitaires kazakhstanaises, notamment la séparation physique des préparations de viande, de poisson et de légumes. Documents remis en français et en russe.</p></section>
+
+<section><div class="titre-section"><h2>En France, ce que nous faisons le plus souvent</h2></div>
+<ul>
+<li>Audits d'équipements et plans de renouvellement pour des cuisines de collectivités.</li>
+<li>Pièces techniques et analyse des offres de marchés d'équipement de cuisine.</li>
+<li>Vérification de locaux et accompagnement d'ouvertures de restaurants.</li>
+<li>Formation de techniciens pour des entreprises d'installation et de maintenance.</li>
+<li>Mise en place d'outils de suivi de maintenance et de SAV.</li>
+</ul></section>
+"""))
+
+# ================================================================== Agences
+def agence(slug, *, ville, h1, titre, description, chapeau, adresse, departements, texte, questions):
+    fh, fs = faq(questions)
+    deps = ''.join(f'<li><strong>{r}</strong> : {d}</li>' for r, d in departements)
+    PAGES[slug] = dict(h1=h1, titre=titre, description=description, ariane=ville, schemas=[fs], html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte">Nos implantations</p><h1>{h1}</h1><p>{chapeau}</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Nous contacter</a> <a href="tel:+33641830278">06 41 83 02 78</a></p></div>
+<img src="/img/porte-chr.webp" alt="Passe chaude d'un restaurant" width="1000" height="750" fetchpriority="high"></section>
+<section><div class="titre-section"><h2>Coordonnées</h2></div><table class="modalites"><tbody>
+<tr><th scope="row">Adresse</th><td>{adresse}</td></tr><tr><th scope="row">Téléphone</th><td><a href="tel:+33641830278">06 41 83 02 78</a></td></tr>
+<tr><th scope="row">Courriel</th><td><a href="mailto:e.portier@cabinet-exki.com">e.portier@cabinet-exki.com</a></td></tr><tr><th scope="row">Horaires</th><td>Du lundi au vendredi, 8 h 30 – 18 h</td></tr></tbody></table></section>
+<section><div class="titre-section"><h2>Zone d'intervention</h2></div><ul>{deps}</ul></section>
+<section><div class="titre-section"><h2>Nos missions dans la région</h2></div>{texte}
+<div class="grille">
+<a href="/secteurs/restauration-commerciale"><h3>Restaurants et hôtels</h3><p>Ouverture, reprise, conception, maintenance, HACCP.</p></a>
+<a href="/secteurs/restauration-collective"><h3>Collectivités</h3><p>Audit, plan de renouvellement, marchés publics, suivi de chantier.</p></a>
+<a href="/secteurs/installateurs-cuisine"><h3>Installateurs</h3><p>Formation des techniciens, recrutement, logiciel SAV, appels d'offres.</p></a>
+</div></section>
+{fh}
+"""))
+
+_qa = lambda v: [("Intervenez-vous en dehors de la région ?", f"Oui. L'agence de {v} couvre en priorité les départements ci-dessus, mais le cabinet intervient partout en France et à l'international."),
+                 ("Le premier échange est-il payant ?", "Non. Un premier échange téléphonique ou une visio permet de cadrer votre besoin et de vous proposer la bonne prestation.")]
+
+agence('agences__normandie', ville="Normandie et Nord",
+    h1="Cabinet EXKI en Normandie, Île-de-France et Hauts-de-France",
+    titre="Bureau d'études et conseil cuisine professionnelle en Normandie et Île-de-France | Cabinet EXKI",
+    description="Siège du Cabinet EXKI à Mesnières-en-Bray (Seine-Maritime) : audit, conception de cuisine, marchés publics, maintenance et formation en Normandie, Île-de-France et Hauts-de-France.",
+    chapeau="Notre siège, en Seine-Maritime, couvre le quart nord de la France : de la côte normande à l'Île-de-France et aux Hauts-de-France.",
+    adresse="23 Grand'Rue, 76270 Mesnières-en-Bray",
+    departements=[("Normandie", "Seine-Maritime, Eure, Calvados, Manche, Orne"), ("Île-de-France", "Paris et les sept départements franciliens"), ("Hauts-de-France", "Nord, Pas-de-Calais, Somme, Aisne, Oise")],
+    texte="<p>Restaurants de Rouen et du littoral, hôtellerie de la côte normande, cuisines centrales et cantines des collectivités, restauration d'entreprise francilienne, entreprises d'installation : c'est depuis le siège que sont suivis la plupart des projets de conception et des marchés publics du nord de la France.</p>",
+    questions=_qa('Normandie'))
+
+agence('agences__nouvelle-aquitaine', ville="Sud-Ouest",
+    h1="Cabinet EXKI en Nouvelle-Aquitaine et en Occitanie",
+    titre="Conseil et formation cuisine professionnelle en Nouvelle-Aquitaine et Occitanie | Cabinet EXKI",
+    description="Agence Sud-Ouest du Cabinet EXKI à Bergerac : audit, conception de cuisine, maintenance et formation des techniciens en Nouvelle-Aquitaine et en Occitanie.",
+    chapeau="Depuis Bergerac, en Dordogne, nous intervenons dans tout le Sud-Ouest, de Bordeaux à Toulouse.",
+    adresse="Bergerac (Dordogne)",
+    departements=[("Nouvelle-Aquitaine", "Gironde, Dordogne, Lot-et-Garonne, Landes, Pyrénées-Atlantiques, Charente, Charente-Maritime, Corrèze, Creuse, Deux-Sèvres, Vienne, Haute-Vienne"), ("Occitanie", "Haute-Garonne, Tarn, Tarn-et-Garonne, Lot, Gers, Aveyron et départements voisins")],
+    texte="<p>Restauration traditionnelle et gastronomique, hôtellerie et tourisme, cuisines de collectivités rurales, établissements de santé : l'agence accompagne aussi les entreprises d'installation de la région dans la formation de leurs techniciens.</p>",
+    questions=_qa('Bergerac'))
+
+agence('agences__paca', ville="Sud-Est",
+    h1="Cabinet EXKI en Provence-Alpes-Côte d'Azur et Auvergne-Rhône-Alpes",
+    titre="Bureau d'études et conseil cuisine professionnelle en PACA et Rhône-Alpes | Cabinet EXKI",
+    description="Agence Sud-Est du Cabinet EXKI à Aix-en-Provence : audit, conception de cuisine, maintenance et formation en Provence-Alpes-Côte d'Azur et Auvergne-Rhône-Alpes.",
+    chapeau="Depuis Aix-en-Provence, nous couvrons le Sud-Est, de Marseille à Nice et jusqu'à Lyon et Grenoble.",
+    adresse="Aix-en-Provence (Bouches-du-Rhône)",
+    departements=[("Provence-Alpes-Côte d'Azur", "Bouches-du-Rhône, Var, Alpes-Maritimes, Vaucluse, Alpes-de-Haute-Provence, Hautes-Alpes"), ("Auvergne-Rhône-Alpes", "Rhône, Isère, Savoie, Haute-Savoie, Drôme, Ardèche et départements voisins")],
+    texte="<p>Restauration commerciale et hôtellerie de la côte, établissements saisonniers, collectivités, cuisines centrales et entreprises d'installation : l'agence suit des projets de conception, d'audit et de formation dans tout le quart sud-est.</p>",
+    questions=_qa('Aix-en-Provence'))
+
+
 def main():
     choix = sys.argv[1:] or list(PAGES)
     for slug in choix:

@@ -490,3 +490,12 @@ table.modalites th { width: 32%; font-weight: 500; padding-right: 1.5rem; }
 @media (max-width: 700px) { ol.programme { grid-template-columns: 1fr; } table.modalites th { width: 40%; } }
 .carte__info { margin-top: auto; padding-top: .6rem; font-size: .88rem; font-weight: 500; color: var(--accent, #1e3a5f); }
 .carte ul { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .93rem; } .carte ul li { margin: .25rem 0; }
+
+/* ---------- Équipe ---------- */
+ul.equipe { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+ul.equipe li { margin: 0; }
+ul.equipe img { width: 100%; max-width: 15rem; aspect-ratio: 1; object-fit: cover; margin-bottom: .9rem; background: #dfe3e7; }
+ul.equipe h3 { margin: 0 0 .2rem; font-size: 1.15rem; }
+.equipe__role { font-size: .92rem; color: var(--accent, #7a5830); margin: 0 0 .5rem; }
+ul.equipe p:last-child { color: var(--encre-douce); font-size: .95rem; }
+@media (max-width: 600px) { ul.equipe { grid-template-columns: 1fr; } }
