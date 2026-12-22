@@ -30,7 +30,6 @@ export const navigation = [
   { libelle: 'Installateurs & BET', chemin: '/secteurs/installateurs-cuisine', segment: 'installateurs' },
   { libelle: 'Restaurants & hôtels', chemin: '/secteurs/restauration-commerciale', segment: 'chr' },
   { libelle: 'Collectivités', chemin: '/secteurs/restauration-collective', segment: 'collectivites' },
-  { libelle: 'Formation', chemin: '/services/formation' },
   { libelle: 'Le cabinet', chemin: '/equipe' },
 ];
 
