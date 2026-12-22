@@ -513,3 +513,9 @@ ul.equipe p:last-child { color: var(--encre-douce); font-size: .95rem; }
 .porte--collectivites .porte__fleche { color: #7a5830; }
 .porte:hover .porte__fleche, .porte:focus-visible .porte__fleche { transform: translateX(6px); }
 @media (prefers-reduced-motion: reduce) { .porte__fleche { transition: none; } }
+/* Espace constant entre le descriptif et la photo ; la flèche reste en bas */
+.porte .porte__photo { margin-top: 2rem; }
+.porte p { margin-bottom: 0; }
+.porte__fleche { margin-top: auto; padding-top: 1.25rem; }
+@media (max-width: 860px) { .porte .porte__photo { margin-top: 1.75rem; } }
+@media (min-width: 861px) { .porte h2 { min-height: 2.3em; } .porte > p { min-height: 4.8em; } }
