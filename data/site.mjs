@@ -20,7 +20,7 @@ export const site = {
 };
 
 export const agences = [
-  { chemin: '/agences/normandie', nom: 'Siège — Normandie', ville: 'Rouen', zone: 'Île-de-France, Normandie, Hauts-de-France' },
+  { chemin: '/agences/normandie', nom: 'Agence Normandie', ville: 'Rouen', zone: 'Île-de-France, Normandie, Hauts-de-France' },
   { chemin: '/agences/nouvelle-aquitaine', nom: 'Agence Sud-Ouest', ville: 'Bergerac', zone: 'Nouvelle-Aquitaine, Occitanie' },
   { chemin: '/agences/paca', nom: 'Agence Sud-Est', ville: 'Aix-en-Provence', zone: 'PACA, Auvergne-Rhône-Alpes' },
 ];

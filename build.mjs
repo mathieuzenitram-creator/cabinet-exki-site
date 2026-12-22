@@ -176,7 +176,7 @@ function contenuAccueil(p) {
   const blocAgences = `<section class="bloc-accueil agences-accueil">
   <h2>Trois agences, une intervention nationale</h2>
   <ul>
-    <li><a href="/agences/normandie"><span class="agences-accueil__ville">Rouen</span><span>Siège — Normandie, Île-de-France, Hauts-de-France</span></a></li>
+    <li><a href="/agences/normandie"><span class="agences-accueil__ville">Rouen</span><span>Agence Normandie — Île-de-France, Hauts-de-France</span></a></li>
     <li><a href="/agences/nouvelle-aquitaine"><span class="agences-accueil__ville">Bergerac</span><span>Sud-Ouest — Nouvelle-Aquitaine, Occitanie</span></a></li>
     <li><a href="/agences/paca"><span class="agences-accueil__ville">Aix-en-Provence</span><span>Sud-Est — PACA, Auvergne-Rhône-Alpes</span></a></li>
   </ul>
