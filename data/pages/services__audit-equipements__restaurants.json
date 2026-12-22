@@ -1,0 +1,50 @@
+{
+ "chemin": "/services/audit-equipements/restaurants",
+ "famille": "service",
+ "h1": "Audit de cuisine pour restaurants et hôtels",
+ "titre": "Audit cuisine restaurant et hôtel : matériel, conformité, énergie | Cabinet EXKI",
+ "description": "Audit de la cuisine d'un restaurant, d'une brasserie ou d'un hôtel : état du matériel, conformité, hygiène, consommation, organisation. Diagnostic à partir de 490 € HT, audit complet à partir de 1 490 € HT.",
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/secteurs/restauration-commerciale\">Restaurants et hôtels</a> · Audit</p><h1>Audit de cuisine pour restaurants et hôtels</h1><p>Pannes à répétition, facture d'énergie qui grimpe, matériel fatigué, contrôle sanitaire qui approche : en une visite, nous faisons le point sur votre cuisine et vous disons quoi réparer, quoi remplacer et quoi garder, avec un budget.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Demander un diagnostic</a> <a href=\"#formules\">Voir les formules</a></p></div><img src=\"/img/cuisson-inox.webp\" alt=\"Ligne de cuisson inox d'un restaurant sous hotte\" width=\"1000\" height=\"750\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Quand faire auditer sa cuisine</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Les pannes se répètent</h3><p>Le même appareil revient en dépannage, ou chaque été le froid lâche : il faut trouver la cause plutôt que réparer au coup par coup.</p></div><div class=\"carte\"><h3>Avant un contrôle sanitaire</h3><p>Joints, températures, lave-mains, état des surfaces : beaucoup d'écarts relevés par les inspecteurs viennent du matériel.</p></div><div class=\"carte\"><h3>Avant d'investir</h3><p>Nouvelle carte, plus de couverts, appareil à remplacer : savoir ce qui peut encore servir évite des achats inutiles.</p></div><div class=\"carte\"><h3>Avant de reprendre un fonds</h3><p>L'état réel du matériel et des installations pèse dans la négociation du prix.</p></div></div></section><section><div class=\"titre-section\"><h2>Ce que nous vérifions</h2></div><ul class=\"colonnes\"><li>Froid : chambres, armoires, groupes, joints, températures</li><li>Cuisson : fours, pianos, friteuses, brûleurs, sécurités</li><li>Laverie : lave-vaisselle, adoucisseur, dosage</li><li>Extraction : hotte, filtres, conduit, compensation</li><li>Électricité et gaz : état apparent, protections, coupures</li><li>Hygiène : surfaces, lave-mains, marche en avant</li><li>Énergie : appareils qui tournent pour rien, horaires d'allumage</li><li>Maintenance : contrat, visites réalisées, factures de dépannage</li><li>Organisation : postes, circulations, adéquation à la carte</li></ul></section><section id=\"formules\"><div class=\"titre-section\"><h2>Les formules</h2></div><div class=\"grille\"><div class=\"carte\"><h3>Diagnostic</h3><p class=\"niveaux__prix\">À partir de 490 € HT</p><p>Visite de deux heures, rapport synthétique, liste des priorités et estimation budgétaire indicative.</p></div><div class=\"carte\"><h3>Audit complet</h3><p class=\"niveaux__prix\">À partir de 1 490 € HT</p><p>Audit de tout le matériel, rapport détaillé illustré, plan d'action chiffré, deux points de suivi.</p></div><div class=\"carte\"><h3>Audit et accompagnement</h3><p class=\"niveaux__prix\">À partir de 2 990 € HT</p><p>L'audit complet, puis la consultation des fournisseurs, le suivi des travaux et la réception.</p></div></div></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><p>Selon ce que l'audit révèle : <a href=\"/services/audit-equipements/evolution-cuisine\">faire évoluer la cuisine</a>, <a href=\"/services/maintenance-technique\">réorganiser la maintenance</a>, <a href=\"/services/audit-equipements/bilan-energetique\">réduire la consommation</a> ou <a href=\"/services/formation-haccp\">former l'équipe à l'hygiène</a>.</p></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">Combien coûte un audit de cuisine ?</h3><p>Un diagnostic de deux heures sur site démarre à 490 € HT, avec un rapport synthétique et la liste des priorités. Un audit complet, avec rapport détaillé et plan d'action chiffré, démarre à 1 490 € HT.</p><h3 class=\"question\">Faut-il fermer pendant l'audit ?</h3><p>Non. Nous observons la cuisine en service, puis nous vérifions les locaux techniques et les groupes froids en dehors du coup de feu.</p><h3 class=\"question\">Que faire du rapport ?</h3><p>Il sert à décider : réparer ou remplacer, renégocier le contrat de maintenance, préparer un contrôle sanitaire, ou discuter le prix d'un fonds lors d'une reprise.</p><h3 class=\"question\">Vendez-vous le matériel recommandé ?</h3><p>Non. Les remplacements sont chiffrés à prix de marché ; vous achetez auprès du fournisseur de votre choix.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Combien coûte un audit de cuisine ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un diagnostic de deux heures sur site démarre à 490 € HT, avec un rapport synthétique et la liste des priorités. Un audit complet, avec rapport détaillé et plan d'action chiffré, démarre à 1 490 € HT."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il fermer pendant l'audit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Nous observons la cuisine en service, puis nous vérifions les locaux techniques et les groupes froids en dehors du coup de feu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que faire du rapport ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Il sert à décider : réparer ou remplacer, renégocier le contrat de maintenance, préparer un contrôle sanitaire, ou discuter le prix d'un fonds lors d'une reprise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vendez-vous le matériel recommandé ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Les remplacements sont chiffrés à prix de marché ; vous achetez auprès du fournisseur de votre choix."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Audit restaurants et hôtels",
+ "redige": true
+}

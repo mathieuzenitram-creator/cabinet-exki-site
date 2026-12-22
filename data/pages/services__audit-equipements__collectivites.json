@@ -1,0 +1,50 @@
+{
+ "chemin": "/services/audit-equipements/collectivites",
+ "famille": "service",
+ "h1": "Audit des cuisines de collectivités : état du parc et plan d'investissement",
+ "titre": "Audit cuisine collective : vétusté, conformité, plan pluriannuel | Cabinet EXKI",
+ "description": "Audit des cuisines scolaires, hospitalières, d'EHPAD et des cuisines centrales : inventaire et vétusté du parc, conformité, consommation, plan pluriannuel d'investissement et préparation des marchés.",
+ "html": "<section class=\"ouv-deux\"><div><p class=\"contexte\"><a href=\"/secteurs/restauration-collective\">Collectivités</a> · Audit</p><h1>Audit des cuisines de collectivités : état du parc et plan d'investissement</h1><p>Une élue ou un directeur a besoin de savoir ce que valent les équipements de ses cuisines, ce qu'il faudra remplacer et quand, et combien inscrire au budget. L'audit répond à ces trois questions, avec des chiffres défendables.</p><p class=\"ouv-actions\"><a class=\"action\" href=\"/nous-contacter\">Parler de vos cuisines</a> <a href=\"#deroule\">Voir le déroulé</a></p></div><img src=\"/img/porte-collectivites.webp\" alt=\"Modélisation 3D d'une salle de restauration collective\" width=\"1200\" height=\"691\" fetchpriority=\"high\"></section><section><div class=\"titre-section\"><h2>Pour qui</h2></div><p>Communes et intercommunalités (cuisines scolaires, cuisines centrales), départements et régions pour les collèges et lycées, établissements de santé, EHPAD, restaurants administratifs et d'entreprise, sociétés de restauration collective.</p></section><section id=\"deroule\"><div class=\"titre-section\"><h2>Le déroulé</h2></div><ol class=\"etapes\"><li><h3>Inventaire</h3><p>Chaque équipement relevé : âge, état, historique de pannes, coût de maintenance, criticité pour la production.</p></li><li><h3>Conformité et usages</h3><p>Hygiène et marche en avant, refroidissement rapide, plats témoins, sécurité électrique et gaz, extraction, conditions de travail.</p></li><li><h3>Analyse</h3><p>Classement des équipements par urgence, consommation, coût sur la durée ; comparaison entre sites si plusieurs cuisines.</p></li><li><h3>Plan pluriannuel</h3><p>Remplacements répartis sur trois à cinq ans, chiffrés année par année, avec les procédures d'achat à prévoir.</p></li></ol></section><section><div class=\"titre-section\"><h2>Ce que vous recevez</h2></div><ul><li>L'inventaire complet du parc, réutilisable dans une GMAO.</li><li>Une fiche par équipement critique, avec photos et constats.</li><li>Les non-conformités classées par urgence.</li><li>Le plan pluriannuel d'investissement, présentable en commission ou en conseil.</li><li>Les recommandations sur le contrat de maintenance et l'organisation.</li></ul></section><section><div class=\"titre-section\"><h2>Et ensuite</h2></div><div class=\"grille\"><a href=\"/services/marches-publics\"><h3>Marchés publics</h3><p>CCTP neutres, analyse des offres, suivi d'exécution pour les remplacements.</p></a><a href=\"/services/audit-equipements/evolution-cuisine\"><h3>Faire évoluer la cuisine</h3><p>Hausse du nombre de repas, liaison froide, mise aux normes.</p></a><a href=\"/services/digitalisation/gestion-gmao\"><h3>GMAO</h3><p>Suivre la maintenance de toutes vos cuisines à partir de l'inventaire.</p></a></div></section><section><div class=\"titre-section\"><h2>Questions fréquentes</h2></div><h3 class=\"question\">L'audit peut-il couvrir plusieurs cuisines ?</h3><p>Oui : cuisine centrale et satellites, groupe scolaire, plusieurs EHPAD d'un même gestionnaire. Le rapport compare les sites et consolide le plan d'investissement.</p><h3 class=\"question\">Le rapport est-il utilisable pour un marché public ?</h3><p>Oui. L'inventaire et les besoins identifiés servent de base au programme et au CCTP si les remplacements passent par un marché.</p><h3 class=\"question\">Combien coûte un audit en collectivité ?</h3><p>À partir de 2 990 € HT pour une cuisine avec plan pluriannuel ; devis selon le nombre de sites et d'équipements.</p><h3 class=\"question\">Intervenez-vous pendant le service ?</h3><p>Oui, sans perturber la production : observation en service, puis vérifications techniques aux heures creuses.</p></section>",
+ "schemas": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "L'audit peut-il couvrir plusieurs cuisines ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : cuisine centrale et satellites, groupe scolaire, plusieurs EHPAD d'un même gestionnaire. Le rapport compare les sites et consolide le plan d'investissement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le rapport est-il utilisable pour un marché public ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. L'inventaire et les besoins identifiés servent de base au programme et au CCTP si les remplacements passent par un marché."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien coûte un audit en collectivité ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "À partir de 2 990 € HT pour une cuisine avec plan pluriannuel ; devis selon le nombre de sites et d'équipements."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Intervenez-vous pendant le service ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, sans perturber la production : observation en service, puis vérifications techniques aux heures creuses."
+     }
+    }
+   ]
+  }
+ ],
+ "ariane": "Audit collectivités",
+ "redige": true
+}

@@ -942,6 +942,11 @@ PAGES['services__audit-equipements'] = dict(
 <p class="ouv-actions"><a class="action" href="/nous-contacter">Programmer un audit</a> <a href="#offres">Voir les situations</a></p></div>
 <img src="/img/cuisson-inox.webp" alt="Ligne de cuisson inox sous hotte" width="1000" height="750" fetchpriority="high"></section>
 
+<section><div class="titre-section"><h2>Votre audit</h2></div>
+<div class="grille">
+<a href="/services/audit-equipements/restaurants"><h3>Restaurants et hôtels</h3><p>Diagnostic à partir de 490 € HT, audit complet à partir de 1 490 € HT.</p></a>
+<a href="/services/audit-equipements/collectivites"><h3>Collectivités</h3><p>Inventaire du parc, vétusté et plan pluriannuel d'investissement.</p></a>
+</div></section>
 <section><div class="titre-section"><h2>Ce que nous examinons</h2></div>
 <table class="modalites"><tbody>
 <tr><th scope="row">Inventaire</th><td>Chaque appareil : marque, modèle, numéro de série, année, puissance, emplacement</td></tr>
@@ -1701,6 +1706,98 @@ PAGES['services__bureau-etudes-externalise'] = dict(
 <section><div class="titre-section"><h2>En toute discrétion</h2></div>
 <p>Les documents portent votre cartouche et vos coordonnées. Pour votre client, c'est votre bureau d'études. Le Cabinet EXKI ne vend pas de matériel et ne démarche pas vos clients : nous travaillons pour vous, pas en concurrence avec vous.</p>
 <p>Pour aller plus loin : <a href="/services/conception-cuisine-professionnelle">notre méthode de conception</a>, <a href="/services/marches-publics">les marchés publics</a> et la <a href="/services/formation-techniciens/chiffrage-maintenance">formation au chiffrage des contrats de maintenance</a>.</p></section>
+{_fh}
+"""))
+
+
+# ================================================================== Audit par public
+_q = [("Combien coûte un audit de cuisine ?", "Un diagnostic de deux heures sur site démarre à 490 € HT, avec un rapport synthétique et la liste des priorités. Un audit complet, avec rapport détaillé et plan d'action chiffré, démarre à 1 490 € HT."),
+      ("Faut-il fermer pendant l'audit ?", "Non. Nous observons la cuisine en service, puis nous vérifions les locaux techniques et les groupes froids en dehors du coup de feu."),
+      ("Que faire du rapport ?", "Il sert à décider : réparer ou remplacer, renégocier le contrat de maintenance, préparer un contrôle sanitaire, ou discuter le prix d'un fonds lors d'une reprise."),
+      ("Vendez-vous le matériel recommandé ?", "Non. Les remplacements sont chiffrés à prix de marché ; vous achetez auprès du fournisseur de votre choix.")]
+_fh, _fs = faq(_q)
+PAGES['services__audit-equipements__restaurants'] = dict(
+    h1="Audit de cuisine pour restaurants et hôtels",
+    titre="Audit cuisine restaurant et hôtel : matériel, conformité, énergie | Cabinet EXKI",
+    description="Audit de la cuisine d'un restaurant, d'une brasserie ou d'un hôtel : état du matériel, conformité, hygiène, consommation, organisation. Diagnostic à partir de 490 € HT, audit complet à partir de 1 490 € HT.",
+    ariane="Audit restaurants et hôtels", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/secteurs/restauration-commerciale">Restaurants et hôtels</a> · Audit</p>
+<h1>Audit de cuisine pour restaurants et hôtels</h1>
+<p>Pannes à répétition, facture d'énergie qui grimpe, matériel fatigué, contrôle sanitaire qui approche : en une visite, nous faisons le point sur votre cuisine et vous disons quoi réparer, quoi remplacer et quoi garder, avec un budget.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Demander un diagnostic</a> <a href="#formules">Voir les formules</a></p></div>
+<img src="/img/cuisson-inox.webp" alt="Ligne de cuisson inox d'un restaurant sous hotte" width="1000" height="750" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Quand faire auditer sa cuisine</h2></div>
+<div class="grille">
+<div class="carte"><h3>Les pannes se répètent</h3><p>Le même appareil revient en dépannage, ou chaque été le froid lâche : il faut trouver la cause plutôt que réparer au coup par coup.</p></div>
+<div class="carte"><h3>Avant un contrôle sanitaire</h3><p>Joints, températures, lave-mains, état des surfaces : beaucoup d'écarts relevés par les inspecteurs viennent du matériel.</p></div>
+<div class="carte"><h3>Avant d'investir</h3><p>Nouvelle carte, plus de couverts, appareil à remplacer : savoir ce qui peut encore servir évite des achats inutiles.</p></div>
+<div class="carte"><h3>Avant de reprendre un fonds</h3><p>L'état réel du matériel et des installations pèse dans la négociation du prix.</p></div>
+</div></section>
+
+<section><div class="titre-section"><h2>Ce que nous vérifions</h2></div>
+<ul class="colonnes">
+<li>Froid : chambres, armoires, groupes, joints, températures</li><li>Cuisson : fours, pianos, friteuses, brûleurs, sécurités</li><li>Laverie : lave-vaisselle, adoucisseur, dosage</li>
+<li>Extraction : hotte, filtres, conduit, compensation</li><li>Électricité et gaz : état apparent, protections, coupures</li><li>Hygiène : surfaces, lave-mains, marche en avant</li>
+<li>Énergie : appareils qui tournent pour rien, horaires d'allumage</li><li>Maintenance : contrat, visites réalisées, factures de dépannage</li><li>Organisation : postes, circulations, adéquation à la carte</li>
+</ul></section>
+
+<section id="formules"><div class="titre-section"><h2>Les formules</h2></div>
+<div class="grille">
+<div class="carte"><h3>Diagnostic</h3><p class="niveaux__prix">À partir de 490 € HT</p><p>Visite de deux heures, rapport synthétique, liste des priorités et estimation budgétaire indicative.</p></div>
+<div class="carte"><h3>Audit complet</h3><p class="niveaux__prix">À partir de 1 490 € HT</p><p>Audit de tout le matériel, rapport détaillé illustré, plan d'action chiffré, deux points de suivi.</p></div>
+<div class="carte"><h3>Audit et accompagnement</h3><p class="niveaux__prix">À partir de 2 990 € HT</p><p>L'audit complet, puis la consultation des fournisseurs, le suivi des travaux et la réception.</p></div>
+</div></section>
+
+<section><div class="titre-section"><h2>Et ensuite</h2></div>
+<p>Selon ce que l'audit révèle : <a href="/services/audit-equipements/evolution-cuisine">faire évoluer la cuisine</a>, <a href="/services/maintenance-technique">réorganiser la maintenance</a>, <a href="/services/audit-equipements/bilan-energetique">réduire la consommation</a> ou <a href="/services/formation-haccp">former l'équipe à l'hygiène</a>.</p></section>
+{_fh}
+"""))
+
+_q = [("L'audit peut-il couvrir plusieurs cuisines ?", "Oui : cuisine centrale et satellites, groupe scolaire, plusieurs EHPAD d'un même gestionnaire. Le rapport compare les sites et consolide le plan d'investissement."),
+      ("Le rapport est-il utilisable pour un marché public ?", "Oui. L'inventaire et les besoins identifiés servent de base au programme et au CCTP si les remplacements passent par un marché."),
+      ("Combien coûte un audit en collectivité ?", "À partir de 2 990 € HT pour une cuisine avec plan pluriannuel ; devis selon le nombre de sites et d'équipements."),
+      ("Intervenez-vous pendant le service ?", "Oui, sans perturber la production : observation en service, puis vérifications techniques aux heures creuses.")]
+_fh, _fs = faq(_q)
+PAGES['services__audit-equipements__collectivites'] = dict(
+    h1="Audit des cuisines de collectivités : état du parc et plan d'investissement",
+    titre="Audit cuisine collective : vétusté, conformité, plan pluriannuel | Cabinet EXKI",
+    description="Audit des cuisines scolaires, hospitalières, d'EHPAD et des cuisines centrales : inventaire et vétusté du parc, conformité, consommation, plan pluriannuel d'investissement et préparation des marchés.",
+    ariane="Audit collectivités", schemas=[_fs],
+    html=compact(f"""
+<section class="ouv-deux"><div><p class="contexte"><a href="/secteurs/restauration-collective">Collectivités</a> · Audit</p>
+<h1>Audit des cuisines de collectivités : état du parc et plan d'investissement</h1>
+<p>Une élue ou un directeur a besoin de savoir ce que valent les équipements de ses cuisines, ce qu'il faudra remplacer et quand, et combien inscrire au budget. L'audit répond à ces trois questions, avec des chiffres défendables.</p>
+<p class="ouv-actions"><a class="action" href="/nous-contacter">Parler de vos cuisines</a> <a href="#deroule">Voir le déroulé</a></p></div>
+<img src="/img/porte-collectivites.webp" alt="Modélisation 3D d'une salle de restauration collective" width="1200" height="691" fetchpriority="high"></section>
+
+<section><div class="titre-section"><h2>Pour qui</h2></div>
+<p>Communes et intercommunalités (cuisines scolaires, cuisines centrales), départements et régions pour les collèges et lycées, établissements de santé, EHPAD, restaurants administratifs et d'entreprise, sociétés de restauration collective.</p></section>
+
+<section id="deroule"><div class="titre-section"><h2>Le déroulé</h2></div>
+<ol class="etapes">
+<li><h3>Inventaire</h3><p>Chaque équipement relevé : âge, état, historique de pannes, coût de maintenance, criticité pour la production.</p></li>
+<li><h3>Conformité et usages</h3><p>Hygiène et marche en avant, refroidissement rapide, plats témoins, sécurité électrique et gaz, extraction, conditions de travail.</p></li>
+<li><h3>Analyse</h3><p>Classement des équipements par urgence, consommation, coût sur la durée ; comparaison entre sites si plusieurs cuisines.</p></li>
+<li><h3>Plan pluriannuel</h3><p>Remplacements répartis sur trois à cinq ans, chiffrés année par année, avec les procédures d'achat à prévoir.</p></li>
+</ol></section>
+
+<section><div class="titre-section"><h2>Ce que vous recevez</h2></div>
+<ul>
+<li>L'inventaire complet du parc, réutilisable dans une GMAO.</li>
+<li>Une fiche par équipement critique, avec photos et constats.</li>
+<li>Les non-conformités classées par urgence.</li>
+<li>Le plan pluriannuel d'investissement, présentable en commission ou en conseil.</li>
+<li>Les recommandations sur le contrat de maintenance et l'organisation.</li>
+</ul></section>
+
+<section><div class="titre-section"><h2>Et ensuite</h2></div>
+<div class="grille">
+<a href="/services/marches-publics"><h3>Marchés publics</h3><p>CCTP neutres, analyse des offres, suivi d'exécution pour les remplacements.</p></a>
+<a href="/services/audit-equipements/evolution-cuisine"><h3>Faire évoluer la cuisine</h3><p>Hausse du nombre de repas, liaison froide, mise aux normes.</p></a>
+<a href="/services/digitalisation/gestion-gmao"><h3>GMAO</h3><p>Suivre la maintenance de toutes vos cuisines à partir de l'inventaire.</p></a>
+</div></section>
 {_fh}
 """))
 
